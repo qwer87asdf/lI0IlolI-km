@@ -1,5 +1,34 @@
 {
-    "events": [],
+    "events": [
+        {
+            "id": "amal-day-monday-hi",
+            "icon": "https://data.muslimsday.com/appdata/image/amal-day-monday-FES3B43I.png",
+            "title": "आज सोमवार है, बंदों के आमाल पेश होने का दिन",
+            "description": "लाखों मुसलमानों की इबादत में दिल से शामिल हों!",
+            "startTime": 1795949160000,
+            "endTime": 1803967200000,
+            "isActive": true,
+            "priority": 200,
+            "supportedCountries": [],
+            "action": {
+                "type": "web",
+                "url": "https://id.kahf.co/amal-day/muslimsday?custom_utm=muslimsdayappbanner"
+            },
+            "schedule": {
+                "type": "recurring",
+                "timezone": null,
+                "recurrence": {
+                    "frequency": "weekly",
+                    "window": {
+                        "startDay": "SUNDAY",
+                        "startTime": "17:00",
+                        "endDay": "MONDAY",
+                        "endTime": "17:00"
+                    }
+                }
+            }
+        }
+    ],
     "maxCards": 10,
     "autoSlideIntervalMs": 3000
 }
