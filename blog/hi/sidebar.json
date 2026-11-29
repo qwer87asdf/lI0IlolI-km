@@ -8,7 +8,7 @@
         },
         "bottom": {
             "id": 1,
-            "code": "<script async src=\"https://serve.kahfads.com/tag.js\" data-placement=\"pl_d9d30b56ba234852\"></script>\n<div id=\"ad-pl_d9d30b56ba234852\"></div>"
+            "code": "<script async src=\"https://serve.kahfads.com/tag.js\" data-placement=\"pl_d9d30b56ba234852\" data-language=\"hi\"></script>\n<div id=\"ad-pl_d9d30b56ba234852\"></div>"
         }
     },
     "topRead": []

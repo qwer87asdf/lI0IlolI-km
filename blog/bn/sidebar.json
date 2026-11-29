@@ -8,7 +8,7 @@
         },
         "bottom": {
             "id": 1,
-            "code": "<script async src=\"https://serve.kahfads.com/tag.js\" data-placement=\"pl_d9d30b56ba234852\"></script>\n<div id=\"ad-pl_d9d30b56ba234852\"></div>"
+            "code": "<script async src=\"https://serve.kahfads.com/tag.js\" data-placement=\"pl_d9d30b56ba234852\" data-language=\"bn\"></script>\n<div id=\"ad-pl_d9d30b56ba234852\"></div>"
         }
     },
     "topRead": [
@@ -41,7 +41,7 @@
             "url": "https://muslimsday.com/bn/blog/আইয়ামে-বীজ-রোজার-ফজিলত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আইয়ামে-বীজ-রোজার-ফজিলত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আইয়ামে-বীজ-রোজার-ফজিলত.html",
-            "reads": 610823
+            "reads": 610824
         },
         {
             "id": 193,
@@ -72,7 +72,7 @@
             "url": "https://muslimsday.com/bn/blog/ঘুমের-দুআ-ও-রাতের-আমল",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঘুমের-দুআ-ও-রাতের-আমল.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঘুমের-দুআ-ও-রাতের-আমল.html",
-            "reads": 372940
+            "reads": 372941
         },
         {
             "id": 234,
@@ -103,7 +103,7 @@
             "url": "https://muslimsday.com/bn/blog/ফিতরা-কত-টাকা-মাসআলা",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ফিতরা-কত-টাকা-মাসআলা.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ফিতরা-কত-টাকা-মাসআলা.html",
-            "reads": 330626
+            "reads": 330627
         },
         {
             "id": 156,
