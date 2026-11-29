@@ -88,11 +88,11 @@
     "ads": {
         "left": {
             "id": 4,
-            "code": "<script async src=\"https://serve.kahfads.com/tag.js\" data-placement=\"pl_a70dd802496d487e\"></script>\n<div id=\"ad-pl_a70dd802496d487e\"></div>"
+            "code": "<script async src=\"https://serve.kahfads.com/tag.js\" data-placement=\"pl_a70dd802496d487e\" data-language=\"bn\"></script>\n<div id=\"ad-pl_a70dd802496d487e\"></div>"
         },
         "right": {
             "id": 5,
-            "code": "<script async src=\"https://serve.kahfads.com/tag.js\" data-placement=\"pl_9df5fec0a30049cf\"></script>\n<div id=\"ad-pl_9df5fec0a30049cf\"></div>"
+            "code": "<script async src=\"https://serve.kahfads.com/tag.js\" data-placement=\"pl_9df5fec0a30049cf\" data-language=\"bn\"></script>\n<div id=\"ad-pl_9df5fec0a30049cf\"></div>"
         }
     },
     "seo": {
