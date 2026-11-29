@@ -230,6 +230,175 @@
                 "type": "url",
                 "url": "https://id.kahf.co/friday-givers/muslimsday"
             }
+        },
+        {
+            "id": "amal-day-fab-20261202",
+            "iconUrl": "https://data.muslimsday.com/appdata/image/amal-day-fab-uzCZ11OG.png",
+            "startDate": 1796209200000,
+            "endDate": 1796295599999,
+            "priority": 200,
+            "showAfterInstallHours": 0,
+            "visibleTo": [],
+            "action": {
+                "type": "url",
+                "url": "https://id.kahf.co/amal-day/muslimsday?custom_utm=muslimsdayappfab"
+            }
+        },
+        {
+            "id": "amal-day-fab-20261209",
+            "iconUrl": "https://data.muslimsday.com/appdata/image/amal-day-fab-uzCZ11OG.png",
+            "startDate": 1796814000000,
+            "endDate": 1796900399999,
+            "priority": 200,
+            "showAfterInstallHours": 0,
+            "visibleTo": [],
+            "action": {
+                "type": "url",
+                "url": "https://id.kahf.co/amal-day/muslimsday?custom_utm=muslimsdayappfab"
+            }
+        },
+        {
+            "id": "amal-day-fab-20261216",
+            "iconUrl": "https://data.muslimsday.com/appdata/image/amal-day-fab-uzCZ11OG.png",
+            "startDate": 1797418800000,
+            "endDate": 1797505199999,
+            "priority": 200,
+            "showAfterInstallHours": 0,
+            "visibleTo": [],
+            "action": {
+                "type": "url",
+                "url": "https://id.kahf.co/amal-day/muslimsday?custom_utm=muslimsdayappfab"
+            }
+        },
+        {
+            "id": "amal-day-fab-20261223",
+            "iconUrl": "https://data.muslimsday.com/appdata/image/amal-day-fab-uzCZ11OG.png",
+            "startDate": 1798023600000,
+            "endDate": 1798109999999,
+            "priority": 200,
+            "showAfterInstallHours": 0,
+            "visibleTo": [],
+            "action": {
+                "type": "url",
+                "url": "https://id.kahf.co/amal-day/muslimsday?custom_utm=muslimsdayappfab"
+            }
+        },
+        {
+            "id": "amal-day-fab-20261230",
+            "iconUrl": "https://data.muslimsday.com/appdata/image/amal-day-fab-uzCZ11OG.png",
+            "startDate": 1798628400000,
+            "endDate": 1798714799999,
+            "priority": 200,
+            "showAfterInstallHours": 0,
+            "visibleTo": [],
+            "action": {
+                "type": "url",
+                "url": "https://id.kahf.co/amal-day/muslimsday?custom_utm=muslimsdayappfab"
+            }
+        },
+        {
+            "id": "amal-day-fab-20270106",
+            "iconUrl": "https://data.muslimsday.com/appdata/image/amal-day-fab-uzCZ11OG.png",
+            "startDate": 1799233200000,
+            "endDate": 1799319599999,
+            "priority": 200,
+            "showAfterInstallHours": 0,
+            "visibleTo": [],
+            "action": {
+                "type": "url",
+                "url": "https://id.kahf.co/amal-day/muslimsday?custom_utm=muslimsdayappfab"
+            }
+        },
+        {
+            "id": "amal-day-fab-20270113",
+            "iconUrl": "https://data.muslimsday.com/appdata/image/amal-day-fab-uzCZ11OG.png",
+            "startDate": 1799838000000,
+            "endDate": 1799924399999,
+            "priority": 200,
+            "showAfterInstallHours": 0,
+            "visibleTo": [],
+            "action": {
+                "type": "url",
+                "url": "https://id.kahf.co/amal-day/muslimsday?custom_utm=muslimsdayappfab"
+            }
+        },
+        {
+            "id": "amal-day-fab-20270120",
+            "iconUrl": "https://data.muslimsday.com/appdata/image/amal-day-fab-uzCZ11OG.png",
+            "startDate": 1800442800000,
+            "endDate": 1800529199999,
+            "priority": 200,
+            "showAfterInstallHours": 0,
+            "visibleTo": [],
+            "action": {
+                "type": "url",
+                "url": "https://id.kahf.co/amal-day/muslimsday?custom_utm=muslimsdayappfab"
+            }
+        },
+        {
+            "id": "amal-day-fab-20270127",
+            "iconUrl": "https://data.muslimsday.com/appdata/image/amal-day-fab-uzCZ11OG.png",
+            "startDate": 1801047600000,
+            "endDate": 1801133999999,
+            "priority": 200,
+            "showAfterInstallHours": 0,
+            "visibleTo": [],
+            "action": {
+                "type": "url",
+                "url": "https://id.kahf.co/amal-day/muslimsday?custom_utm=muslimsdayappfab"
+            }
+        },
+        {
+            "id": "amal-day-fab-20270203",
+            "iconUrl": "https://data.muslimsday.com/appdata/image/amal-day-fab-uzCZ11OG.png",
+            "startDate": 1801652400000,
+            "endDate": 1801738799999,
+            "priority": 200,
+            "showAfterInstallHours": 0,
+            "visibleTo": [],
+            "action": {
+                "type": "url",
+                "url": "https://id.kahf.co/amal-day/muslimsday?custom_utm=muslimsdayappfab"
+            }
+        },
+        {
+            "id": "amal-day-fab-20270210",
+            "iconUrl": "https://data.muslimsday.com/appdata/image/amal-day-fab-uzCZ11OG.png",
+            "startDate": 1802257200000,
+            "endDate": 1802343599999,
+            "priority": 200,
+            "showAfterInstallHours": 0,
+            "visibleTo": [],
+            "action": {
+                "type": "url",
+                "url": "https://id.kahf.co/amal-day/muslimsday?custom_utm=muslimsdayappfab"
+            }
+        },
+        {
+            "id": "amal-day-fab-20270217",
+            "iconUrl": "https://data.muslimsday.com/appdata/image/amal-day-fab-uzCZ11OG.png",
+            "startDate": 1802862000000,
+            "endDate": 1802948399999,
+            "priority": 200,
+            "showAfterInstallHours": 0,
+            "visibleTo": [],
+            "action": {
+                "type": "url",
+                "url": "https://id.kahf.co/amal-day/muslimsday?custom_utm=muslimsdayappfab"
+            }
+        },
+        {
+            "id": "amal-day-fab-20270224",
+            "iconUrl": "https://data.muslimsday.com/appdata/image/amal-day-fab-uzCZ11OG.png",
+            "startDate": 1803466800000,
+            "endDate": 1803553199999,
+            "priority": 200,
+            "showAfterInstallHours": 0,
+            "visibleTo": [],
+            "action": {
+                "type": "url",
+                "url": "https://id.kahf.co/amal-day/muslimsday?custom_utm=muslimsdayappfab"
+            }
         }
     ]
 }
