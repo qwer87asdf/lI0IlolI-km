@@ -101,7 +101,7 @@
   {
     "name": "home_cards",
     "url": "appdata/data/{lang}/home_cards.json",
-    "updated_at": 1795867298907
+    "updated_at": 1795950268594
   },
   {
     "name": "donation",
@@ -146,7 +146,7 @@
   {
     "name": "home_cards_v2",
     "url": "appdata/data/{lang}/home_cards_v2.json",
-    "updated_at": 1795867298907
+    "updated_at": 1795950268594
   },
   {
     "name": "faq",

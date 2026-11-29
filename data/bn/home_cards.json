@@ -145,6 +145,24 @@
             }
         },
         {
+            "type": "image_card",
+            "id": "monday-thursday-amal",
+            "priority": 360,
+            "isEnabled": true,
+            "supportedLanguages": [],
+            "notSupportedLanguages": [],
+            "supportedCountries": [],
+            "notSupportedCountries": [],
+            "visibleTo": [],
+            "endTimestampInSecond": 1803837599,
+            "title": "সোমবার ও বৃহস্পতিবার: রবের দরবারে বান্দার আমল পেশ করার দিন",
+            "action": {
+                "type": "url",
+                "url": "https://id.kahf.co/amal-day/muslimsday?custom_utm=image%20card"
+            },
+            "imageUrl": "https://data.muslimsday.com/appdata/image/monday-thursday-amal-bn-2L78oFSX.jpg"
+        },
+        {
             "type": "dua_of_the_moment",
             "id": "dua_moment",
             "priority": 400,
@@ -231,5 +249,5 @@
             "endTimestampInSecond": null
         }
     ],
-    "lastUpdated": 1795867295000
+    "lastUpdated": 1795950258000
 }
