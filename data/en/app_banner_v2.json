@@ -238,35 +238,6 @@
             }
         },
         {
-            "id": "58-or-ansar-or-authorized",
-            "icon": "https://dev.data.muslimsday.com/appdata/image/{theme}/daily_notification.png",
-            "title": "58 · OR · ansar + authorized",
-            "description": "Ansar OR logged-in free.",
-            "startTime": 1735689600000,
-            "endTime": 1893456000000,
-            "isActive": true,
-            "priority": 175,
-            "supportedCountries": [],
-            "ctaText": "Open",
-            "sortIndex": 68,
-            "action": {
-                "type": "custom",
-                "actionId": "navigate_to_premium"
-            },
-            "targeting": {
-                "payment": {
-                    "rules": [
-                        {
-                            "audience": "ansar"
-                        },
-                        {
-                            "audience": "authorized"
-                        }
-                    ]
-                }
-            }
-        },
-        {
             "id": "59-or-ansar-or-guest",
             "icon": "https://dev.data.muslimsday.com/appdata/image/{theme}/daily_notification.png",
             "title": "59 · OR · ansar + non_authorized",
@@ -325,38 +296,6 @@
             }
         },
         {
-            "id": "61-or-all-three-prem-auth-guest",
-            "icon": "https://dev.data.muslimsday.com/appdata/image/{theme}/daily_notification.png",
-            "title": "61 · OR · premium + authorized + non_authorized",
-            "description": "premium OR authorized OR guest ≈ everyone.",
-            "startTime": 1735689600000,
-            "endTime": 1893456000000,
-            "isActive": true,
-            "priority": 175,
-            "supportedCountries": [],
-            "ctaText": "Open",
-            "sortIndex": 71,
-            "action": {
-                "type": "custom",
-                "actionId": "navigate_to_premium"
-            },
-            "targeting": {
-                "payment": {
-                    "rules": [
-                        {
-                            "audience": "premium"
-                        },
-                        {
-                            "audience": "authorized"
-                        },
-                        {
-                            "audience": "non_authorized"
-                        }
-                    ]
-                }
-            }
-        },
-        {
             "id": "12-pay-product-yearly-active",
             "icon": "https://dev.data.muslimsday.com/appdata/image/{theme}/daily_notification.png",
             "title": "12 · PAY PRODUCT · yearly ACTIVE",
@@ -378,59 +317,6 @@
                         {
                             "productCode": "muslims-day-yearly",
                             "requiredStatus": "active"
-                        }
-                    ]
-                }
-            }
-        },
-        {
-            "id": "13-pay-product-yearly-inactive",
-            "icon": "https://dev.data.muslimsday.com/appdata/image/{theme}/daily_notification.png",
-            "title": "13 · PAY PRODUCT · yearly INACTIVE",
-            "description": "payment productCode=muslims-day-yearly requiredStatus=inactive.",
-            "startTime": 1735689600000,
-            "endTime": 1893456000000,
-            "isActive": true,
-            "priority": 169,
-            "supportedCountries": [],
-            "ctaText": "Open",
-            "sortIndex": 14,
-            "action": {
-                "type": "custom",
-                "actionId": "navigate_to_premium"
-            },
-            "targeting": {
-                "payment": {
-                    "rules": [
-                        {
-                            "productCode": "muslims-day-yearly",
-                            "requiredStatus": "inactive"
-                        }
-                    ]
-                }
-            }
-        },
-        {
-            "id": "14-don-never",
-            "icon": "https://dev.data.muslimsday.com/appdata/image/{theme}/daily_notification.png",
-            "title": "14 · DONATION · never_donated",
-            "description": "No donations for this app.",
-            "startTime": 1735689600000,
-            "endTime": 1893456000000,
-            "isActive": true,
-            "priority": 160,
-            "supportedCountries": [],
-            "ctaText": "Open",
-            "sortIndex": 15,
-            "action": {
-                "type": "custom",
-                "actionId": "navigate_to_premium"
-            },
-            "targeting": {
-                "donations": {
-                    "rules": [
-                        {
-                            "condition": "never_donated"
                         }
                     ]
                 }
@@ -484,33 +370,6 @@
                         {
                             "condition": "donated_in_last_days",
                             "days": 7
-                        }
-                    ]
-                }
-            }
-        },
-        {
-            "id": "17-don-not-in-last-30",
-            "icon": "https://dev.data.muslimsday.com/appdata/image/{theme}/daily_notification.png",
-            "title": "17 · DONATION · not_donated_in_last_days=30",
-            "description": "No donation in last 30 days (or never).",
-            "startTime": 1735689600000,
-            "endTime": 1893456000000,
-            "isActive": true,
-            "priority": 160,
-            "supportedCountries": [],
-            "ctaText": "Open",
-            "sortIndex": 18,
-            "action": {
-                "type": "custom",
-                "actionId": "navigate_to_premium"
-            },
-            "targeting": {
-                "donations": {
-                    "rules": [
-                        {
-                            "condition": "not_donated_in_last_days",
-                            "days": 30
                         }
                     ]
                 }
