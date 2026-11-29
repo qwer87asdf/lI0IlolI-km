@@ -142,5 +142,10 @@
     "name": "faq",
     "url": "appdata/data/{lang}/faq.json",
     "updated_at": 1795938957862
+  },
+  {
+    "name": "assistant",
+    "url": "appdata/data/assistant.json",
+    "updated_at": 1795938957862
   }
 ]
