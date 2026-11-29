@@ -1,22 +1,6 @@
 {
     "events": [
         {
-            "id": "qa-demo-show",
-            "icon": "https://dev.data.muslimsday.com/appdata/image/kk-O73YNtfv.png",
-            "title": "QA DEMO SHOW",
-            "description": "Published live for the Home E2E presentation",
-            "startTime": 1794387192000,
-            "endTime": 1797065592000,
-            "isActive": true,
-            "priority": 99999,
-            "supportedCountries": [],
-            "ctaText": "Open SHOW",
-            "action": {
-                "type": "screen",
-                "routeKey": "tasbeeh"
-            }
-        },
-        {
             "id": "48-inactive",
             "icon": "https://dev.data.muslimsday.com/appdata/image/{theme}/daily_notification.png",
             "title": "48 · NEVER · isActive=false",
@@ -118,23 +102,6 @@
             }
         },
         {
-            "id": "00-everyone-no-targeting",
-            "icon": "https://dev.data.muslimsday.com/appdata/image/{theme}/daily_notification.png",
-            "title": "00 · EVERYONE · no targeting",
-            "description": "Baseline. No payment/donation/feature rules — all users see this.",
-            "startTime": 1735689600000,
-            "endTime": 1893456000000,
-            "isActive": true,
-            "priority": 200,
-            "supportedCountries": [],
-            "ctaText": "Open",
-            "sortIndex": 1,
-            "action": {
-                "type": "custom",
-                "actionId": "navigate_to_premium"
-            }
-        },
-        {
             "id": "01-aud-premium",
             "icon": "https://dev.data.muslimsday.com/appdata/image/{theme}/daily_notification.png",
             "title": "01 · AUDIENCE · premium",
@@ -155,32 +122,6 @@
                     "rules": [
                         {
                             "audience": "premium"
-                        }
-                    ]
-                }
-            }
-        },
-        {
-            "id": "02-aud-non-premium",
-            "icon": "https://dev.data.muslimsday.com/appdata/image/{theme}/daily_notification.png",
-            "title": "02 · AUDIENCE · non_premium",
-            "description": "payment.rules audience=non_premium. Anyone without active subscription (guest or logged-in).",
-            "startTime": 1735689600000,
-            "endTime": 1893456000000,
-            "isActive": true,
-            "priority": 190,
-            "supportedCountries": [],
-            "ctaText": "Open",
-            "sortIndex": 3,
-            "action": {
-                "type": "custom",
-                "actionId": "navigate_to_premium"
-            },
-            "targeting": {
-                "payment": {
-                    "rules": [
-                        {
-                            "audience": "non_premium"
                         }
                     ]
                 }
