@@ -147,5 +147,10 @@
     "name": "home_cards_v2",
     "url": "appdata/data/{lang}/home_cards_v2.json",
     "updated_at": 1795867298907
+  },
+  {
+    "name": "faq",
+    "url": "appdata/data/{lang}/faq.json",
+    "updated_at": 1795937260734
   }
 ]
