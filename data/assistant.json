@@ -6,5 +6,11 @@
     "sizeBytes": 484622336,
     "sha256": "e7a8a2204b91e0f96e92960e84a09a89212e1633dcb7575a9bf3378b4df77f4c",
     "dimensions": 256
+  },
+  "transliterator": {
+    "version": "indicxlit-v1.0-int8-1",
+    "url": "https://data.muslimsday.com/models/indicxlit-v1.0-int8-1.ixlt",
+    "sizeBytes": 11797828,
+    "sha256": "22ef14cbe105e6fcb2266fc75fbdb712e905be759efdcdada3276111c149e7d6"
   }
 }
