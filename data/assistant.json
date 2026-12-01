@@ -19,5 +19,43 @@
     "sizeBytes": 2748581,
     "sha256": "29f0dd5522e83a2c6c494542ad30bf41df854ca3e7187fdb5c061e9d9e5517e9",
     "modelVersion": "embeddinggemma-2-text-270m-9be6e8b"
-  }
+  },
+  "answers": [
+    {
+      "id": "awwabin",
+      "keywords": [
+        "awwabin",
+        "awabin",
+        "awwabeen",
+        "awabeen",
+        "aowabin",
+        "আউয়াবিন",
+        "আউয়াবীন",
+        "আউয়াবিন",
+        "আউয়াবীন",
+        "আওয়াবিন",
+        "আওয়াবীন",
+        "আওয়াবিন",
+        "আওয়াবীন",
+        "الأوابين",
+        "الاوابين",
+        "اوابين",
+        "اوابین",
+        "अव्वाबीन",
+        "अवाबीन"
+      ],
+      "title": {
+        "en": "Awwabin prayer",
+        "bn": "আওয়াবিন নামাজ",
+        "ar": "صلاة الأوابين",
+        "ur": "صلاۃ الاوابین",
+        "hi": "अव्वाबीन की नमाज़",
+        "id": "Salat Awwabin"
+      },
+      "recipe": "prayer_time",
+      "params": {
+        "waqt": "awabin"
+      }
+    }
+  ]
 }
