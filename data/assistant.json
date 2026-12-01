@@ -1,10 +1,10 @@
 {
   "enabled": true,
   "model": {
-    "version": "embeddinggemma-2-740m-66011bd",
-    "url": "https://data.muslimsday.com/models/embeddinggemma-2-740m.litertlm",
-    "sizeBytes": 484622336,
-    "sha256": "e7a8a2204b91e0f96e92960e84a09a89212e1633dcb7575a9bf3378b4df77f4c",
+    "version": "embeddinggemma-2-text-270m-9be6e8b",
+    "url": "https://data.muslimsday.com/models/embeddinggemma-2-text-270m.litertlm",
+    "sizeBytes": 164626432,
+    "sha256": "2d079ee2f6f066b1f368e8d7c819f55214eaef1d0513b312321901f30ab286fb",
     "dimensions": 256
   },
   "transliterator": {
