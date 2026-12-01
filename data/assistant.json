@@ -962,6 +962,99 @@
         "इफ्तार",
         "इफ़्तार",
         "रोज़ा"
+      ],
+      "quran.surah": [
+        "surah",
+        "sura",
+        "surat",
+        "সূরা",
+        "সুরা",
+        "سورة",
+        "سوره",
+        "سورت",
+        "सूरह",
+        "सूरा",
+        "सूरत"
+      ],
+      "quran.juz": [
+        "juz",
+        "juzz",
+        "para",
+        "parah",
+        "পারা",
+        "জুজ",
+        "جزء",
+        "پارہ",
+        "پارا",
+        "पारा",
+        "पारह",
+        "जुज़"
+      ],
+      "quran.ayah": [
+        "ayah",
+        "ayat",
+        "aayat",
+        "verse",
+        "আয়াত",
+        "آية",
+        "آيات",
+        "آیت",
+        "आयत"
+      ],
+      "surah.1": [
+        "fatiha",
+        "fateha",
+        "ফাতিহা",
+        "ফাতেহা"
+      ],
+      "surah.2": [
+        "baqarah",
+        "bakara",
+        "বাকারা",
+        "বাকারাহ"
+      ],
+      "surah.18": [
+        "kahf",
+        "kahaf",
+        "কাহফ",
+        "কাহাফ"
+      ],
+      "surah.36": [
+        "yasin",
+        "yaseen",
+        "ইয়াসিন",
+        "ইয়াসীন"
+      ],
+      "surah.55": [
+        "rahman",
+        "রহমান",
+        "আর রহমান"
+      ],
+      "surah.56": [
+        "waqiah",
+        "waqia",
+        "wakia",
+        "ওয়াকিয়া",
+        "ওয়াকিয়াহ"
+      ],
+      "surah.67": [
+        "mulk",
+        "মুলক"
+      ],
+      "surah.112": [
+        "ikhlas",
+        "ইখলাস"
+      ],
+      "surah.113": [
+        "falak",
+        "falaq",
+        "ফালাক",
+        "ফালাক্ব"
+      ],
+      "surah.114": [
+        "nas",
+        "naas",
+        "নাস"
       ]
     }
   },
@@ -1045,6 +1138,14 @@
       "اسلامی دن کب ہے: رمضان، عید الفطر، عید الاضحیٰ، شبِ برات، شبِ قدر، عاشورہ، یومِ عرفہ یا اسلامی نیا سال، تاریخ اور کتنے دن باقی ہیں",
       "इस्लामी दिन कब है: रमज़ान, ईद उल फ़ित्र, ईद उल अज़हा, शब-ए-बरात, शब-ए-क़द्र, आशूरा, अरफ़ा का दिन या इस्लामी नया साल, तारीख और कितने दिन बाकी हैं",
       "Kapan hari besar Islam: Ramadan, Idul Fitri, Iduladha, Nisfu Syaban, Lailatul Qadar, Asyura, hari Arafah atau Tahun Baru Hijriah, tanggalnya dan berapa hari lagi"
+    ],
+    "open_quran": [
+      "Open the Quran at a surah by its name or number, at an ayah of a surah, or at a juz (para), to read or listen",
+      "কুরআনের নির্দিষ্ট সূরা নাম বা নম্বর দিয়ে, কোনো সূরার আয়াত বা পারা খুলে পড়া বা শোনা",
+      "فتح القرآن على سورة باسمها أو رقمها، أو على آية من سورة، أو على جزء، للقراءة أو الاستماع",
+      "قرآن میں کوئی سورت نام یا نمبر سے، کسی سورت کی آیت یا پارہ کھول کر پڑھنا یا سننا",
+      "क़ुरआन में कोई सूरह नाम या नंबर से, किसी सूरह की आयत या पारा खोलकर पढ़ना या सुनना",
+      "Buka Al-Quran pada surah berdasarkan nama atau nomornya, pada ayat suatu surah, atau pada juz, untuk dibaca atau didengar"
     ]
   }
 }
