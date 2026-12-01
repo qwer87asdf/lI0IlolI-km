@@ -1147,5 +1147,283 @@
       "क़ुरआन में कोई सूरह नाम या नंबर से, किसी सूरह की आयत या पारा खोलकर पढ़ना या सुनना",
       "Buka Al-Quran pada surah berdasarkan nama atau nomornya, pada ayat suatu surah, atau pada juz, untuk dibaca atau didengar"
     ]
+  },
+  "screens": {
+    "set-alarm-settings": {
+      "en": [
+        "Azan sound",
+        "Adhan alarm",
+        "Alarm sound and muezzin voice for each prayer",
+        "Prayer reminder on or off"
+      ],
+      "bn": [
+        "আযানের শব্দ",
+        "আজানের অ্যালার্ম",
+        "প্রতি নামাজের অ্যালার্মের সাউন্ড ও মুয়াজ্জিনের কণ্ঠ",
+        "নামাজের রিমাইন্ডার চালু বা বন্ধ"
+      ],
+      "ar": [
+        "صوت الأذان",
+        "منبه الأذان",
+        "صوت التنبيه والمؤذن لكل صلاة",
+        "تشغيل أو إيقاف تذكير الصلاة"
+      ],
+      "ur": [
+        "اذان کی آواز",
+        "اذان الارم",
+        "ہر نماز کے الارم کی آواز اور مؤذن",
+        "نماز کی یاد دہانی آن یا آف"
+      ],
+      "hi": [
+        "अज़ान की आवाज़",
+        "अज़ान अलार्म",
+        "हर नमाज़ के अलार्म की आवाज़ और मुअज़्ज़िन",
+        "नमाज़ रिमाइंडर चालू या बंद"
+      ],
+      "id": [
+        "Suara azan",
+        "Alarm azan",
+        "Suara alarm dan muazin untuk tiap salat",
+        "Pengingat salat aktif atau nonaktif"
+      ]
+    },
+    "theme-settings": {
+      "en": [
+        "App colour",
+        "Dark mode",
+        "Night mode",
+        "Light mode",
+        "Change the app's colours"
+      ],
+      "bn": [
+        "অ্যাপের রং",
+        "ডার্ক মোড",
+        "নাইট মোড",
+        "লাইট মোড",
+        "অ্যাপের রং পরিবর্তন"
+      ],
+      "ar": [
+        "ألوان التطبيق",
+        "الوضع الداكن",
+        "الوضع الليلي",
+        "الوضع الفاتح",
+        "تغيير ألوان التطبيق"
+      ],
+      "ur": [
+        "ایپ کا رنگ",
+        "ڈارک موڈ",
+        "نائٹ موڈ",
+        "لائٹ موڈ",
+        "ایپ کے رنگ بدلیں"
+      ],
+      "hi": [
+        "ऐप का रंग",
+        "डार्क मोड",
+        "नाइट मोड",
+        "लाइट मोड",
+        "ऐप के रंग बदलें"
+      ],
+      "id": [
+        "Warna aplikasi",
+        "Mode gelap",
+        "Mode malam",
+        "Mode terang",
+        "Ubah warna aplikasi"
+      ]
+    },
+    "notification-settings": {
+      "en": [
+        "Turn notifications on or off",
+        "Reminders",
+        "Notification sound"
+      ],
+      "bn": [
+        "নোটিফিকেশন চালু বা বন্ধ",
+        "রিমাইন্ডার",
+        "নোটিফিকেশনের শব্দ"
+      ],
+      "ar": [
+        "تشغيل أو إيقاف الإشعارات",
+        "التذكيرات",
+        "صوت الإشعار"
+      ],
+      "ur": [
+        "اطلاعات آن یا آف",
+        "یاد دہانیاں",
+        "اطلاع کی آواز"
+      ],
+      "hi": [
+        "सूचनाएं चालू या बंद",
+        "रिमाइंडर",
+        "सूचना की आवाज़"
+      ],
+      "id": [
+        "Aktifkan atau matikan notifikasi",
+        "Pengingat",
+        "Suara notifikasi"
+      ]
+    },
+    "prayer-calculation-method-settings": {
+      "en": [
+        "Prayer times are wrong or do not match the mosque",
+        "Calculation method such as Islamic Foundation, Karachi, Umm al-Qura or Muslim World League"
+      ],
+      "bn": [
+        "নামাজের সময় ভুল বা মসজিদের সাথে মিলছে না",
+        "গণনা পদ্ধতি যেমন ইসলামিক ফাউন্ডেশন, করাচি, উম্মুল কুরা"
+      ],
+      "ar": [
+        "أوقات الصلاة غير صحيحة أو لا تطابق المسجد",
+        "طريقة الحساب مثل أم القرى أو رابطة العالم الإسلامي أو كراتشي"
+      ],
+      "ur": [
+        "نماز کے اوقات غلط ہیں یا مسجد سے نہیں ملتے",
+        "حساب کا طریقہ جیسے کراچی، ام القریٰ"
+      ],
+      "hi": [
+        "नमाज़ का समय गलत है या मस्जिद से नहीं मिलता",
+        "गणना का तरीका जैसे कराची, उम्म अल-क़ुरा"
+      ],
+      "id": [
+        "Waktu salat salah atau tidak sama dengan masjid",
+        "Metode perhitungan seperti Kemenag, Umm al-Qura, Liga Muslim Dunia"
+      ]
+    },
+    "madhab": {
+      "en": [
+        "Hanafi or Shafi Asr time",
+        "Madhab for Asr"
+      ],
+      "bn": [
+        "হানাফি বা শাফেয়ী আসরের সময়",
+        "আসরের জন্য মাযহাব"
+      ],
+      "ar": [
+        "وقت العصر الحنفي أو الشافعي",
+        "المذهب لوقت العصر"
+      ],
+      "ur": [
+        "حنفی یا شافعی عصر کا وقت",
+        "عصر کے لیے مسلک"
+      ],
+      "hi": [
+        "हनफ़ी या शाफ़ई अस्र का समय",
+        "अस्र के लिए मसलक"
+      ],
+      "id": [
+        "Waktu Asar Hanafi atau Syafi'i",
+        "Mazhab untuk Asar"
+      ]
+    },
+    "location-settings": {
+      "en": [
+        "Change my city",
+        "Set location manually",
+        "GPS location"
+      ],
+      "bn": [
+        "শহর পরিবর্তন",
+        "লোকেশন নিজে সেট করা",
+        "জিপিএস লোকেশন"
+      ],
+      "ar": [
+        "تغيير مدينتي",
+        "تحديد الموقع يدويًا",
+        "موقع GPS"
+      ],
+      "ur": [
+        "میرا شہر بدلیں",
+        "مقام خود منتخب کریں",
+        "جی پی ایس مقام"
+      ],
+      "hi": [
+        "मेरा शहर बदलें",
+        "लोकेशन खुद चुनें",
+        "जीपीएस लोकेशन"
+      ],
+      "id": [
+        "Ganti kota saya",
+        "Atur lokasi manual",
+        "Lokasi GPS"
+      ]
+    },
+    "language-settings": {
+      "en": [
+        "Change the app language"
+      ],
+      "bn": [
+        "অ্যাপের ভাষা পরিবর্তন"
+      ],
+      "ar": [
+        "تغيير لغة التطبيق"
+      ],
+      "ur": [
+        "ایپ کی زبان بدلیں"
+      ],
+      "hi": [
+        "ऐप की भाषा बदलें"
+      ],
+      "id": [
+        "Ganti bahasa aplikasi"
+      ]
+    },
+    "font-settings": {
+      "en": [
+        "Make text bigger or smaller",
+        "Text size"
+      ],
+      "bn": [
+        "লেখা বড় বা ছোট করা",
+        "লেখার আকার"
+      ],
+      "ar": [
+        "تكبير أو تصغير النص",
+        "حجم النص"
+      ],
+      "ur": [
+        "تحریر بڑی یا چھوٹی کریں",
+        "متن کا سائز"
+      ],
+      "hi": [
+        "लिखावट बड़ी या छोटी करें",
+        "टेक्स्ट का आकार"
+      ],
+      "id": [
+        "Perbesar atau perkecil teks",
+        "Ukuran teks"
+      ]
+    },
+    "quran-settings": {
+      "en": [
+        "Quran translation language",
+        "Arabic font size",
+        "Reciter"
+      ],
+      "bn": [
+        "কুরআনের অনুবাদের ভাষা",
+        "আরবি লেখার আকার",
+        "কারী"
+      ],
+      "ar": [
+        "لغة ترجمة القرآن",
+        "حجم الخط العربي",
+        "القارئ"
+      ],
+      "ur": [
+        "قرآن کے ترجمے کی زبان",
+        "عربی خط کا سائز",
+        "قاری"
+      ],
+      "hi": [
+        "क़ुरआन अनुवाद की भाषा",
+        "अरबी अक्षरों का आकार",
+        "क़ारी"
+      ],
+      "id": [
+        "Bahasa terjemahan Al-Quran",
+        "Ukuran huruf Arab",
+        "Qari"
+      ]
+    }
   }
 }
