@@ -12,5 +12,12 @@
     "url": "https://data.muslimsday.com/models/indicxlit-v1.0-int8-1.ixlt",
     "sizeBytes": 11797828,
     "sha256": "22ef14cbe105e6fcb2266fc75fbdb712e905be759efdcdada3276111c149e7d6"
+  },
+  "places": {
+    "version": "places-embeddinggemma-2-text-270m-9be6e8b-1",
+    "url": "https://data.muslimsday.com/appdata/models/places-embeddinggemma-2-text-270m-9be6e8b.json",
+    "sizeBytes": 2748581,
+    "sha256": "29f0dd5522e83a2c6c494542ad30bf41df854ca3e7187fdb5c061e9d9e5517e9",
+    "modelVersion": "embeddinggemma-2-text-270m-9be6e8b"
   }
 }
