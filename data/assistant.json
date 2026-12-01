@@ -953,5 +953,87 @@
         "रोज़ा"
       ]
     }
+  },
+  "intents": {
+    "get_prayer_times": [
+      "Prayer times today: Fajr, Dhuhr, Asr, Maghrib and Isha salat time",
+      "আজকের নামাজের সময়সূচি: ফজর, যোহর, আসর, মাগরিব, এশার ওয়াক্ত",
+      "مواقيت الصلاة اليوم: الفجر والظهر والعصر والمغرب والعشاء",
+      "آج کے نماز کے اوقات: فجر، ظہر، عصر، مغرب اور عشاء",
+      "आज की नमाज़ का समय: फ़ज्र, ज़ुहर, अस्र, मग़रिब और ईशा",
+      "Jadwal salat hari ini: Subuh, Zuhur, Asar, Magrib, dan Isya"
+    ],
+    "get_next_prayer": [
+      "Next prayer: which salat is coming up and how much time is left",
+      "পরবর্তী নামাজ কোনটি এবং কত সময় বাকি",
+      "الصلاة القادمة: أي صلاة تأتي بعد ذلك وكم بقي من الوقت",
+      "اگلی نماز کون سی ہے اور کتنا وقت باقی ہے",
+      "अगली नमाज़ कौन सी है और कितना समय बाकी है",
+      "Salat berikutnya: salat apa selanjutnya dan berapa lama lagi"
+    ],
+    "get_forbidden_times": [
+      "Forbidden prayer times: makruh and prohibited times when salat is not allowed",
+      "নামাজের নিষিদ্ধ ও মাকরুহ সময়",
+      "أوقات النهي عن الصلاة: الأوقات المكروهة والمحرمة للصلاة",
+      "نماز کے ممنوع اور مکروہ اوقات",
+      "नमाज़ के मना और मकरूह समय",
+      "Waktu terlarang salat: waktu makruh dan haram untuk salat"
+    ],
+    "get_saom_times": [
+      "Fasting times: sehri and iftar time today",
+      "রোজার সময়: সেহরি ও ইফতারের সময়",
+      "أوقات الصيام: وقت السحور والإفطار اليوم",
+      "روزے کے اوقات: آج سحری اور افطار کا وقت",
+      "रोज़े का समय: आज सहरी और इफ़्तार का समय",
+      "Waktu puasa: waktu sahur dan berbuka hari ini"
+    ],
+    "get_hijri_date": [
+      "Today's Hijri date in the Islamic calendar",
+      "আজকের হিজরি তারিখ, ইসলামিক ক্যালেন্ডার",
+      "التاريخ الهجري اليوم في التقويم الإسلامي",
+      "آج کی ہجری تاریخ، اسلامی کیلنڈر",
+      "आज की हिजरी तारीख़, इस्लामी कैलेंडर",
+      "Tanggal Hijriah hari ini dalam kalender Islam"
+    ],
+    "get_qibla": [
+      "Qibla direction towards the Kaaba",
+      "কিবলার দিক, কাবা কোন দিকে",
+      "اتجاه القبلة نحو الكعبة",
+      "قبلہ کی سمت، کعبہ کس طرف ہے",
+      "क़िबला की दिशा, काबा किस तरफ़ है",
+      "Arah kiblat menuju Ka'bah"
+    ],
+    "get_qaza_summary": [
+      "My missed qaza prayers and fasts remaining",
+      "আমার কাজা নামাজ ও রোজার হিসাব",
+      "صلوات وصيام القضاء المتبقية علي",
+      "میری قضا نمازوں اور روزوں کا حساب",
+      "मेरी क़ज़ा नमाज़ों और रोज़ों का हिसाब",
+      "Salat dan puasa qadha saya yang tersisa"
+    ],
+    "get_habit_progress": [
+      "My habit tracker and daily amal progress",
+      "আমার হ্যাবিট ট্র্যাকার ও দৈনিক আমলের অগ্রগতি",
+      "تقدم متتبع العادات والأعمال اليومية",
+      "میرے ہیبٹ ٹریکر اور روزانہ کے اعمال کی پیش رفت",
+      "मेरे हैबिट ट्रैकर और रोज़ाना के आमाल की प्रगति",
+      "Kemajuan pelacak kebiasaan dan amalan harian saya"
+    ],
+    "open_feature": [
+      "Open the Quran, tasbeeh counter, qibla compass or another app screen",
+      "কুরআন, তাসবিহ, কিবলা কম্পাস বা অ্যাপের অন্য পেজ খুলুন",
+      "افتح القرآن أو عداد التسبيح أو بوصلة القبلة أو شاشة أخرى في التطبيق",
+      "قرآن، تسبیح کاؤنٹر، قبلہ کمپاس یا ایپ کی کوئی اور اسکرین کھولیں",
+      "क़ुरआन, तस्बीह काउंटर, क़िबला कम्पास या ऐप की कोई और स्क्रीन खोलें",
+      "Buka Al-Qur'an, penghitung tasbih, kompas kiblat, atau layar aplikasi lainnya"
+    ],
+    "get_islamic_event": [
+      "When is an Islamic day: Ramadan, Eid al-Fitr, Eid al-Adha, Shab-e-Barat, Laylatul Qadr, Ashura, Arafah or the Hijri new year, its date and how many days are left",
+      "ইসলামিক দিবস কবে: রমজান, ঈদুল ফিতর, ঈদুল আযহা, শবে বরাত, শবে কদর, আশুরা, আরাফার দিন বা হিজরি নববর্ষের তারিখ ও কত দিন বাকি",
+      "متى المناسبة الإسلامية: رمضان، عيد الفطر، عيد الأضحى، ليلة البراءة، ليلة القدر، عاشوراء، يوم عرفة أو رأس السنة الهجرية، تاريخها وكم يومًا بقي",
+      "اسلامی دن کب ہے: رمضان، عید الفطر، عید الاضحیٰ، شبِ برات، شبِ قدر، عاشورہ، یومِ عرفہ یا اسلامی نیا سال، تاریخ اور کتنے دن باقی ہیں",
+      "इस्लामी दिन कब है: रमज़ान, ईद उल फ़ित्र, ईद उल अज़हा, शब-ए-बरात, शब-ए-क़द्र, आशूरा, अरफ़ा का दिन या इस्लामी नया साल, तारीख और कितने दिन बाकी हैं",
+      "Kapan hari besar Islam: Ramadan, Idul Fitri, Iduladha, Nisfu Syaban, Lailatul Qadar, Asyura, hari Arafah atau Tahun Baru Hijriah, tanggalnya dan berapa hari lagi"
+    ]
   }
 }
