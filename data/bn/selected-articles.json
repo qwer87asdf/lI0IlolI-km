@@ -1,18 +1,5 @@
 [
     {
-        "id": 300,
-        "slug": "20261201-apnar-golpo",
-        "title": "আপনার দাম্পত্যের গল্প পড়ে আজ যারা হাততালি দিচ্ছে, কাল তারা হাসবে!",
-        "subtitle": "সাময়িক সহানুভূতির আশায় সোশ্যাল মিডিয়ায় নিজেদের ব্যক্তিগত জীবন উন্মুক্ত করবেন না।",
-        "image": "https://data.muslimsday.com/appdata/notification/image/Bengali_Marriage_Mistakes_Awareness_Banner-P2pcPwfz.jpg",
-        "tags": [],
-        "published_at": "2026-12-01T08:37:43+00:00",
-        "content_url": "https://raw.githubusercontent.com/qwer87asdf/lI0IlolI-km/master/notification/20261201-apnar-golpo.json",
-        "author": "Muslims Day",
-        "author_image_url": "https://data.muslimsday.com/appdata/image/muslims-day-logo.png",
-        "updated_at": 1796185565
-    },
-    {
         "id": 294,
         "slug": "20261126-gopon",
         "title": "গোপন আমল: তাওফিক হারিয়ে যাওয়ার নেপথ্য কারণ!",
@@ -24,6 +11,32 @@
         "author": "Muslims Day",
         "author_image_url": "https://data.muslimsday.com/appdata/image/muslims-day-logo.png",
         "updated_at": 1795676338
+    },
+    {
+        "id": 256,
+        "slug": "20261124-amra-koto-khudro",
+        "title": "পেল ব্লু ডট: অসীম মহাবিশ্বে আমরা কতটা ক্ষুদ্র?",
+        "subtitle": "১৪ই ফেব্রুয়ারি ১৯৯০ সালে তোলা যে ছবি মানুষের চিন্তা বদলে দেয়।",
+        "image": "https://data.muslimsday.com/appdata/notification/image/Pel_blue_dot_bn-ZbJtwgQx.jpg",
+        "tags": [],
+        "published_at": "2026-11-24T04:41:14+00:00",
+        "content_url": "https://raw.githubusercontent.com/qwer87asdf/lI0IlolI-km/master/notification/20261124-amra-koto-khudro.json",
+        "author": "Muslims Day",
+        "author_image_url": "https://data.muslimsday.com/appdata/image/muslims-day-logo.png",
+        "updated_at": 1796198922
+    },
+    {
+        "id": 252,
+        "slug": "20261122-badminton",
+        "title": "ব্যাডমিন্টন খেলা তো হারাম না, তারপরেও কেন গুনাহ হতে পারে?",
+        "subtitle": "শীতের রাতের নির্মল আনন্দে অজান্তেই ডেকে আনছেন এক অদৃশ্য দায়।",
+        "image": "https://data.muslimsday.com/appdata/notification/image/Badminton_Question_in_Green_Typography-pIe4Whby.jpg",
+        "tags": [],
+        "published_at": "2026-11-22T06:53:02+00:00",
+        "content_url": "https://raw.githubusercontent.com/qwer87asdf/lI0IlolI-km/master/notification/20261122-badminton.json",
+        "author": "Muslims Day",
+        "author_image_url": "https://data.muslimsday.com/appdata/image/muslims-day-logo.png",
+        "updated_at": 1796198928
     },
     {
         "id": 250,
