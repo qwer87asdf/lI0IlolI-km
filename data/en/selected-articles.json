@@ -1,18 +1,5 @@
 [
     {
-        "id": 301,
-        "slug": "20261201-those",
-        "title": "Those Clapping for Your Married Life Today Will Laugh at You Tomorrow!",
-        "subtitle": "Do not expose your private life on social media just for temporary sympathy.",
-        "image": "https://data.muslimsday.com/appdata/notification/image/Married_Life_Mistakes_Infographic-Aj7TkasM.jpg",
-        "tags": [],
-        "published_at": "2026-12-01T08:38:05+00:00",
-        "content_url": "https://raw.githubusercontent.com/qwer87asdf/lI0IlolI-km/master/notification/20261201-those.json",
-        "author": "Muslims Day",
-        "author_image_url": "https://data.muslimsday.com/appdata/image/muslims-day-logo.png",
-        "updated_at": 1796185736
-    },
-    {
         "id": 295,
         "slug": "20261126-tawfiq",
         "title": "Hidden Amal: The Real Reason Behind the Loss of Tawfiq!",
@@ -24,6 +11,32 @@
         "author": "Muslims Day",
         "author_image_url": "https://data.muslimsday.com/appdata/image/muslims-day-logo.png",
         "updated_at": 1795676475
+    },
+    {
+        "id": 257,
+        "slug": "20261124-pale-blue-dot",
+        "title": "Pale Blue Dot: How Small Are We in the Vast Universe?",
+        "subtitle": "The photograph taken on February 14, 1990, that changed humanity's thinking.",
+        "image": "https://data.muslimsday.com/appdata/notification/image/Pel_blue_dot_en-gHehjysB.jpg",
+        "tags": [],
+        "published_at": "2026-11-24T04:41:36+00:00",
+        "content_url": "https://raw.githubusercontent.com/qwer87asdf/lI0IlolI-km/master/notification/20261124-pale-blue-dot.json",
+        "author": "Muslims Day",
+        "author_image_url": "https://data.muslimsday.com/appdata/image/muslims-day-logo.png",
+        "updated_at": 1796198920
+    },
+    {
+        "id": 253,
+        "slug": "20261122-be-a-sin",
+        "title": "Playing badminton isn’t haram, so why could it still be a sin?",
+        "subtitle": "Unknowingly inviting an unseen burden amidst the pure joy of winter nights.",
+        "image": "https://data.muslimsday.com/appdata/notification/image/Badminton_Ethics_on_the_Court-8EcR8KsM.jpg",
+        "tags": [],
+        "published_at": "2026-11-22T06:53:24+00:00",
+        "content_url": "https://raw.githubusercontent.com/qwer87asdf/lI0IlolI-km/master/notification/20261122-be-a-sin.json",
+        "author": "Muslims Day",
+        "author_image_url": "https://data.muslimsday.com/appdata/image/muslims-day-logo.png",
+        "updated_at": 1796198926
     },
     {
         "id": 251,
