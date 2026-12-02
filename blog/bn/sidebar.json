@@ -13,43 +13,6 @@
     },
     "topRead": [
         {
-            "id": 10,
-            "translationId": 10,
-            "language": "bn",
-            "slug": "jihader-prathomik-prostuti",
-            "title": "কুরাইশদের উসকানি ও জিহাদের প্রাথমিক প্রস্তুতি—আনসার সিরিজ-০৮",
-            "excerpt": "মদিনা রাষ্ট্রের উত্থানে কেন রাতের ঘুম হারাম হয়েছিল মক্কার কুরাইশদের? পড়ুন মুনাফিকদের সর্দার আব্দুল্লাহ ইবনে উবাইয়ের গোপন চক্রান্ত",
-            "featuredImage": {
-                "url": "https://dev.data.muslimsday.com/appdata/blog/media/2026/11/9cae6172-ccb4-400f-bc1d-1fee419f3181.avif",
-                "alt": "",
-                "width": 800,
-                "height": 450
-            },
-            "categories": [
-                {
-                    "id": 8,
-                    "slug": "আনসার-সাহাবীগণ",
-                    "name": "আনসার সাহাবীগণ",
-                    "primary": false
-                },
-                {
-                    "id": 7,
-                    "slug": "ইসলামের-ইতিহাস",
-                    "name": "ইসলামের ইতিহাস",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-06-23T09:24:14+00:00",
-            "updatedAt": "2026-11-16T13:23:24+00:00",
-            "readingTimeMinutes": 7,
-            "contentHash": "37d6d20726fda6d7a1cd9187ec2337c0f190890d9054adab0b4bbdecca900528",
-            "url": "https://muslimsday.com/bn/blog/jihader-prathomik-prostuti",
-            "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/jihader-prathomik-prostuti.json",
-            "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/jihader-prathomik-prostuti.html",
-            "reads": 4
-        },
-        {
             "id": 14,
             "translationId": 14,
             "language": "bn",
@@ -84,6 +47,43 @@
             "url": "https://muslimsday.com/bn/blog/story-of-ansar-sahabi-4",
             "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-4.json",
             "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-4.html",
+            "reads": 5
+        },
+        {
+            "id": 10,
+            "translationId": 10,
+            "language": "bn",
+            "slug": "jihader-prathomik-prostuti",
+            "title": "কুরাইশদের উসকানি ও জিহাদের প্রাথমিক প্রস্তুতি—আনসার সিরিজ-০৮",
+            "excerpt": "মদিনা রাষ্ট্রের উত্থানে কেন রাতের ঘুম হারাম হয়েছিল মক্কার কুরাইশদের? পড়ুন মুনাফিকদের সর্দার আব্দুল্লাহ ইবনে উবাইয়ের গোপন চক্রান্ত",
+            "featuredImage": {
+                "url": "https://dev.data.muslimsday.com/appdata/blog/media/2026/11/9cae6172-ccb4-400f-bc1d-1fee419f3181.avif",
+                "alt": "",
+                "width": 800,
+                "height": 450
+            },
+            "categories": [
+                {
+                    "id": 8,
+                    "slug": "আনসার-সাহাবীগণ",
+                    "name": "আনসার সাহাবীগণ",
+                    "primary": false
+                },
+                {
+                    "id": 7,
+                    "slug": "ইসলামের-ইতিহাস",
+                    "name": "ইসলামের ইতিহাস",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-06-23T09:24:14+00:00",
+            "updatedAt": "2026-11-16T13:23:24+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "37d6d20726fda6d7a1cd9187ec2337c0f190890d9054adab0b4bbdecca900528",
+            "url": "https://muslimsday.com/bn/blog/jihader-prathomik-prostuti",
+            "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/jihader-prathomik-prostuti.json",
+            "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/jihader-prathomik-prostuti.html",
             "reads": 4
         },
         {
