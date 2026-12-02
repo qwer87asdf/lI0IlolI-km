@@ -7,7 +7,7 @@
     "totalPages": 14,
     "updatedAt": "2026-11-23T08:50:42+00:00",
     "pagesUrlPattern": "https://data.muslimsday.com/appdata/blog/bn/pages/{page}.json",
-    "stylesheetUrl": "https://data.muslimsday.com/appdata/blog/assets/blog-content.bfc9ada719.css",
+    "stylesheetUrl": "https://data.muslimsday.com/appdata/blog/assets/blog-content.4b17ab818f.css",
     "ads": {
         "top": null,
         "bottom": null
