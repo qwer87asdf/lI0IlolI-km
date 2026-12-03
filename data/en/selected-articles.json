@@ -9,7 +9,8 @@
         "published_at": "2026-10-28T04:02:10+00:00",
         "content_url": "https://raw.githubusercontent.com/qwer87asdf/lI0IlolI-km/dev/notification/20261027-chaildern-en.json",
         "author": "Muslims Day",
-        "author_image_url": "https://muslimsday.com/_astro/logo.BbgTEg88.svg"
+        "author_image_url": "https://muslimsday.com/_astro/logo.BbgTEg88.svg",
+        "updated_at": 1796283571
     },
     {
         "id": 47,
@@ -20,8 +21,9 @@
         "tags": [],
         "published_at": "2026-10-25T03:37:48+00:00",
         "content_url": "https://raw.githubusercontent.com/qwer87asdf/lI0IlolI-km/dev/notification/20261020-so-called.json",
-        "author": null,
-        "author_image_url": null
+        "author": "Muslims Day",
+        "author_image_url": "https://dev.data.muslimsday.com/appdata/image/muslims-day-logo.png",
+        "updated_at": 1792899468
     },
     {
         "id": 45,
@@ -32,7 +34,8 @@
         "tags": [],
         "published_at": "2026-10-24T09:59:56+00:00",
         "content_url": "https://raw.githubusercontent.com/qwer87asdf/lI0IlolI-km/dev/notification/20261021-everyone.json",
-        "author": null,
-        "author_image_url": null
+        "author": "Muslims Day",
+        "author_image_url": "https://dev.data.muslimsday.com/appdata/image/muslims-day-logo.png",
+        "updated_at": 1792835996
     }
 ]
