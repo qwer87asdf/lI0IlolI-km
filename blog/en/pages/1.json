@@ -3,6 +3,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 24,
+            "translationId": 27,
+            "language": "en",
+            "slug": "chaildern-en",
+            "title": "Is Your Child Losing Their Character While Chasing Success?",
+            "excerpt": "The anguish of a generation at risk and a humble appeal to parents.",
+            "featuredImage": {
+                "url": "https://dev.data.muslimsday.com/appdata/blog/media/2026/12/f7a675ed-18de-4bf5-8741-2df4efef4c01.jpg",
+                "alt": "",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "selected-article",
+                    "name": "Selected Article",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-28T04:02:10+00:00",
+            "updatedAt": "2026-12-03T07:39:31+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "ef10f9e1bf1fa3c4d78e6fbe9372ba7e6062140808fdc940d5069659428c4e3c",
+            "url": "https://muslimsday.com/blog/chaildern-en",
+            "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/chaildern-en.json",
+            "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/chaildern-en.html"
+        },
+        {
             "id": 1,
             "translationId": 1,
             "language": "en",

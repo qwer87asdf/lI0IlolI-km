@@ -142,5 +142,17 @@
         "totalPages": 1,
         "url": "https://muslimsday.com/hi/blog/category/halal",
         "pagesUrlPattern": "https://dev.data.muslimsday.com/appdata/blog/hi/categories/halal/pages/{page}.json"
+    },
+    {
+        "id": 13,
+        "slug": "selected-article",
+        "name": "Selected Article",
+        "description": null,
+        "parent": null,
+        "count": 0,
+        "totalPosts": 0,
+        "totalPages": 1,
+        "url": "https://muslimsday.com/hi/blog/category/selected-article",
+        "pagesUrlPattern": "https://dev.data.muslimsday.com/appdata/blog/hi/categories/selected-article/pages/{page}.json"
     }
 ]
