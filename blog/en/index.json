@@ -5,7 +5,7 @@
     "totalPosts": 10,
     "pageSize": 20,
     "totalPages": 1,
-    "updatedAt": "2026-12-03T07:39:31+00:00",
+    "updatedAt": "2026-12-03T07:40:06+00:00",
     "pagesUrlPattern": "https://dev.data.muslimsday.com/appdata/blog/en/pages/{page}.json",
     "stylesheetUrl": "https://dev.data.muslimsday.com/appdata/blog/assets/blog-content.4b17ab818f.css",
     "ads": {
