@@ -161,14 +161,14 @@
             "reads": 4
         },
         {
-            "id": 11,
-            "translationId": 11,
+            "id": 12,
+            "translationId": 12,
             "language": "bn",
-            "slug": "jokhon-madina-holo_okhondo_pariber",
-            "title": "ভ্রাতৃত্বের এক অনন্য মহাকাব্য : যখন মদিনা হলো এক অখণ্ড পরিবার—আনসার সিরিজ-০৭",
-            "excerpt": "মক্কার মুহাজির ও মদিনার আনসারদের মাঝে কীভাবে গড়ে উঠেছিল রক্তের চেয়েও গাঢ় এক বিশ্বাসের বন্ধন?",
+            "slug": "yasrib-jokhon-modinatun-nabi",
+            "title": "হিজরতের সেই মাহেন্দ্রক্ষণ : ইয়াসরিব যখন ‘মদিনাতুন নবী’ —আনসার সিরিজ-০৬",
+            "excerpt": "আকাবার শপথের পর ইয়াসরিব কীভাবে হয়ে উঠল মদিনাতুন নবী? পড়ুন ইসলামের ইতিহাসের সেই রুদ্ধশ্বাস হিজরতের গাথা, সাহাবীদের ত্যাগ",
             "featuredImage": {
-                "url": "https://dev.data.muslimsday.com/appdata/blog/media/2026/11/9cae6172-ccb4-400f-bc1d-1fee419f3181.avif",
+                "url": "https://dev.data.muslimsday.com/appdata/blog/media/2026/11/ed47bccc-36a2-46cb-98a9-437bb0622add.jpg",
                 "alt": "",
                 "width": 800,
                 "height": 450
@@ -188,14 +188,14 @@
                 }
             ],
             "isSticky": false,
-            "publishedAt": "2026-06-21T09:13:14+00:00",
-            "updatedAt": "2026-11-16T13:24:58+00:00",
-            "readingTimeMinutes": 7,
-            "contentHash": "f560829d610c7e28e9ac2d84e39c643e780fa9ef1b7a1945a86788464ead2c98",
-            "url": "https://muslimsday.com/bn/blog/jokhon-madina-holo_okhondo_pariber",
-            "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/jokhon-madina-holo_okhondo_pariber.json",
-            "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/jokhon-madina-holo_okhondo_pariber.html",
-            "reads": 2
+            "publishedAt": "2026-06-19T05:02:27+00:00",
+            "updatedAt": "2026-11-16T13:23:28+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "c956b47beb62b562f60f7c1e4b4bf7d25a587b75bdc7eda4a62098eddebec867",
+            "url": "https://muslimsday.com/bn/blog/yasrib-jokhon-modinatun-nabi",
+            "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/yasrib-jokhon-modinatun-nabi.json",
+            "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/yasrib-jokhon-modinatun-nabi.html",
+            "reads": 3
         }
     ]
 }
