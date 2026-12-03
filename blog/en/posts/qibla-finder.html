@@ -6,13 +6,13 @@
 <title>Qibla Compass vs GPS-Based Qibla Finder: Which Is More Accurate?</title>
 <meta name="description" content="Get to know the real differences between the Qibla finder; traditional and digital ones. How technologies make life easier to find qibla direction.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large">
-<link rel="canonical" href="https://muslimsday.com/blog/qibla-finder">
-<link rel="alternate" hreflang="en" href="https://muslimsday.com/blog/qibla-finder">
-<link rel="alternate" hreflang="x-default" href="https://muslimsday.com/blog/qibla-finder">
+<link rel="canonical" href="https://dev.muslimsday.com/blog/qibla-finder">
+<link rel="alternate" hreflang="en" href="https://dev.muslimsday.com/blog/qibla-finder">
+<link rel="alternate" hreflang="x-default" href="https://dev.muslimsday.com/blog/qibla-finder">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Qibla Compass vs GPS-Based Qibla Finder: Which Is More Accurate?">
 <meta property="og:description" content="Get to know the real differences between the Qibla finder; traditional and digital ones. How technologies make life easier to find qibla direction.">
-<meta property="og:url" content="https://muslimsday.com/blog/qibla-finder">
+<meta property="og:url" content="https://dev.muslimsday.com/blog/qibla-finder">
 <meta property="og:site_name" content="Muslims Day">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://dev.data.muslimsday.com/appdata/blog/media/2026/11/eaca74d2-af7c-4f9c-9949-19cd8281e845.jpg">
@@ -23,8 +23,8 @@
 <meta name="twitter:title" content="Qibla Compass vs GPS-Based Qibla Finder: Which Is More Accurate?">
 <meta name="twitter:description" content="Get to know the real differences between the Qibla finder; traditional and digital ones. How technologies make life easier to find qibla direction.">
 <meta name="twitter:image" content="https://dev.data.muslimsday.com/appdata/blog/media/2026/11/eaca74d2-af7c-4f9c-9949-19cd8281e845.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Qibla Compass vs GPS-Based Qibla Finder: Which Is More Accurate?","description":"Get to know the real differences between the Qibla finder; traditional and digital ones. How technologies make life easier to find qibla direction.","url":"https://muslimsday.com/blog/qibla-finder","mainEntityOfPage":{"@type":"WebPage","@id":"https://muslimsday.com/blog/qibla-finder"},"inLanguage":"en","wordCount":1612,"publisher":{"@type":"Organization","name":"Muslims Day","url":"https://muslimsday.com","logo":{"@type":"ImageObject","url":"https://muslimsday.com/favicon.svg"}},"datePublished":"2026-07-28T09:05:11+00:00","dateModified":"2026-11-16T13:21:28+00:00","image":"https://dev.data.muslimsday.com/appdata/blog/media/2026/11/eaca74d2-af7c-4f9c-9949-19cd8281e845.jpg","author":{"@type":"Person","name":"Shafayat"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Muslims Day","item":"https://muslimsday.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://muslimsday.com/blog"},{"@type":"ListItem","position":3,"name":"Education","item":"https://muslimsday.com/blog/category/education"},{"@type":"ListItem","position":4,"name":"Qibla Compass vs GPS-Based Qibla Finder: Which Is More Accurate?","item":"https://muslimsday.com/blog/qibla-finder"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Qibla Compass vs GPS-Based Qibla Finder: Which Is More Accurate?","description":"Get to know the real differences between the Qibla finder; traditional and digital ones. How technologies make life easier to find qibla direction.","url":"https://dev.muslimsday.com/blog/qibla-finder","mainEntityOfPage":{"@type":"WebPage","@id":"https://dev.muslimsday.com/blog/qibla-finder"},"inLanguage":"en","wordCount":1612,"publisher":{"@type":"Organization","name":"Muslims Day","url":"https://muslimsday.com","logo":{"@type":"ImageObject","url":"https://muslimsday.com/favicon.svg"}},"datePublished":"2026-07-28T09:05:11+00:00","dateModified":"2026-11-16T13:21:28+00:00","image":"https://dev.data.muslimsday.com/appdata/blog/media/2026/11/eaca74d2-af7c-4f9c-9949-19cd8281e845.jpg","author":{"@type":"Person","name":"Shafayat"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Muslims Day","item":"https://dev.muslimsday.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://dev.muslimsday.com/blog"},{"@type":"ListItem","position":3,"name":"Education","item":"https://dev.muslimsday.com/blog/category/education"},{"@type":"ListItem","position":4,"name":"Qibla Compass vs GPS-Based Qibla Finder: Which Is More Accurate?","item":"https://dev.muslimsday.com/blog/qibla-finder"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Hind+Siliguri:wght@400;600;700&family=Amiri&display=swap">
@@ -378,7 +378,16 @@ html.md-dark .md-document { background: #0d131c; }
 .md-document .md-article__reads::before { content: ' · '; }
 
 /* Ad slots */
-.md-blog-content .md-ad { margin-block: 0 1.5em; text-align: center; overflow: hidden; }
+.md-blog-content .md-ad { margin-block: 0 1.5em; text-align: center; overflow: hidden; min-height: 250px; }
+/* Once the ad fills, size to the creative: a 320x50 banner must not keep the 250px reserve. */
+.md-blog-content .md-ad:has([data-filled="1"]),
+.md-blog-content .md-ad--filled { min-height: 0; }
+/* Collapse as soon as the ad tag reports no fill, or the isolated copy measures zero. */
+.md-blog-content .md-ad:has([data-nofill="1"]),
+.md-blog-content .md-ad--empty { min-height: 0; margin-block: 0; }
+/* Reserve height until the frame's resize script sets its inline height (which wins). */
+.md-blog-content .md-ad--isolated iframe { display: block; width: 100%; height: 250px; border: 0; }
+.md-blog-content .md-ad--preview { min-height: 0; }
 .md-blog-content .md-ad--preview iframe { width: 100%; min-height: 120px; border: 1px dashed var(--md-border); border-radius: 8px; background: var(--md-surface); }
 
 </style>

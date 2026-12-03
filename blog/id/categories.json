@@ -8,7 +8,7 @@
         "count": 0,
         "totalPosts": 0,
         "totalPages": 1,
-        "url": "https://muslimsday.com/id/blog/category/মাসআলা",
+        "url": "https://dev.muslimsday.com/id/blog/category/মাসআলা",
         "pagesUrlPattern": "https://dev.data.muslimsday.com/appdata/blog/id/categories/মাসআলা/pages/{page}.json"
     },
     {
@@ -20,7 +20,7 @@
         "count": 0,
         "totalPosts": 0,
         "totalPages": 1,
-        "url": "https://muslimsday.com/id/blog/category/updates",
+        "url": "https://dev.muslimsday.com/id/blog/category/updates",
         "pagesUrlPattern": "https://dev.data.muslimsday.com/appdata/blog/id/categories/updates/pages/{page}.json"
     },
     {
@@ -32,7 +32,7 @@
         "count": 0,
         "totalPosts": 0,
         "totalPages": 1,
-        "url": "https://muslimsday.com/id/blog/category/education",
+        "url": "https://dev.muslimsday.com/id/blog/category/education",
         "pagesUrlPattern": "https://dev.data.muslimsday.com/appdata/blog/id/categories/education/pages/{page}.json"
     },
     {
@@ -44,7 +44,7 @@
         "count": 0,
         "totalPosts": 0,
         "totalPages": 1,
-        "url": "https://muslimsday.com/id/blog/category/masnun-dua",
+        "url": "https://dev.muslimsday.com/id/blog/category/masnun-dua",
         "pagesUrlPattern": "https://dev.data.muslimsday.com/appdata/blog/id/categories/masnun-dua/pages/{page}.json"
     },
     {
@@ -56,7 +56,7 @@
         "count": 0,
         "totalPosts": 0,
         "totalPages": 1,
-        "url": "https://muslimsday.com/id/blog/category/quranic-education",
+        "url": "https://dev.muslimsday.com/id/blog/category/quranic-education",
         "pagesUrlPattern": "https://dev.data.muslimsday.com/appdata/blog/id/categories/quranic-education/pages/{page}.json"
     },
     {
@@ -68,7 +68,7 @@
         "count": 0,
         "totalPosts": 0,
         "totalPages": 1,
-        "url": "https://muslimsday.com/id/blog/category/story",
+        "url": "https://dev.muslimsday.com/id/blog/category/story",
         "pagesUrlPattern": "https://dev.data.muslimsday.com/appdata/blog/id/categories/story/pages/{page}.json"
     },
     {
@@ -80,7 +80,7 @@
         "count": 0,
         "totalPosts": 0,
         "totalPages": 1,
-        "url": "https://muslimsday.com/id/blog/category/ইসলামের-ইতিহাস",
+        "url": "https://dev.muslimsday.com/id/blog/category/ইসলামের-ইতিহাস",
         "pagesUrlPattern": "https://dev.data.muslimsday.com/appdata/blog/id/categories/ইসলামের-ইতিহাস/pages/{page}.json"
     },
     {
@@ -92,7 +92,7 @@
         "count": 0,
         "totalPosts": 0,
         "totalPages": 1,
-        "url": "https://muslimsday.com/id/blog/category/আনসার-সাহাবীগণ",
+        "url": "https://dev.muslimsday.com/id/blog/category/আনসার-সাহাবীগণ",
         "pagesUrlPattern": "https://dev.data.muslimsday.com/appdata/blog/id/categories/আনসার-সাহাবীগণ/pages/{page}.json"
     },
     {
@@ -104,7 +104,7 @@
         "count": 0,
         "totalPosts": 0,
         "totalPages": 1,
-        "url": "https://muslimsday.com/id/blog/category/অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
+        "url": "https://dev.muslimsday.com/id/blog/category/অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
         "pagesUrlPattern": "https://dev.data.muslimsday.com/appdata/blog/id/categories/অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq/pages/{page}.json"
     },
     {
@@ -116,7 +116,7 @@
         "count": 0,
         "totalPosts": 0,
         "totalPages": 1,
-        "url": "https://muslimsday.com/id/blog/category/মাসআলা",
+        "url": "https://dev.muslimsday.com/id/blog/category/মাসআলা",
         "pagesUrlPattern": "https://dev.data.muslimsday.com/appdata/blog/id/categories/মাসআলা/pages/{page}.json"
     },
     {
@@ -128,7 +128,7 @@
         "count": 0,
         "totalPosts": 0,
         "totalPages": 1,
-        "url": "https://muslimsday.com/id/blog/category/যাকাত-ফিতরা",
+        "url": "https://dev.muslimsday.com/id/blog/category/যাকাত-ফিতরা",
         "pagesUrlPattern": "https://dev.data.muslimsday.com/appdata/blog/id/categories/যাকাত-ফিতরা/pages/{page}.json"
     },
     {
@@ -140,7 +140,7 @@
         "count": 0,
         "totalPosts": 0,
         "totalPages": 1,
-        "url": "https://muslimsday.com/id/blog/category/halal",
+        "url": "https://dev.muslimsday.com/id/blog/category/halal",
         "pagesUrlPattern": "https://dev.data.muslimsday.com/appdata/blog/id/categories/halal/pages/{page}.json"
     },
     {
@@ -152,7 +152,7 @@
         "count": 0,
         "totalPosts": 0,
         "totalPages": 1,
-        "url": "https://muslimsday.com/id/blog/category/selected-article",
+        "url": "https://dev.muslimsday.com/id/blog/category/selected-article",
         "pagesUrlPattern": "https://dev.data.muslimsday.com/appdata/blog/id/categories/selected-article/pages/{page}.json"
     }
 ]

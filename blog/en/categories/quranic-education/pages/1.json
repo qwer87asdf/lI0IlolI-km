@@ -41,7 +41,7 @@
             "updatedAt": "2026-11-16T13:20:39+00:00",
             "readingTimeMinutes": 10,
             "contentHash": "39c967190e3f27b7373b6fb323e645a64b27d1c6de07b8a6c8e2342e042aa2d6",
-            "url": "https://muslimsday.com/blog/muslim-lifestyle-apps",
+            "url": "https://dev.muslimsday.com/blog/muslim-lifestyle-apps",
             "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/muslim-lifestyle-apps.json",
             "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/muslim-lifestyle-apps.html"
         },
@@ -89,7 +89,7 @@
             "updatedAt": "2026-11-16T13:20:44+00:00",
             "readingTimeMinutes": 9,
             "contentHash": "14d9af2b3049cb1ffeb9663a2f166d60a8c025ef4257261d8289a52a76f49622",
-            "url": "https://muslimsday.com/blog/sahabi-tree",
+            "url": "https://dev.muslimsday.com/blog/sahabi-tree",
             "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/sahabi-tree.json",
             "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/sahabi-tree.html"
         },
@@ -131,7 +131,7 @@
             "updatedAt": "2026-11-16T13:21:07+00:00",
             "readingTimeMinutes": 9,
             "contentHash": "2d03c928d0b0b8cf551a9f475daf973fbb958f4331aca696224fad365f569d98",
-            "url": "https://muslimsday.com/blog/surah-yaseen-heart-of-quran",
+            "url": "https://dev.muslimsday.com/blog/surah-yaseen-heart-of-quran",
             "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/surah-yaseen-heart-of-quran.json",
             "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/surah-yaseen-heart-of-quran.html"
         },
@@ -173,7 +173,7 @@
             "updatedAt": "2026-11-16T13:21:28+00:00",
             "readingTimeMinutes": 9,
             "contentHash": "bd7f9a7ec3e59672aeb3656e621355978527a16cf6338f3f37e4a21a1fb998cd",
-            "url": "https://muslimsday.com/blog/qibla-finder",
+            "url": "https://dev.muslimsday.com/blog/qibla-finder",
             "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/qibla-finder.json",
             "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/qibla-finder.html"
         },
@@ -215,7 +215,7 @@
             "updatedAt": "2026-11-16T13:22:00+00:00",
             "readingTimeMinutes": 9,
             "contentHash": "6cf8cdc4dab2822f92a0ddc1436f13d0f836ce67aebc4b252020dfb05493dc79",
-            "url": "https://muslimsday.com/blog/short-vs-long-dua-qunoot",
+            "url": "https://dev.muslimsday.com/blog/short-vs-long-dua-qunoot",
             "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/short-vs-long-dua-qunoot.json",
             "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/short-vs-long-dua-qunoot.html"
         },
@@ -257,7 +257,7 @@
             "updatedAt": "2026-11-16T13:22:53+00:00",
             "readingTimeMinutes": 6,
             "contentHash": "1659ea51faa8835a1b3a19c4c25b9129a5383feb42515cfb51c04484ec2702d5",
-            "url": "https://muslimsday.com/blog/when-was-the-quran-written",
+            "url": "https://dev.muslimsday.com/blog/when-was-the-quran-written",
             "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/when-was-the-quran-written.json",
             "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/when-was-the-quran-written.html"
         },
@@ -299,7 +299,7 @@
             "updatedAt": "2026-11-16T13:24:58+00:00",
             "readingTimeMinutes": 9,
             "contentHash": "4f902c3d8e8ec02753bb60c48844b9c985cfd150355152fd6906b7df2ac26054",
-            "url": "https://muslimsday.com/blog/istikhara-dua",
+            "url": "https://dev.muslimsday.com/blog/istikhara-dua",
             "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/istikhara-dua.json",
             "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/istikhara-dua.html"
         }

@@ -35,7 +35,7 @@
             "updatedAt": "2026-11-16T13:23:24+00:00",
             "readingTimeMinutes": 7,
             "contentHash": "37d6d20726fda6d7a1cd9187ec2337c0f190890d9054adab0b4bbdecca900528",
-            "url": "https://muslimsday.com/bn/blog/jihader-prathomik-prostuti",
+            "url": "https://dev.muslimsday.com/bn/blog/jihader-prathomik-prostuti",
             "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/jihader-prathomik-prostuti.json",
             "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/jihader-prathomik-prostuti.html"
         },
@@ -71,7 +71,7 @@
             "updatedAt": "2026-11-16T13:24:58+00:00",
             "readingTimeMinutes": 7,
             "contentHash": "f560829d610c7e28e9ac2d84e39c643e780fa9ef1b7a1945a86788464ead2c98",
-            "url": "https://muslimsday.com/bn/blog/jokhon-madina-holo_okhondo_pariber",
+            "url": "https://dev.muslimsday.com/bn/blog/jokhon-madina-holo_okhondo_pariber",
             "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/jokhon-madina-holo_okhondo_pariber.json",
             "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/jokhon-madina-holo_okhondo_pariber.html"
         },
@@ -107,7 +107,7 @@
             "updatedAt": "2026-11-16T13:23:28+00:00",
             "readingTimeMinutes": 6,
             "contentHash": "c956b47beb62b562f60f7c1e4b4bf7d25a587b75bdc7eda4a62098eddebec867",
-            "url": "https://muslimsday.com/bn/blog/yasrib-jokhon-modinatun-nabi",
+            "url": "https://dev.muslimsday.com/bn/blog/yasrib-jokhon-modinatun-nabi",
             "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/yasrib-jokhon-modinatun-nabi.json",
             "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/yasrib-jokhon-modinatun-nabi.html"
         },
@@ -143,7 +143,7 @@
             "updatedAt": "2026-11-16T13:23:32+00:00",
             "readingTimeMinutes": 7,
             "contentHash": "bba5c784c339712c90786616c130a93a4df40f1d9e221f3bf32d868567a2139c",
-            "url": "https://muslimsday.com/bn/blog/ditio-akabar-sopoth",
+            "url": "https://dev.muslimsday.com/bn/blog/ditio-akabar-sopoth",
             "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/ditio-akabar-sopoth.json",
             "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/ditio-akabar-sopoth.html"
         },
@@ -179,7 +179,7 @@
             "updatedAt": "2026-11-16T13:23:36+00:00",
             "readingTimeMinutes": 8,
             "contentHash": "7e5106e282e2207c329eb1d11ef21cf9a7eb317afba8745ca01e19894eac2ef4",
-            "url": "https://muslimsday.com/bn/blog/story-of-ansar-sahabi-4",
+            "url": "https://dev.muslimsday.com/bn/blog/story-of-ansar-sahabi-4",
             "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-4.json",
             "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-4.html"
         },
@@ -215,7 +215,7 @@
             "updatedAt": "2026-11-16T13:23:41+00:00",
             "readingTimeMinutes": 6,
             "contentHash": "bbf7e2d87ebb75055769c699604132a14094489ee8f3520a5cfe7da40044c9f4",
-            "url": "https://muslimsday.com/bn/blog/story-of-ansar-sahabi-3",
+            "url": "https://dev.muslimsday.com/bn/blog/story-of-ansar-sahabi-3",
             "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-3.json",
             "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-3.html"
         },
@@ -251,7 +251,7 @@
             "updatedAt": "2026-11-16T13:23:41+00:00",
             "readingTimeMinutes": 8,
             "contentHash": "58f0e126a82c8686b2fa13bcfc78995f3907d55d1baf4df64d30487b5e127175",
-            "url": "https://muslimsday.com/bn/blog/story-of-ansar-sahabi-2",
+            "url": "https://dev.muslimsday.com/bn/blog/story-of-ansar-sahabi-2",
             "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-2.json",
             "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-2.html"
         },
@@ -287,7 +287,7 @@
             "updatedAt": "2026-11-16T13:23:41+00:00",
             "readingTimeMinutes": 5,
             "contentHash": "38ec83eb8dd8c8311f5df05c2eba5304fd10f9e84ea5b5a9218dcbf7fd3ae424",
-            "url": "https://muslimsday.com/bn/blog/story-of-ansar-sahabi-1",
+            "url": "https://dev.muslimsday.com/bn/blog/story-of-ansar-sahabi-1",
             "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-1.json",
             "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-1.html"
         }

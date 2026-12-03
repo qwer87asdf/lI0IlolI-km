@@ -6,13 +6,13 @@
 <title>The Story of Bahira the Monk and the Sahabi Tree: What Really Happened</title>
 <meta name="description" content="Know the real story of Sahabi tree in Jordan. The 1,500-Year-Old Tree That Sheltered Prophet Muhammad ﷺ">
 <meta name="robots" content="index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large">
-<link rel="canonical" href="https://muslimsday.com/blog/sahabi-tree">
-<link rel="alternate" hreflang="en" href="https://muslimsday.com/blog/sahabi-tree">
-<link rel="alternate" hreflang="x-default" href="https://muslimsday.com/blog/sahabi-tree">
+<link rel="canonical" href="https://dev.muslimsday.com/blog/sahabi-tree">
+<link rel="alternate" hreflang="en" href="https://dev.muslimsday.com/blog/sahabi-tree">
+<link rel="alternate" hreflang="x-default" href="https://dev.muslimsday.com/blog/sahabi-tree">
 <meta property="og:type" content="article">
 <meta property="og:title" content="The Story of Bahira the Monk and the Sahabi Tree: What Really Happened">
 <meta property="og:description" content="Know the real story of Sahabi tree in Jordan. The 1,500-Year-Old Tree That Sheltered Prophet Muhammad ﷺ">
-<meta property="og:url" content="https://muslimsday.com/blog/sahabi-tree">
+<meta property="og:url" content="https://dev.muslimsday.com/blog/sahabi-tree">
 <meta property="og:site_name" content="Muslims Day">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://dev.data.muslimsday.com/appdata/blog/media/2026/11/32d91ee7-febe-4846-8e13-ea9dd97ed0cb.jpg">
@@ -23,8 +23,8 @@
 <meta name="twitter:title" content="The Story of Bahira the Monk and the Sahabi Tree: What Really Happened">
 <meta name="twitter:description" content="Know the real story of Sahabi tree in Jordan. The 1,500-Year-Old Tree That Sheltered Prophet Muhammad ﷺ">
 <meta name="twitter:image" content="https://dev.data.muslimsday.com/appdata/blog/media/2026/11/32d91ee7-febe-4846-8e13-ea9dd97ed0cb.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"The Story of Bahira the Monk and the Sahabi Tree: What Really Happened","description":"Know the real story of Sahabi tree in Jordan. The 1,500-Year-Old Tree That Sheltered Prophet Muhammad ﷺ","url":"https://muslimsday.com/blog/sahabi-tree","mainEntityOfPage":{"@type":"WebPage","@id":"https://muslimsday.com/blog/sahabi-tree"},"inLanguage":"en","wordCount":1647,"publisher":{"@type":"Organization","name":"Muslims Day","url":"https://muslimsday.com","logo":{"@type":"ImageObject","url":"https://muslimsday.com/favicon.svg"}},"datePublished":"2026-07-30T08:36:34+00:00","dateModified":"2026-11-16T13:20:44+00:00","image":"https://dev.data.muslimsday.com/appdata/blog/media/2026/11/32d91ee7-febe-4846-8e13-ea9dd97ed0cb.jpg","author":{"@type":"Person","name":"Shafayat"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Muslims Day","item":"https://muslimsday.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://muslimsday.com/blog"},{"@type":"ListItem","position":3,"name":"Education","item":"https://muslimsday.com/blog/category/education"},{"@type":"ListItem","position":4,"name":"The Story of Bahira the Monk and the Sahabi Tree: What Really Happened","item":"https://muslimsday.com/blog/sahabi-tree"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"The Story of Bahira the Monk and the Sahabi Tree: What Really Happened","description":"Know the real story of Sahabi tree in Jordan. The 1,500-Year-Old Tree That Sheltered Prophet Muhammad ﷺ","url":"https://dev.muslimsday.com/blog/sahabi-tree","mainEntityOfPage":{"@type":"WebPage","@id":"https://dev.muslimsday.com/blog/sahabi-tree"},"inLanguage":"en","wordCount":1647,"publisher":{"@type":"Organization","name":"Muslims Day","url":"https://muslimsday.com","logo":{"@type":"ImageObject","url":"https://muslimsday.com/favicon.svg"}},"datePublished":"2026-07-30T08:36:34+00:00","dateModified":"2026-11-16T13:20:44+00:00","image":"https://dev.data.muslimsday.com/appdata/blog/media/2026/11/32d91ee7-febe-4846-8e13-ea9dd97ed0cb.jpg","author":{"@type":"Person","name":"Shafayat"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Muslims Day","item":"https://dev.muslimsday.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://dev.muslimsday.com/blog"},{"@type":"ListItem","position":3,"name":"Education","item":"https://dev.muslimsday.com/blog/category/education"},{"@type":"ListItem","position":4,"name":"The Story of Bahira the Monk and the Sahabi Tree: What Really Happened","item":"https://dev.muslimsday.com/blog/sahabi-tree"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Hind+Siliguri:wght@400;600;700&family=Amiri&display=swap">
@@ -378,7 +378,16 @@ html.md-dark .md-document { background: #0d131c; }
 .md-document .md-article__reads::before { content: ' · '; }
 
 /* Ad slots */
-.md-blog-content .md-ad { margin-block: 0 1.5em; text-align: center; overflow: hidden; }
+.md-blog-content .md-ad { margin-block: 0 1.5em; text-align: center; overflow: hidden; min-height: 250px; }
+/* Once the ad fills, size to the creative: a 320x50 banner must not keep the 250px reserve. */
+.md-blog-content .md-ad:has([data-filled="1"]),
+.md-blog-content .md-ad--filled { min-height: 0; }
+/* Collapse as soon as the ad tag reports no fill, or the isolated copy measures zero. */
+.md-blog-content .md-ad:has([data-nofill="1"]),
+.md-blog-content .md-ad--empty { min-height: 0; margin-block: 0; }
+/* Reserve height until the frame's resize script sets its inline height (which wins). */
+.md-blog-content .md-ad--isolated iframe { display: block; width: 100%; height: 250px; border: 0; }
+.md-blog-content .md-ad--preview { min-height: 0; }
 .md-blog-content .md-ad--preview iframe { width: 100%; min-height: 120px; border: 1px dashed var(--md-border); border-radius: 8px; background: var(--md-surface); }
 
 </style>
