@@ -29,6 +29,45 @@
             }
         },
         {
+            "id": "parenting-webinar-ansar-bn",
+            "icon": "https://data.muslimsday.com/appdata/image/muslims-day-logo.png",
+            "title": "শুরু হচ্ছে, প্যারেন্টিং-এর আধুনিক চ্যালেঞ্জ বিষয়ক আনসার স্পেশাল লাইভ ওয়েবিনার!",
+            "description": "জয়েন হতে এখনই ট্যাপ করুন।",
+            "startTime": 1796481600000,
+            "endTime": 1796485800000,
+            "isActive": true,
+            "priority": 130,
+            "supportedCountries": [],
+            "action": {
+                "type": "web",
+                "url": "https://us06web.zoom.us/j/89296452906?pwd=EchFpMzx7bhsV4kqnUYgnJuILbHfBb.1"
+            },
+            "targeting": {
+                "payment": {
+                    "rules": [
+                        {
+                            "audience": "ansar"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "parenting-webinar-others-bn",
+            "icon": "https://data.muslimsday.com/appdata/image/muslims-day-logo.png",
+            "title": "শুরু হচ্ছে, প্যারেন্টিং-এর আধুনিক চ্যালেঞ্জ বিষয়ক আনসার স্পেশাল লাইভ ওয়েবিনার!",
+            "description": "জয়েন হতে এখনই ফেসবুক পেজে যান",
+            "startTime": 1796481600000,
+            "endTime": 1796485800000,
+            "isActive": true,
+            "priority": 130,
+            "supportedCountries": [],
+            "action": {
+                "type": "web",
+                "url": "https://www.facebook.com/share/1eVxrHDzkG/"
+            }
+        },
+        {
             "id": "surah-mashq-live-sun-night-bn",
             "icon": "https://data.muslimsday.com/appdata/image/flat-quran-icon-with-clean-style-vector-tcymwOGJ.jpg",
             "title": "🔴 পুরুষদের জন্য কুরআন শুদ্ধীকরণ ক্লাস (Free)",
