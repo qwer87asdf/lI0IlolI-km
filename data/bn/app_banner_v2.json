@@ -74,7 +74,7 @@
             "description": "লাইভ ক্লাস শুরু : রাত ৯টা থেকে",
             "startTime": 1794720600000,
             "endTime": 1797357540000,
-            "isActive": true,
+            "isActive": false,
             "priority": 120,
             "supportedCountries": [],
             "action": {
