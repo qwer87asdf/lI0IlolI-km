@@ -144,6 +144,11 @@
     "updated_at": 1795938957862
   },
   {
+    "name": "fiqh",
+    "url": "appdata/data/{lang}/fiqh.json",
+    "updated_at": 1796550230995
+  },
+  {
     "name": "assistant",
     "url": "appdata/data/assistant.json",
     "updated_at": 1796542295233
