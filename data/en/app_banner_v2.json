@@ -1,34 +1,6 @@
 {
     "events": [
         {
-            "id": "amal-day-monday-en",
-            "icon": "https://data.muslimsday.com/appdata/image/open-book-quill-icon-literature-writing-education-symbol-stylized-illustration-open-book-quill-pen-375960597-W8AC3mOF.webp",
-            "title": "It's Monday, the day our deeds are presented",
-            "description": "Join hundreds of thousands of Muslims in worship, wholeheartedly!",
-            "startTime": 1795949160000,
-            "endTime": 1803967200000,
-            "isActive": true,
-            "priority": 200,
-            "supportedCountries": [],
-            "action": {
-                "type": "web",
-                "url": "https://id.kahf.co/amal-day/muslimsday?custom_utm=muslimsdayappbanner"
-            },
-            "schedule": {
-                "type": "recurring",
-                "timezone": null,
-                "recurrence": {
-                    "frequency": "weekly",
-                    "window": {
-                        "startDay": "SUNDAY",
-                        "startTime": "17:00",
-                        "endDay": "MONDAY",
-                        "endTime": "17:00"
-                    }
-                }
-            }
-        },
-        {
             "id": "Surah-mashq-live-sun-night-en",
             "icon": "https://data.muslimsday.com/appdata/image/flat-quran-icon-with-clean-style-vector-HQHV8pla.jpg",
             "title": "🔴 Quran Recitation & Correction Class for Men (Free)",
@@ -36,7 +8,7 @@
             "startTime": 1794720600000,
             "endTime": 1797357540000,
             "isActive": true,
-            "priority": 120,
+            "priority": 200,
             "supportedCountries": [],
             "action": {
                 "type": "web",
@@ -59,6 +31,34 @@
                         "startTime": "19:00",
                         "endDay": "SUNDAY",
                         "endTime": "21:45"
+                    }
+                }
+            }
+        },
+        {
+            "id": "amal-day-monday-en",
+            "icon": "https://data.muslimsday.com/appdata/image/open-book-quill-icon-literature-writing-education-symbol-stylized-illustration-open-book-quill-pen-375960597-W8AC3mOF.webp",
+            "title": "It's Monday, the day our deeds are presented",
+            "description": "Join hundreds of thousands of Muslims in worship, wholeheartedly!",
+            "startTime": 1795949160000,
+            "endTime": 1803967200000,
+            "isActive": true,
+            "priority": 120,
+            "supportedCountries": [],
+            "action": {
+                "type": "web",
+                "url": "https://id.kahf.co/amal-day/muslimsday?custom_utm=muslimsdayappbanner"
+            },
+            "schedule": {
+                "type": "recurring",
+                "timezone": null,
+                "recurrence": {
+                    "frequency": "weekly",
+                    "window": {
+                        "startDay": "SUNDAY",
+                        "startTime": "17:00",
+                        "endDay": "MONDAY",
+                        "endTime": "17:00"
                     }
                 }
             }

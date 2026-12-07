@@ -1,29 +1,36 @@
 {
     "events": [
         {
-            "id": "amal-day-monday-bn",
-            "icon": "https://data.muslimsday.com/appdata/image/amal-day-monday-FES3B43I.png",
-            "title": "আজ সোমবার, বান্দার আমল পেশ করার দিন",
-            "description": "লক্ষ মুসলিমের ইবাদতে আপনার অংশগ্রহণ হোক স্বতঃস্ফূর্ত!",
-            "startTime": 1795949160000,
-            "endTime": 1803967200000,
+            "id": "surah-mashq-live-sun-night-bn",
+            "icon": "https://data.muslimsday.com/appdata/image/flat-quran-icon-with-clean-style-vector-tcymwOGJ.jpg",
+            "title": "🔴 পুরুষদের জন্য কুরআন শুদ্ধীকরণ ক্লাস (Free)",
+            "description": "লাইভ ক্লাস শুরু : রাত ৯টা থেকে",
+            "startTime": 1794720600000,
+            "endTime": 1797357540000,
             "isActive": true,
             "priority": 200,
             "supportedCountries": [],
             "action": {
                 "type": "web",
-                "url": "https://id.kahf.co/amal-day/muslimsday?custom_utm=muslimsdayappbanner"
+                "url": "https://us06web.zoom.us/j/87155790312?pwd=yBvl7Kl7MZv4srJo0B9FcMJL62ce5m.1"
             },
             "schedule": {
                 "type": "recurring",
-                "timezone": null,
+                "timezone": "Asia/Dhaka",
+                "startDate": null,
+                "endDate": null,
+                "startTime": null,
+                "endTime": null,
                 "recurrence": {
                     "frequency": "weekly",
+                    "dayOfMonth": null,
+                    "startTime": null,
+                    "endTime": null,
                     "window": {
                         "startDay": "SUNDAY",
-                        "startTime": "17:00",
-                        "endDay": "MONDAY",
-                        "endTime": "17:00"
+                        "startTime": "19:00",
+                        "endDay": "SUNDAY",
+                        "endTime": "21:45"
                     }
                 }
             }
@@ -68,36 +75,29 @@
             }
         },
         {
-            "id": "surah-mashq-live-sun-night-bn",
-            "icon": "https://data.muslimsday.com/appdata/image/flat-quran-icon-with-clean-style-vector-tcymwOGJ.jpg",
-            "title": "🔴 পুরুষদের জন্য কুরআন শুদ্ধীকরণ ক্লাস (Free)",
-            "description": "লাইভ ক্লাস শুরু : রাত ৯টা থেকে",
-            "startTime": 1794720600000,
-            "endTime": 1797357540000,
-            "isActive": false,
+            "id": "amal-day-monday-bn",
+            "icon": "https://data.muslimsday.com/appdata/image/amal-day-monday-FES3B43I.png",
+            "title": "আজ সোমবার, বান্দার আমল পেশ করার দিন",
+            "description": "লক্ষ মুসলিমের ইবাদতে আপনার অংশগ্রহণ হোক স্বতঃস্ফূর্ত!",
+            "startTime": 1795949160000,
+            "endTime": 1803967200000,
+            "isActive": true,
             "priority": 120,
             "supportedCountries": [],
             "action": {
                 "type": "web",
-                "url": "https://us06web.zoom.us/j/87155790312?pwd=yBvl7Kl7MZv4srJo0B9FcMJL62ce5m.1"
+                "url": "https://id.kahf.co/amal-day/muslimsday?custom_utm=muslimsdayappbanner"
             },
             "schedule": {
                 "type": "recurring",
-                "timezone": "Asia/Dhaka",
-                "startDate": null,
-                "endDate": null,
-                "startTime": null,
-                "endTime": null,
+                "timezone": null,
                 "recurrence": {
                     "frequency": "weekly",
-                    "dayOfMonth": null,
-                    "startTime": null,
-                    "endTime": null,
                     "window": {
                         "startDay": "SUNDAY",
-                        "startTime": "19:00",
-                        "endDay": "SUNDAY",
-                        "endTime": "21:45"
+                        "startTime": "17:00",
+                        "endDay": "MONDAY",
+                        "endTime": "17:00"
                     }
                 }
             }
