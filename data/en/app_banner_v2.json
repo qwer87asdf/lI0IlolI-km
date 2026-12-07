@@ -35,7 +35,7 @@
             "description": "Live Class Starts: From 9:00 PM",
             "startTime": 1794720600000,
             "endTime": 1797357540000,
-            "isActive": false,
+            "isActive": true,
             "priority": 120,
             "supportedCountries": [],
             "action": {
