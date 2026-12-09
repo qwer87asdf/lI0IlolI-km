@@ -1,8 +1,26 @@
 [
     {
+        "id": 97,
+        "slug": "alhamdulillah",
+        "name": "Alhamdulillah",
+        "count": 1
+    },
+    {
         "id": 5,
         "slug": "dua",
         "name": "dua",
+        "count": 1
+    },
+    {
+        "id": 95,
+        "slug": "inshallah",
+        "name": "Inshallah",
+        "count": 1
+    },
+    {
+        "id": 94,
+        "slug": "islamic-phrases",
+        "name": "Islamic phrases",
         "count": 1
     },
     {
@@ -18,9 +36,21 @@
         "count": 1
     },
     {
+        "id": 96,
+        "slug": "mashallah",
+        "name": "Mashallah",
+        "count": 1
+    },
+    {
         "id": 2,
         "slug": "ramadan-2027",
         "name": "Ramadan 2027",
+        "count": 1
+    },
+    {
+        "id": 98,
+        "slug": "subhanallah",
+        "name": "SubhanAllah",
         "count": 1
     }
 ]

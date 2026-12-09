@@ -3,6 +3,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 329,
+            "translationId": 329,
+            "language": "en",
+            "slug": "inshallah-mashallah-alhamdulillah-subhanallah",
+            "title": "Inshallah, Mashallah, Alhamdulillah and SubhanAllah: What These Phrases Mean",
+            "excerpt": "Inshallah means \"if Allah wills\". Mashallah means \"what Allah has willed\". Alhamdulillah means \"all praise is for Allah\". SubhanAllah means \"glory be to Allah\".…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/1488d53c-5e5b-416a-8c5c-c49802f1088b.jpg",
+                "alt": "Four speech bubbles reading Inshallah, Mashallah, Alhamdulillah and SubhanAllah.",
+                "width": 1200,
+                "height": 675
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-09T09:12:57+00:00",
+            "updatedAt": "2026-12-09T09:12:57+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "75a0f5220fe671ba3315cef1320350afef45720af4f30c592e88094399bc57c4",
+            "url": "https://muslimsday.com/blog/inshallah-mashallah-alhamdulillah-subhanallah",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/inshallah-mashallah-alhamdulillah-subhanallah.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/inshallah-mashallah-alhamdulillah-subhanallah.html"
+        },
+        {
             "id": 287,
             "translationId": 287,
             "language": "en",
