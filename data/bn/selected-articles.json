@@ -1,5 +1,18 @@
 [
     {
+        "id": 318,
+        "slug": "20261209-sontan",
+        "title": "সন্তানের কথা মন দিয়ে শোনা: সম্পর্ক মজবুত করার এক গুরুত্বপূর্ণ অভ্যাস।",
+        "subtitle": "ব্যস্ততার ভিড়ে হারিয়ে না যাক সন্তানের না বলা কথাগুলো।",
+        "image": "https://data.muslimsday.com/appdata/notification/image/notification-6FTOyxFU.jpg",
+        "tags": [],
+        "published_at": "2026-12-09T08:51:43+00:00",
+        "content_url": "https://raw.githubusercontent.com/qwer87asdf/lI0IlolI-km/master/notification/20261209-sontan.json",
+        "author": "Muslims Day",
+        "author_image_url": "https://data.muslimsday.com/appdata/image/muslims-day-logo.png",
+        "updated_at": 1796806303
+    },
+    {
         "id": 316,
         "slug": "20261208-noyto",
         "title": "আপনি যাকে ‘আত্মসম্মান’ ভাবছেন, তা আপনার অহংকার নয় তো?",
@@ -24,6 +37,32 @@
         "author": "Muslims Day",
         "author_image_url": "https://data.muslimsday.com/appdata/image/muslims-day-logo.png",
         "updated_at": 1796634738
+    },
+    {
+        "id": 308,
+        "slug": "20261203-je04ta",
+        "title": "আপনি না থাকলেও পৃথিবীতে আপনার কিছু চিহ্ন বেঁচে থাকুক!",
+        "subtitle": "আপনার প্রতিদিনের খুব সাধারণ কিছু অভ্যাসই হতে পারে সেই উসিলা!",
+        "image": "https://data.muslimsday.com/appdata/notification/image/notification-qL8bPncr.jpg",
+        "tags": [],
+        "published_at": "2026-12-03T09:47:38+00:00",
+        "content_url": "https://raw.githubusercontent.com/qwer87asdf/lI0IlolI-km/master/notification/20261203-je04ta.json",
+        "author": "Muslims Day",
+        "author_image_url": "https://data.muslimsday.com/appdata/image/muslims-day-logo.png",
+        "updated_at": 1796722580
+    },
+    {
+        "id": 306,
+        "slug": "20261203-thame-na",
+        "title": "আপনার মৃত্যু হবে, কিন্তু আপনার রেখে যাওয়া গুনাহের নয়!",
+        "subtitle": "মৃত্যুর পরও সচল থাকা অ্যাকাউন্ট ও গোপন গুনাহের ভয়াবহ পরিণতি জেনে নিন।",
+        "image": "https://data.muslimsday.com/appdata/notification/image/notification-sJRcGjS1.jpg",
+        "tags": [],
+        "published_at": "2026-12-03T08:40:52+00:00",
+        "content_url": "https://raw.githubusercontent.com/qwer87asdf/lI0IlolI-km/master/notification/20261203-thame-na.json",
+        "author": "Muslims Day",
+        "author_image_url": "https://data.muslimsday.com/appdata/image/muslims-day-logo.png",
+        "updated_at": 1796722584
     },
     {
         "id": 300,
