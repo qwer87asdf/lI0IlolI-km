@@ -26,6 +26,32 @@
         "updated_at": 1796634760
     },
     {
+        "id": 309,
+        "slug": "20261203-4-simple",
+        "title": "Let Your Light Live On Long After You’re Gone!",
+        "subtitle": "Your simplest daily habits might just be the spark.",
+        "image": "https://data.muslimsday.com/appdata/notification/image/Daily_Habits_Lasting_Charity-Ux3XPAuu.jpg",
+        "tags": [],
+        "published_at": "2026-12-03T09:48:47+00:00",
+        "content_url": "https://raw.githubusercontent.com/qwer87asdf/lI0IlolI-km/master/notification/20261203-4-simple.json",
+        "author": "Muslims Day",
+        "author_image_url": "https://data.muslimsday.com/appdata/image/muslims-day-logo.png",
+        "updated_at": 1796722578
+    },
+    {
+        "id": 307,
+        "slug": "20261203-even-the-death",
+        "title": "You Will Die, But the Sins You Leave Behind Will Not!",
+        "subtitle": "The terrifying reality of secret sins and active accounts after death.",
+        "image": "https://data.muslimsday.com/appdata/notification/image/Sadaqah_Sayyiah__A_Grave_s_Lasting_Impact-7jLdifQw.jpg",
+        "tags": [],
+        "published_at": "2026-12-03T08:41:23+00:00",
+        "content_url": "https://raw.githubusercontent.com/qwer87asdf/lI0IlolI-km/master/notification/20261203-even-the-death.json",
+        "author": "Muslims Day",
+        "author_image_url": "https://data.muslimsday.com/appdata/image/muslims-day-logo.png",
+        "updated_at": 1796722582
+    },
+    {
         "id": 301,
         "slug": "20261201-those",
         "title": "Those Clapping for Your Married Life Today Will Laugh at You Tomorrow!",
