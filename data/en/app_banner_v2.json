@@ -67,7 +67,7 @@
             "id": "surah-mashq-live-wed-fajr-en",
             "icon": "https://data.muslimsday.com/appdata/image/flat-quran-icon-with-clean-style-vector-wtqF1xz4.jpg",
             "title": "🔴 Quran Recitation & Correction Class for Men (Free)",
-            "description": "Live Class Starts: 6:15 AM",
+            "description": "Live Class Starts: 6:30 AM",
             "startTime": 1794720600000,
             "endTime": 1797357540000,
             "isActive": true,
@@ -93,7 +93,7 @@
                         "startDay": "WEDNESDAY",
                         "startTime": "04:00",
                         "endDay": "WEDNESDAY",
-                        "endTime": "06:45"
+                        "endTime": "07:15"
                     }
                 }
             }
