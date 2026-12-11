@@ -1,0 +1,706 @@
+{
+    "books": [
+        {
+            "id": 1,
+            "slug": "bukhari",
+            "name": "صحيح البخاري",
+            "nameArabic": "صحيح البخاري",
+            "introduction": "<p><strong>نَبْذَةٌ مِنْ حَيَاةِ الْإِمَامِ الْبُخَارِيْ</strong></p>\r\n<p><strong>الوِلَادةُ:&nbsp;</strong></p>\r\n<p>وَلَدَ الْمُحَدِّثُ الْأَفْضَلُ الْإِمَامُ الْبُخَارِيُّ بَعْدَ صَلَاةِ الْجُمْعَةِ فِيْ ثَلَاثَةَ عَشْرَ مِنْ شَوَّالٍ فِيْ سَنَةِ أَرْبَعٍ وَ تِسْعِيْنَ وَ مِائَةٍ. اِسْمُهُ التَّامُّ:</p>\r\n<p>أَبُوْ عَبْدِ اللهِ محمدُ بْنُ اِسْمَاعِيْلَ بْنِ اِبْرَاهِيْمَ بْنِ الْمُغِيْرَةَ بْنِ بَرْدِزْبَةَ الْبُخَارِيُّ الْجُعْفِيُّ.</p>\r\n<p><strong>أَيَّامُ الطُّفُوْلَةِ:</strong></p>\r\n<p>فَقَدَ بَصَرُهُ فِيْ السِّنِّ الْقَلِيْلِ فَدَهِشَ أُمُّهُ وَ دَعَا اللهَ فَقَبِل اللهُ دُعَائَهَا. فَذَاتَ لَيْلَةٍ رَأَتْ فِيْ مَنَامِهَا إِبْرَاهِيْمَ عَلَيْهِ السَّلَامُ يَقُوْلُ لَهَا&nbsp;</p>\r\n<p>صَحَّ بَصَرُ وَلَدِكِ. فَرَأَتْهُ وَجَدَ بَصَرُهُ.</p>\r\n<p><strong>أَيَّامُ التَّعْلِيْمِ:</strong></p>\r\n<p>حَفِظَ الْإِمَامُ الْبُخَارِيِّ الْقُرْآنَ فِيْ صِغَرِهِ. يَشْتَاقُ إِلَى حِفْظِ الْحَدِيْثِ فِيْ السَّنَةِ الْعَشَرَةِ مِنْ عُمُرِهِ وَ كَانَتْ قُوَّةُ حِفْظِهِ قَوِيَّةً. وَقَدْ وَجَدَتْ الْوَاقِعَةُ عَنْ هَذَا. يَكْتُبُ الطُّلَّابُ الْحَدِيْثِ الَّذِيْ سَمِعُوْا مِنْ مُعَلِّمِهِمْ فِيْ الدَّرْسِ وَ لَكِنَّ الْبُخَارِيْ لَا يَكْتُبُ فَيَسْأَلُهُ التَّلَامِيْذُ لِمَ تَجْلِسُ بِغَيْرِ كِتَابٍ وَ قَلَمٍ؟ أ فِيْ هَذَا فَائِدَةٍ؟ أوَّلًا لَمْ يَجِبْ شَيْئًا. فَلَمَّا كَانَ يَسْألُهُ الطُّلَّابُ الْآخَرَ عَنْ هَذَا الْأمْرِ كَثَيْرًا أجَابَ الْبُخَارِيْ وَ قَالَ اِيْتِيْ بِالْأَحَادِيْثِ الْمَكْتُوْبِةِ لَكُمْ، فَأتُوْا بِأحَادِيْثِهِمْ. ثُمَّ أسْمَعَهُمْ تِلْكَ الْأحَادِيْثِ حِفْظًا. أعْجَبْتُ قُوَّةَ حِفْظِ الْبُخَارِيْ الْجَمِيْعِ يْوْمَئِذٍ.</p>\r\n<p>&nbsp;</p>\r\n<p><strong>تَعْلِيْمُ الْحَدَيْثِ:</strong></p>\r\n<p>قَدْ سَافَرَ الْبُخَارِيْ لِتَعْلِيْمِ الْحَدِيْثِ إلَى الْكُوْفَةِ، وَ الْبَصْرَةِ، و بَغْدَادَ، وَ الْمَدِيْنَةِ وَ فِيْ بَلَدٍ آخَرَ الَّتِيْ هِيَ مَرْكَزُ الْعِلْمِ الْمَشْهُوْرُ فِيْ الْعَالِمَ الْمُسْلِمِيِّ. صَنَّفَ كِتَبًا قَيِّمَةً كَثِيْرَةً عَنْ أمُوْرِ الْإسْلَامِ. و أفْضَلَ كِتَابَهُ فِيْ الْحَدِيْثِ صَحِيْحُ الْبُخَارِيْ. اَلْاِسْمُ التَّامُّ</p>\r\n<p>اَلْجَامِعُ الْمُسْنَدُ الصَّحِيْحُ الْمُخْتَصَرُ مِنْ اُمُوْرِ رَسُوْلِ اللَّهِ ﷺ وَ سُنَنَهِ وَ اَيَّامِهِ</p>\r\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>\r\n<p>مَا كَانَ الْإمَامُ الْبُخَارِيْ حَافِظُ الْحَدِيْثِ فَقَطْ بَلْ كَانَ إمَامًا كَبِيْرًا فِيْ الْجَرْحِ وَ التَّعْدِيْلِ مَعَ كَوْنِهِ فَقِيْهًا و مُجْتَهِدًا. وَ يُعَيِّنُهُ إمَامًا فِيْ عِلْمِ الرِّجَالِ. قَالَ الْمُحَدِّثُ الْمَشْهُوْرُ اَلْإمَامُ التِّرْمِذِيْ: مَا رَأيْتُ أحَدًا أَعْرَفَ عَنْ الْإِسْنَادِ وَ أَعْلَمَ عَنْ التَّارِيْخِ &nbsp;كَمِثْلِ مُحَمَّدِ بِنْ إِسْمَاعِيْلَ.</p>\r\n<p>وَ كَذَا قَالَ عَنْهُ أَبُوْ المُصْعَبِ:</p>\r\n<p>كَانَ مُحَمَّدُ بْنُ إِسْمَاعِيْلَ صَاحِبَ عِلْمٍ دَقِيْقٍ عَنْ الدَّيْنِ وَ فَقِيْهًا مَشْهُوْرًا عِنْدَنَا مِنْ أَحْمَدَ بْنِ حَنْبَلِ. &nbsp;&nbsp;</p>\r\n<p>كَيْفِيَّةُ نَقْلِ الْحَدِيْثِ:</p>\r\n<p>كَانَ يَغْتَسِلُ الإِمَامُ الْبُخَارِيْ قَبْلَ نَقْلِ الْحَدِيْثِ ثُمَّ صَلَّى رَكْعَتَيْنِ وَ اِسْتَخَارَ فَيَكْتُبُ حَدِيْثًا.&nbsp;</p>\r\n<p>&nbsp;</p>\r\n<p><strong>عَدَدُ الْحَدِيْثِ:</strong></p>\r\n<p>مَجْمَعُ الْحَدِيْثِ فِيْ الْبُخَارِيْ 7563 بِاِعْتِبَارِ حِسَابِ \"الْمُعْجَمُ الْمُفَهَّرَسَةُ\"، وَ بِاِعْتِبَارِ تَرْكِ التَّكْرَارِ 4000. وَ فِيْ هَذَا الْكِتَابِ سَبْعَةٌ وَ تِسْعُوْنَ (97) كِتَابًا. قَدْ سَبَرَ الْإِمَامُ الْبُخَارِيْ سِتَّ مِائَةِ أَلْفٍ حَدْيْثًا وَ بَذَلَ جُهْدَهُ سِتَّ عَشَرَةَ سَنَةً ثُمَّ صَنَّفَ هَذَا الْكِتَابَ الْمَشْهُوْرَ.&nbsp;</p>\r\n<p>مَجْدُ الصَّحِيْحِ الْبُخَارِيْ:</p>\r\n<p>إِنَّ الصَّحِيْحَ الْبُخَارِيْ أَفْضَلُ الْكُتُبِ فِيْ الْحَدِيْثِ عِنْدَ جَمِيْعِ الْمُحَدِّثِيْنَ وَ أَصَحُّ الْكُتُبِ بَعْدَ الْقُرْآنِ الْمَجِيْدِ. وَ قَدْ قِيْلَ أَصَحُّ الْكُتُبِ بَعْدَ الْقُرْآنِ تَحْتَ السَّمَاءِ الصَّحِيْحُ الْبُخَارِيْ.</p>\r\n<p>شَرْطُ نَقْلِ الصَّحِيْحِ الْبُخَارِيْ:</p>\r\n<p>قَدْ شَرَطَ الْإِمَامُ الْبُخَارِيْ فِيْ تَصْنِيْفِ كِتَابِهِ الصَّحِيْحِ الْبُخَارِيْ شَرْطَيْنِ، وَ ذَلِكَ:</p>\r\n<p>1. &nbsp; &nbsp;أَنْ يَكُوْنَ الرَّوِيْ عَادِلًا وَ مَوْثُوْقًا.</p>\r\n<p>2. &nbsp; &nbsp;أَنْ تَصِحَّ الْمُلَاقَةُ بَيْنَ الْمُعَلِّمِ وَ التِّلْمِيْذِ.</p>\r\n<p><strong>سَبَبُ تَصْنِيْفِ الصَّحِيْحِ الْبُخَارِيْ:</strong></p>\r\n<p>ثَلَاثَةُ أَسْبَابٍ مِنْ الْأَسْبَابِ مَذْكُوْرَةٌ خُصُوْصًا، وَ ذَلِكَ:</p>\r\n<p>1. &nbsp; &nbsp;قَالَ مُعَلَّمُ الْإِمَامِ الْبُخَارِيْ إِسْحَاقُ بْنُ رَاهْوَيْهِ يَوْمًا لِتَلَامِيْذِهِ: لَوْ جَمَعَ أَحَدُكُمْ الْأَحَادِيْثَ الصَّحِيْحَةَ فَقَطْ ثُمَّ صَنَّفَ كِتَابًا لَكَانَ جَيِّدًا. وَ مِنْ ذَلِكَ اِشْتَاقَ الْبُخَارِيْ إِلَى تَصْنِيْفِهِ.</p>\r\n<p>2. &nbsp; &nbsp;قَالَ الْبَعْضُ: رَأَىْ الْإِمَامُ الْبُخَارِيْ فِيْ الْمَنَامِ أَنْ أَحَادِيْثَ رَسُوْلِ اللهِ مُيِّزَتْ مِنْ الأَحَادِيْثِ الضَّعِيْفَةِ. وَ مِنْ ذَلِكَ اِشْتَاقَ الْبُخَارِيْ إِلَى تَصْنِيْفِهِ وَ تَمَّتْ إِرَادَتُهُ فِيْ سِتَّ عَشَرَةَ سَنَةً.</p>\r\n<p>3. &nbsp; &nbsp;مَا صُنِّفَ كِتَابٌ مُيِّزَ فِيْهِ الْأَحَادِيْثُ الصَّحِيْحَةُ وَ الضَّعِيْفَةُ قَبْلَ تَصْنِيْفِ الصَّحِيْحِ الْبُخَارِيْ، بَلْ ذُكِرَ فِيْ كُتُبِ الْأَحَادِيْثِ الصَّحِيْحَةُ وَ الضَّعِيْفَةُ. فَأَحْتَاجَ الْمُجْتَمَعُ الْمُسْلِمِيُّ إِلَى كِتَابٍ ذُكِرَ فِيْهِ الْأَحَادِيْثُ الصَّحِيْحَةُ فَقَطْ. فَلِقَضَاءِ هَذِهِ الْحَاجَةِ صَنَّفَ الْبُخَارِيْ هَذَا الْكِتَابَ. &nbsp;</p>\r\n<p><strong>أَسَاتِذَةُ الْإِمَامِ الْبُخَارِيْ:</strong></p>\r\n<p>وَ كَانَ أَسَاتِذَةُ الْبُخَارِيْ أَلْفًا، وَ ذُكِرَ مِنْهُمْ بَعْضٌ مشْهُوْرٌ:</p>\r\n<p>1. &nbsp; &nbsp;الْمَكِّيْ بْنُ إِبْرَاهِيْمَ</p>\r\n<p>2. &nbsp; &nbsp;إِبْرَاهِيْمُ بْنُ الْمُنْذِرِ</p>\r\n<p>3. &nbsp; &nbsp;مُحَمَّدُ بْنُ يُوْسُفَ</p>\r\n<p>4. &nbsp; &nbsp;الْحُمَيْدِيُّ</p>\r\n<p>5. &nbsp; &nbsp;إِدَامُ بْنُ أَبِيْ أَيَّاسٍ</p>\r\n<p>6. &nbsp; &nbsp;أَحْمَدُ بْنُ حَنْبَلٍ</p>\r\n<p>7. &nbsp; &nbsp;عَلِيُّ بْنُ الْمَدِيْنِيِّ&nbsp;</p>\r\n<p>&nbsp;</p>\r\n<p><strong>تَلَامِيْذُ الْإِمَامِ الْبُخَارِيْ:</strong></p>\r\n<p>وَ كَانَ تَلَامِيْذُ الْبُخَارِيْ كَثِيْرًا، فِيْ رِوَايَةٍ تَلَامِيْذُهُ تِسْعُوْنَ أَلْفًا. وَ ذُكِرَ مِنْهُمْ بَعْضٌ مَشْهُوْرٌ:</p>\r\n<p>1. &nbsp; &nbsp;أَبُوْ الْحُسَيْنِ مُسْلِمُ بْنُ الْحَجَّاجِ</p>\r\n<p>2. &nbsp; &nbsp;أَبُوْ عِيْسَى التِّرْمِذِى</p>\r\n<p>3. &nbsp; &nbsp;عَبْدُ الرَّحْمَانِ النَّسَائِيْ</p>\r\n<p>4. &nbsp; &nbsp;أَبُوْ حَاتِمٍ</p>\r\n<p><strong>كُتُبُ الْإِمَامِ الْبُخَارِيْ:</strong></p>\r\n<p>1. &nbsp; &nbsp;الْجَامِعُ الصَّغِيْرُ</p>\r\n<p>2. &nbsp; &nbsp;جُزْءُ رَفْعِ الْيَدَيْنِ</p>\r\n<p>3. &nbsp; &nbsp;جُزْءُ الْقِرَائَةِ</p>\r\n<p>4. &nbsp; &nbsp;الْأَدَبُ الْمُفْرَدُ</p>\r\n<p>5. &nbsp; &nbsp;التَّارِيْخُ الْكَبِيْرُ</p>\r\n<p>6. &nbsp; &nbsp;التَّارِيْخُ الصَّغِيْرُ</p>\r\n<p>7. &nbsp; &nbsp;التَّارِيْخُ الْأَوْسَطُ</p>\r\n<p>8. &nbsp; &nbsp;بِرُّ الْوَالِدَيْنِ</p>\r\n<p>9. &nbsp; &nbsp;كِتَابُ الْعِلَلِ</p>\r\n<p>10.كِتَابُ الضُّعَفَاءِ</p>\r\n<p><strong>وَفَاتُهُ:</strong></p>\r\n<p>تُوُفِّيَ الْبُخَارِيْ فِيْ خَرْتَنْكِ لَيْلَةَ عِيْدِ الْفِطْرِ فِيْ التَّارِيْخِ الْأَوَّلِ مِنْ الشَّوَّالِ سَنَةَ سِتٍّ وَ خَمْسِيْنَ وَ مِائَتَيْنِ مِنْ الْهِجْرِيَّةِ وَ قَدْ وَجَدَ الأَلَمَ الْكَثِيْرَ فِيْ آخِرِ عُمُرِهِ. وَ كَانَ عُمُرُهُ عِنْدَ الْوَفَاةِ إِثْنَتَيْنِ وَ سِتِّيْنَ سَنَةً.</p>\r\n<p>اللهُمَّ! جَزَاهُ اللهُ خَيْرًا. آمِيْنْ</p>\r\n<p>&nbsp;</p>",
+            "coverImageUrl": null,
+            "hadithCount": 7291,
+            "translatedCount": 0,
+            "totalHadith": 7563,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 1
+        },
+        {
+            "id": 3,
+            "slug": "muslim",
+            "name": "صحيح مسلم",
+            "nameArabic": "صحيح مسلم",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 7368,
+            "translatedCount": 0,
+            "totalHadith": 7470,
+            "showHadithSerial": true,
+            "isMusnad": false,
+            "sortIndex": 2
+        },
+        {
+            "id": 4,
+            "slug": null,
+            "name": "سُنَنُ النَّسَائِيِّ",
+            "nameArabic": "سُنَنُ النَّسَائِيِّ",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 5756,
+            "translatedCount": 0,
+            "totalHadith": 5758,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 3
+        },
+        {
+            "id": 5,
+            "slug": null,
+            "name": "سنن أبي داود",
+            "nameArabic": "سنن أبي داود",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 5249,
+            "translatedCount": 0,
+            "totalHadith": 5274,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 4
+        },
+        {
+            "id": 6,
+            "slug": null,
+            "name": "سُنَنُ التِّرْمِذِيِّ",
+            "nameArabic": "سُنَنُ التِّرْمِذِيِّ",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 3936,
+            "translatedCount": 0,
+            "totalHadith": 3956,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 5
+        },
+        {
+            "id": 7,
+            "slug": null,
+            "name": "سنن ابن ماجه",
+            "nameArabic": "سنن ابن ماجه",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 4332,
+            "translatedCount": 0,
+            "totalHadith": 4341,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 6
+        },
+        {
+            "id": 8,
+            "slug": null,
+            "name": "مصنف ابن أبي شيبة",
+            "nameArabic": "مصنف ابن أبي شيبة",
+            "introduction": "<p>Under Development.</p>",
+            "coverImageUrl": null,
+            "hadithCount": 39096,
+            "translatedCount": 0,
+            "totalHadith": 39098,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 7
+        },
+        {
+            "id": 9,
+            "slug": null,
+            "name": "صحيح ابن حبان",
+            "nameArabic": "صحيح ابن حبان",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 7491,
+            "translatedCount": 0,
+            "totalHadith": 7491,
+            "showHadithSerial": true,
+            "isMusnad": false,
+            "sortIndex": 8
+        },
+        {
+            "id": 10,
+            "slug": null,
+            "name": "سنن الدارمي",
+            "nameArabic": "سنن الدارمي",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 3533,
+            "translatedCount": 0,
+            "totalHadith": 3500,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 9
+        },
+        {
+            "id": 11,
+            "slug": null,
+            "name": "مسند احمد ابن حنبل‎‎",
+            "nameArabic": "مسند احمد ابن حنبل‎‎",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 27386,
+            "translatedCount": 0,
+            "totalHadith": 27000,
+            "showHadithSerial": true,
+            "isMusnad": true,
+            "sortIndex": 10
+        },
+        {
+            "id": 12,
+            "slug": null,
+            "name": "مستدرك الحاكم",
+            "nameArabic": "مستدرك الحاكم",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 8806,
+            "translatedCount": 0,
+            "totalHadith": 8803,
+            "showHadithSerial": true,
+            "isMusnad": false,
+            "sortIndex": 11
+        },
+        {
+            "id": 13,
+            "slug": null,
+            "name": "صحيح ابن خزيمة",
+            "nameArabic": "صحيح ابن خزيمة",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 3068,
+            "translatedCount": 0,
+            "totalHadith": 3079,
+            "showHadithSerial": true,
+            "isMusnad": false,
+            "sortIndex": 12
+        },
+        {
+            "id": 14,
+            "slug": null,
+            "name": "موطأ الإمام مالك",
+            "nameArabic": "موطأ الإمام مالك",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 1886,
+            "translatedCount": 0,
+            "totalHadith": 1900,
+            "showHadithSerial": true,
+            "isMusnad": false,
+            "sortIndex": 13
+        },
+        {
+            "id": 15,
+            "slug": null,
+            "name": "مصنف عبد الرزاق",
+            "nameArabic": "مصنف عبد الرزاق",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 22103,
+            "translatedCount": 0,
+            "totalHadith": 22111,
+            "showHadithSerial": true,
+            "isMusnad": false,
+            "sortIndex": 14
+        },
+        {
+            "id": 16,
+            "slug": null,
+            "name": "المعجم الكبير للطبراني",
+            "nameArabic": "المعجم الكبير للطبراني",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 22001,
+            "translatedCount": 0,
+            "totalHadith": 22082,
+            "showHadithSerial": true,
+            "isMusnad": false,
+            "sortIndex": 15
+        },
+        {
+            "id": 17,
+            "slug": null,
+            "name": "ٱلسُّنَن ٱلْكُبْرَىٰ لِلْبَيْهَقِيّ",
+            "nameArabic": "ٱلسُّنَن ٱلْكُبْرَىٰ لِلْبَيْهَقِيّ",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 21971,
+            "translatedCount": 0,
+            "totalHadith": 21812,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 16
+        },
+        {
+            "id": 18,
+            "slug": null,
+            "name": "سنن الدارقطني",
+            "nameArabic": "سنن الدارقطني",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 1543,
+            "translatedCount": 0,
+            "totalHadith": 1544,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 17
+        },
+        {
+            "id": 19,
+            "slug": null,
+            "name": "الأدب المفرد",
+            "nameArabic": "الأدب المفرد",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 1336,
+            "translatedCount": 0,
+            "totalHadith": 1339,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 18
+        },
+        {
+            "id": 20,
+            "slug": null,
+            "name": "بلوغ المرام",
+            "nameArabic": "بلوغ المرام",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 1568,
+            "translatedCount": 0,
+            "totalHadith": 1568,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 19
+        },
+        {
+            "id": 21,
+            "slug": null,
+            "name": "رياض الصالحين",
+            "nameArabic": "رياض الصالحين",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 1905,
+            "translatedCount": 0,
+            "totalHadith": 1905,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 20
+        },
+        {
+            "id": 22,
+            "slug": null,
+            "name": "اللؤلؤ و المرجان",
+            "nameArabic": "اللؤلؤ و المرجان",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 1906,
+            "translatedCount": 0,
+            "totalHadith": 1906,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 21
+        },
+        {
+            "id": 23,
+            "slug": null,
+            "name": "مشكاة المصابيح",
+            "nameArabic": "مشكاة المصابيح",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 6291,
+            "translatedCount": 0,
+            "totalHadith": 6294,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 22
+        },
+        {
+            "id": 24,
+            "slug": null,
+            "name": "الشمائل المحمدية للترمذي",
+            "nameArabic": "الشمائل المحمدية للترمذي",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 322,
+            "translatedCount": 0,
+            "totalHadith": 320,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 23
+        },
+        {
+            "id": 25,
+            "slug": null,
+            "name": "شرح معاني الآثآر",
+            "nameArabic": "شرح معاني الآثآر",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 7431,
+            "translatedCount": 0,
+            "totalHadith": 7467,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 24
+        },
+        {
+            "id": 26,
+            "slug": null,
+            "name": "مسند أبي حنيفة",
+            "nameArabic": "مسند أبي حنيفة",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 510,
+            "translatedCount": 0,
+            "totalHadith": 519,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 25
+        },
+        {
+            "id": 27,
+            "slug": null,
+            "name": "صحيفة همام ابن منبه",
+            "nameArabic": "صحيفة همام ابن منبه",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 139,
+            "translatedCount": 0,
+            "totalHadith": 139,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 26
+        },
+        {
+            "id": 28,
+            "slug": null,
+            "name": "مجمع الزوائد",
+            "nameArabic": "مجمع الزوائد",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 19006,
+            "translatedCount": 0,
+            "totalHadith": 18776,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 27
+        },
+        {
+            "id": 29,
+            "slug": null,
+            "name": "مسند الشافعي",
+            "nameArabic": "مسند الشافعي",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 1715,
+            "translatedCount": 0,
+            "totalHadith": 1715,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 28
+        },
+        {
+            "id": 30,
+            "slug": null,
+            "name": "مسند إسحاق بن راهويه",
+            "nameArabic": "مسند إسحاق بن راهويه",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 2336,
+            "translatedCount": 0,
+            "totalHadith": 2336,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 29
+        },
+        {
+            "id": 31,
+            "slug": null,
+            "name": "مصابيح السنة",
+            "nameArabic": "مصابيح السنة",
+            "introduction": null,
+            "coverImageUrl": null,
+            "hadithCount": 4945,
+            "translatedCount": 0,
+            "totalHadith": 4945,
+            "showHadithSerial": false,
+            "isMusnad": false,
+            "sortIndex": 30
+        }
+    ],
+    "grades": [
+        {
+            "id": 1,
+            "name": "صحيح",
+            "nameArabic": "صحيح",
+            "color": "#176506"
+        },
+        {
+            "id": 2,
+            "name": "حَسَن",
+            "nameArabic": "حَسَن",
+            "color": "#0AB237"
+        },
+        {
+            "id": 3,
+            "name": "ضعيف",
+            "nameArabic": "ضعيف",
+            "color": "#FFAA00"
+        },
+        {
+            "id": 6,
+            "name": "منكر",
+            "nameArabic": "منكر",
+            "color": "#E84B3C"
+        },
+        {
+            "id": 7,
+            "name": "شاذ",
+            "nameArabic": "شاذ",
+            "color": "#F39C19"
+        },
+        {
+            "id": 8,
+            "name": "حَسَن صَحِيْح",
+            "nameArabic": "حَسَن صَحِيْح",
+            "color": "#27AF60"
+        },
+        {
+            "id": 9,
+            "name": "حَسَنُ الْاِسْنَادِ",
+            "nameArabic": "حَسَنُ الْاِسْنَادِ",
+            "color": "#0AB237"
+        },
+        {
+            "id": 10,
+            "name": "صَحِيْحُ الْاِسْنَادِ",
+            "nameArabic": "صَحِيْحُ الْاِسْنَادِ",
+            "color": "#176506"
+        },
+        {
+            "id": 11,
+            "name": "ضَعِيْفُ الْاِسْنَادِ",
+            "nameArabic": "ضَعِيْفُ الْاِسْنَادِ",
+            "color": "#F39C19"
+        },
+        {
+            "id": 14,
+            "name": "صَحِيْحُ لِغَيْرِهِ",
+            "nameArabic": "صَحِيْحُ لِغَيْرِهِ",
+            "color": "#176506"
+        },
+        {
+            "id": 15,
+            "name": "حَسَن صَحِيْح لِغَيْرِه",
+            "nameArabic": "حَسَن صَحِيْح لِغَيْرِه",
+            "color": "#3398DB"
+        },
+        {
+            "id": 16,
+            "name": "صَحِيْح مَقْطُوْع",
+            "nameArabic": "صَحِيْح مَقْطُوْع",
+            "color": "#176506"
+        },
+        {
+            "id": 17,
+            "name": "ضَعِيْف مَوْقُوْف",
+            "nameArabic": "ضَعِيْف مَوْقُوْف",
+            "color": "#FFAA00"
+        },
+        {
+            "id": 18,
+            "name": "صَحِيْحُ مَوْقُوْف",
+            "nameArabic": "صَحِيْحُ مَوْقُوْف",
+            "color": "#176506"
+        },
+        {
+            "id": 19,
+            "name": "حَسَن لِغَيْرِه",
+            "nameArabic": "حَسَن لِغَيْرِه",
+            "color": "#0AB237"
+        },
+        {
+            "id": 20,
+            "name": "ضَعِيْفُ الْاِسْنَادِ مَقْطُوْع",
+            "nameArabic": "ضَعِيْفُ الْاِسْنَادِ مَقْطُوْع",
+            "color": "#E84B3C"
+        },
+        {
+            "id": 21,
+            "name": "حَسَن مَوْقُوْف",
+            "nameArabic": "حَسَن مَوْقُوْف",
+            "color": "#0AB237"
+        },
+        {
+            "id": 22,
+            "name": "مَوْضُوْع",
+            "nameArabic": "مَوْضُوْع",
+            "color": "#222F3D"
+        },
+        {
+            "id": 23,
+            "name": "مُرْسَل",
+            "nameArabic": "مُرْسَل",
+            "color": "#3398DB"
+        },
+        {
+            "id": 24,
+            "name": "ضَعِيْف مَقْطُوْع",
+            "nameArabic": "ضَعِيْف مَقْطُوْع",
+            "color": "#FFAA00"
+        },
+        {
+            "id": 25,
+            "name": "حَسَن مَقْطُوْع",
+            "nameArabic": "حَسَن مَقْطُوْع",
+            "color": "#0AB237"
+        },
+        {
+            "id": 26,
+            "name": "مَقْطُوُع",
+            "nameArabic": "مَقْطُوُع",
+            "color": "#8E43AD"
+        },
+        {
+            "id": 27,
+            "name": "ضَعِيْف مُنْكَر",
+            "nameArabic": "ضَعِيْف مُنْكَر",
+            "color": "#FFAA00"
+        },
+        {
+            "id": 28,
+            "name": "متفق عليه",
+            "nameArabic": "متفق عليه",
+            "color": "#176506"
+        },
+        {
+            "id": 29,
+            "name": "معلول",
+            "nameArabic": "معلول",
+            "color": "#E84B3C"
+        },
+        {
+            "id": 30,
+            "name": "منقطع الاسناد",
+            "nameArabic": "منقطع الاسناد",
+            "color": "#E84B3C"
+        },
+        {
+            "id": 31,
+            "name": "متروك",
+            "nameArabic": "متروك",
+            "color": "#C0382B"
+        },
+        {
+            "id": 32,
+            "name": "مرسل الاسناد",
+            "nameArabic": "مرسل الاسناد",
+            "color": "#2980B9"
+        },
+        {
+            "id": 33,
+            "name": "إسناده ضعيف منقطع",
+            "nameArabic": "إسناده ضعيف منقطع",
+            "color": "#E84B3C"
+        },
+        {
+            "id": 34,
+            "name": "إسناده صحيح موقوف",
+            "nameArabic": "إسناده صحيح موقوف",
+            "color": "#E84B3C"
+        },
+        {
+            "id": 35,
+            "name": "الْحَدِيْث الغريب",
+            "nameArabic": "الْحَدِيْث الغريب",
+            "color": "#A463BF"
+        },
+        {
+            "id": 36,
+            "name": "mudallis",
+            "nameArabic": "mudallis",
+            "color": "#3D556E"
+        },
+        {
+            "id": 37,
+            "name": "مرسل صحيح",
+            "nameArabic": "مرسل صحيح",
+            "color": "#3398DB"
+        },
+        {
+            "id": 38,
+            "name": "معضل الاسناد",
+            "nameArabic": "معضل الاسناد",
+            "color": "#F2C511"
+        },
+        {
+            "id": 39,
+            "name": "موضوع",
+            "nameArabic": "موضوع",
+            "color": "#222F3D"
+        },
+        {
+            "id": 40,
+            "name": "صحيح",
+            "nameArabic": "صحيح",
+            "color": "#BDC3C8"
+        }
+    ],
+    "types": [
+        {
+            "id": 1,
+            "name": "Qudsi"
+        },
+        {
+            "id": 2,
+            "name": "Mutawatir"
+        },
+        {
+            "id": 3,
+            "name": "Marfu"
+        },
+        {
+            "id": 4,
+            "name": "Mawquf"
+        },
+        {
+            "id": 5,
+            "name": "Maqtu"
+        },
+        {
+            "id": 6,
+            "name": "Mu'allaq"
+        }
+    ],
+    "translators": [
+        {
+            "id": 1,
+            "name": "Sunnah.com"
+        },
+        {
+            "id": 5,
+            "name": "Tawheed Publications"
+        },
+        {
+            "id": 6,
+            "name": "Islamic Foundation"
+        },
+        {
+            "id": 7,
+            "name": "Hadis Academy"
+        },
+        {
+            "id": 8,
+            "name": "Hussain Al Madani Publications"
+        },
+        {
+            "id": 9,
+            "name": "ديلي اسلام"
+        },
+        {
+            "id": 10,
+            "name": "حديث بيدي"
+        },
+        {
+            "id": 11,
+            "name": "احسان بابلكيشن"
+        },
+        {
+            "id": 12,
+            "name": "Imam Publications Limited"
+        }
+    ]
+}

@@ -152,5 +152,10 @@
     "name": "assistant",
     "url": "appdata/data/assistant.json",
     "updated_at": 1796542295233
+  },
+  {
+    "name": "hadith",
+    "url": "appdata/data/{lang}/hadith/books.json",
+    "updated_at": 1796965196571
   }
 ]
