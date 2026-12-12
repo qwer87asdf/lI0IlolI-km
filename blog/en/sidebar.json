@@ -139,7 +139,7 @@
             "url": "https://muslimsday.com/blog/sahabi-tree",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/sahabi-tree.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/sahabi-tree.html",
-            "reads": 953
+            "reads": 954
         },
         {
             "id": 2,
@@ -170,7 +170,7 @@
             "url": "https://muslimsday.com/blog/tree-plantation-in-islam",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/tree-plantation-in-islam.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/tree-plantation-in-islam.html",
-            "reads": 860
+            "reads": 861
         },
         {
             "id": 5,
@@ -213,7 +213,7 @@
             "url": "https://muslimsday.com/blog/surah-yaseen-heart-of-quran",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/surah-yaseen-heart-of-quran.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/surah-yaseen-heart-of-quran.html",
-            "reads": 695
+            "reads": 696
         }
     ]
 }
