@@ -28,6 +28,31 @@
             }
         },
         {
+            "id": "victory-day55-en",
+            "isActive": true,
+            "frequency": "ONCE_PER_DAY",
+            "startAt": 1797334980000,
+            "expireAt": 1797530340000,
+            "platforms": [
+                "ANDROID",
+                "IOS"
+            ],
+            "supportedCountries": [],
+            "minAndroidVersionCode": null,
+            "minIosVersionCode": null,
+            "maxAndroidVersionCode": null,
+            "maxIosVersionCode": null,
+            "type": "IMAGE",
+            "aspectRatio": 0.75,
+            "imageUrl": "https://data.muslimsday.com/appdata/image/Muslims_Day_55_Victory_Day_Offer-zBrPjTyh.webp",
+            "html": null,
+            "action": {
+                "type": "WEB",
+                "value": "https://kahf.to/victory-55-en-copy",
+                "label": null
+            }
+        },
+        {
             "id": "install-md-en",
             "isActive": true,
             "frequency": "ONCE",

@@ -70,6 +70,31 @@
                 "value": "https://campaign.muslimsday.com/tawhid-oct-26/?ref=H45SZTYF",
                 "label": null
             }
+        },
+        {
+            "id": "victory-day55-bn",
+            "isActive": true,
+            "frequency": "ONCE_PER_DAY",
+            "startAt": 1797332640000,
+            "expireAt": 1797530340000,
+            "platforms": [
+                "ANDROID",
+                "IOS"
+            ],
+            "supportedCountries": [],
+            "minAndroidVersionCode": null,
+            "minIosVersionCode": null,
+            "maxAndroidVersionCode": null,
+            "maxIosVersionCode": null,
+            "type": "IMAGE",
+            "aspectRatio": 0.75,
+            "imageUrl": "https://data.muslimsday.com/appdata/image/Muslims_Day_55_Premium_Discount_Poster-8dsKCsDf.webp",
+            "html": null,
+            "action": {
+                "type": "WEB",
+                "value": "https://kahf.to/victory-55-bn",
+                "label": null
+            }
         }
     ]
 }
