@@ -1,23 +1,5 @@
 {
-    "events": [
-        {
-            "id": "trewt",
-            "icon": "https://dev.data.muslimsday.com/appdata/image/Screenshot_2026-12-14_at_5.21.01_pm-Sqgxtgub.png",
-            "title": "test",
-            "description": "",
-            "startTime": 1797219120000,
-            "endTime": 1798083120000,
-            "isActive": true,
-            "priority": 100,
-            "supportedCountries": [],
-            "ctaText": "test cTA",
-            "showAfterInstallHours": 21,
-            "action": {
-                "type": "web",
-                "url": "https://chat.fanar.qa/"
-            }
-        }
-    ],
+    "events": [],
     "maxCards": 20,
     "autoSlideIntervalMs": 60000
 }
