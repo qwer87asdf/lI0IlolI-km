@@ -1,5 +1,18 @@
 [
     {
+        "id": 333,
+        "slug": "20261215-how-to",
+        "title": "How Ordinary Daily Activities Can Become Meaningful",
+        "subtitle": "A simple change in intention can transform your everyday routine.",
+        "image": "https://data.muslimsday.com/appdata/notification/image/Turning_Daily_Busyness_Into_Ibadah-Yy5Cbuow.jpg",
+        "tags": [],
+        "published_at": "2026-12-15T05:40:53+00:00",
+        "content_url": "https://raw.githubusercontent.com/qwer87asdf/lI0IlolI-km/master/notification/20261215-how-to.json",
+        "author": "Muslims Day",
+        "author_image_url": "https://data.muslimsday.com/appdata/image/muslims-day-logo.png",
+        "updated_at": 1797313253
+    },
+    {
         "id": 331,
         "slug": "20261214-hearts-hold",
         "title": "A Dua Filled with Tawakkul Can Turn the Impossible into the Possible!",
