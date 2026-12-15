@@ -1,6 +1,30 @@
 {
     "events": [
         {
+            "id": "55-years-premium-offer-en",
+            "icon": "https://data.muslimsday.com/appdata/image/bangladesh-dSOC2KE3.png",
+            "title": "55% Off on the 55th Victory Day!",
+            "description": "Get Muslims Day Premium at an Unbelievable Discount!",
+            "startTime": 1797325200000,
+            "endTime": 1797530340000,
+            "isActive": true,
+            "priority": 200,
+            "supportedCountries": [],
+            "action": {
+                "type": "web",
+                "url": "https://id.kahf.co/pay?product_code=muslimsday_silver_monthly&coupon_code=VICTDAY55&utm_source=muslimsdayapp&utm_medium=app_notice&utm_campaign=55-years-offer+"
+            },
+            "targeting": {
+                "payment": {
+                    "rules": [
+                        {
+                            "audience": "non_premium"
+                        }
+                    ]
+                }
+            }
+        },
+        {
             "id": "Surah-mashq-live-sun-night-en",
             "icon": "https://data.muslimsday.com/appdata/image/flat-quran-icon-with-clean-style-vector-HQHV8pla.jpg",
             "title": "🔴 Quran Recitation & Correction Class for Men (Free)",
