@@ -1,5 +1,22 @@
 {
-    "events": [],
-    "maxCards": 20,
+    "events": [
+        {
+            "id": "qa-demo-show",
+            "icon": "https://dev.data.muslimsday.com/appdata/image/kk-O73YNtfv.png",
+            "title": "QA DEMO SHOW",
+            "description": "Published live for the Home E2E presentation",
+            "startTime": 1797407465000,
+            "endTime": 1800085865000,
+            "isActive": true,
+            "priority": 99999,
+            "supportedCountries": [],
+            "ctaText": "Open SHOW",
+            "action": {
+                "type": "screen",
+                "routeKey": "tasbeeh"
+            }
+        }
+    ],
+    "maxCards": 5,
     "autoSlideIntervalMs": 60000
 }
