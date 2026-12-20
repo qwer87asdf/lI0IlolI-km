@@ -140,6 +140,11 @@
         "status": 410
     },
     {
+        "from": "/blog/what-is-shaban",
+        "to": null,
+        "status": 410
+    },
+    {
         "from": "/blog/what-is-suhoor-sehri",
         "to": null,
         "status": 410
