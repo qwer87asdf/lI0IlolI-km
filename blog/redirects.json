@@ -125,6 +125,11 @@
         "status": 301
     },
     {
+        "from": "/blog/why-do-muslims-fast",
+        "to": null,
+        "status": 410
+    },
+    {
         "from": "/blog/yasrib-jokhon-modinatun-nabi",
         "to": "/bn/blog/yasrib-jokhon-modinatun-nabi",
         "status": 301
