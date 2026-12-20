@@ -120,6 +120,11 @@
         "status": 301
     },
     {
+        "from": "/blog/what-is-iftar",
+        "to": null,
+        "status": 410
+    },
+    {
         "from": "/blog/what-is-ramadan-meaning-and-significance",
         "to": null,
         "status": 410
