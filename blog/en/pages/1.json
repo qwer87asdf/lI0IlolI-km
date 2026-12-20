@@ -1,7 +1,32 @@
 {
     "page": 1,
-    "totalPages": 1,
+    "totalPages": 2,
     "items": [
+        {
+            "id": 347,
+            "translationId": 347,
+            "language": "en",
+            "slug": "first-ramadan-new-muslim-guide",
+            "title": "Your First Ramadan as a New Muslim: A Gentle, Step-by-Step Guide",
+            "excerpt": "If you are approaching your first Ramadan as a new Muslim, here is the short version: you do not have to get everything right, and you do not have to do it all…",
+            "featuredImage": null,
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-16T03:00:00+00:00",
+            "updatedAt": "2026-12-20T06:15:30+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "817bba4da9de54a85af14ff85daa228720a620a5bbfb755bb2b93e0af2ac0a27",
+            "url": "https://muslimsday.com/blog/first-ramadan-new-muslim-guide",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/first-ramadan-new-muslim-guide.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/first-ramadan-new-muslim-guide.html"
+        },
         {
             "id": 346,
             "translationId": 346,
@@ -631,54 +656,6 @@
             "url": "https://muslimsday.com/blog/when-was-the-quran-written",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-was-the-quran-written.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-was-the-quran-written.html"
-        },
-        {
-            "id": 9,
-            "translationId": 9,
-            "language": "en",
-            "slug": "istikhara-dua",
-            "title": "Istikhara Dua: When and How to Make the Right Decision in Islam",
-            "excerpt": "Learn he benefits of Istikhara Dua. When and how it does matter most. What are the benefits and step by step guide to perform.",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/6a7c33d1-2fff-4737-9fb6-3e570936c488.png",
-                "alt": "",
-                "width": 1536,
-                "height": 1024
-            },
-            "categories": [
-                {
-                    "id": 2,
-                    "slug": "education",
-                    "name": "Education",
-                    "primary": false
-                },
-                {
-                    "id": 3,
-                    "slug": "masnun-dua",
-                    "name": "Masnun Dua",
-                    "primary": false
-                },
-                {
-                    "id": 4,
-                    "slug": "quranic-education",
-                    "name": "Quranic Education",
-                    "primary": false
-                },
-                {
-                    "id": 71,
-                    "slug": "uncategorized",
-                    "name": "Uncategorized",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-07-23T07:37:57+00:00",
-            "updatedAt": "2026-11-19T08:09:20+00:00",
-            "readingTimeMinutes": 9,
-            "contentHash": "a9e6ee8831c6650193682bb3977b5e9ea73ac4e2b7775bf9046a53c0e0881d75",
-            "url": "https://muslimsday.com/blog/istikhara-dua",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/istikhara-dua.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/istikhara-dua.html"
         }
     ]
 }
