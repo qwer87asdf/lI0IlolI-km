@@ -202,5 +202,17 @@
         "totalPages": 1,
         "url": "https://muslimsday.com/ar/blog/category/uncategorized",
         "pagesUrlPattern": "https://data.muslimsday.com/appdata/blog/ar/categories/uncategorized/pages/{page}.json"
+    },
+    {
+        "id": 104,
+        "slug": "eid",
+        "name": "Eid",
+        "description": null,
+        "parent": null,
+        "count": 0,
+        "totalPosts": 0,
+        "totalPages": 1,
+        "url": "https://muslimsday.com/ar/blog/category/eid",
+        "pagesUrlPattern": "https://data.muslimsday.com/appdata/blog/ar/categories/eid/pages/{page}.json"
     }
 ]
