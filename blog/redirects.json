@@ -85,6 +85,11 @@
         "status": 301
     },
     {
+        "from": "/blog/ramadan-guide-for-non-muslim-colleagues",
+        "to": null,
+        "status": 410
+    },
+    {
         "from": "/blog/ramadan-terms-glossary",
         "to": null,
         "status": 410
