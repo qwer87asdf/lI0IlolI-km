@@ -4,6 +4,31 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 342,
+            "translationId": 342,
+            "language": "en",
+            "slug": "why-do-muslims-fast",
+            "title": "Why Do Muslims Fast? The Purpose of Fasting in Islam",
+            "excerpt": "Muslims fast because Allah prescribed it. That is the first and simplest answer to why do Muslims fast. In Surah Al-Baqarah 2:183, the Quran tells the believers…",
+            "featuredImage": null,
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-04T03:00:00+00:00",
+            "updatedAt": "2026-12-20T06:14:22+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "1602b508a415d81a5c27c0aadced0e422c6204df750031ff479ccc182d680973",
+            "url": "https://muslimsday.com/blog/why-do-muslims-fast",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/why-do-muslims-fast.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/why-do-muslims-fast.html"
+        },
+        {
             "id": 341,
             "translationId": 341,
             "language": "en",
