@@ -85,6 +85,11 @@
         "status": 301
     },
     {
+        "from": "/blog/ramadan-terms-glossary",
+        "to": null,
+        "status": 410
+    },
+    {
         "from": "/blog/sahri-iftar-card-reorder",
         "to": "/bn/blog/sahri-iftar-card-reorder",
         "status": 301
