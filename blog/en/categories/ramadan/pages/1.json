@@ -4,6 +4,31 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 341,
+            "translationId": 341,
+            "language": "en",
+            "slug": "what-is-ramadan-meaning-and-significance",
+            "title": "What Is Ramadan? Its Meaning and Significance",
+            "excerpt": "Ramadan is the ninth month of the Islamic calendar, the month in which Muslims around the world fast from dawn until sunset, pray more, read the Quran and give…",
+            "featuredImage": null,
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-02T03:00:00+00:00",
+            "updatedAt": "2026-12-20T06:12:41+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "2fba44f1f496fe4206568686d2b1468a33ec713893f9985d04fca5541df5dee3",
+            "url": "https://muslimsday.com/blog/what-is-ramadan-meaning-and-significance",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-ramadan-meaning-and-significance.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-ramadan-meaning-and-significance.html"
+        },
+        {
             "id": 287,
             "translationId": 287,
             "language": "en",
