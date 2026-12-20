@@ -3,6 +3,31 @@
     "totalPages": 2,
     "items": [
         {
+            "id": 348,
+            "translationId": 348,
+            "language": "en",
+            "slug": "what-is-shaban",
+            "title": "What Is Sha'ban? The Month Before Ramadan",
+            "excerpt": "Sha'ban is the eighth month of the Islamic calendar, and it comes right before Ramadan. If you are asking what is Sha'ban and why Muslims talk about it each yea…",
+            "featuredImage": null,
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-20T03:00:00+00:00",
+            "updatedAt": "2026-12-20T06:15:43+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "17c0fd3607885a2d318fe14e12b659c0f22043b2be1ac917852aa5e1e8ca3d93",
+            "url": "https://muslimsday.com/blog/what-is-shaban",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shaban.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shaban.html"
+        },
+        {
             "id": 347,
             "translationId": 347,
             "language": "en",
@@ -608,54 +633,6 @@
             "url": "https://muslimsday.com/blog/short-vs-long-dua-qunoot",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/short-vs-long-dua-qunoot.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/short-vs-long-dua-qunoot.html"
-        },
-        {
-            "id": 8,
-            "translationId": 8,
-            "language": "en",
-            "slug": "when-was-the-quran-written",
-            "title": "When Was the Quran Written? A Complete Timeline From Revelation to Compilation",
-            "excerpt": "Learn the history of When Was the Quran Written. Timeframe and date by date history has been showcased. A perfect guide for readers who want to know true history of Quran.",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/796ee810-4628-4025-a09f-70fbe2f56ef1.png",
-                "alt": "",
-                "width": 1536,
-                "height": 1024
-            },
-            "categories": [
-                {
-                    "id": 2,
-                    "slug": "education",
-                    "name": "Education",
-                    "primary": false
-                },
-                {
-                    "id": 3,
-                    "slug": "masnun-dua",
-                    "name": "Masnun Dua",
-                    "primary": false
-                },
-                {
-                    "id": 4,
-                    "slug": "quranic-education",
-                    "name": "Quranic Education",
-                    "primary": false
-                },
-                {
-                    "id": 71,
-                    "slug": "uncategorized",
-                    "name": "Uncategorized",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-07-26T05:16:30+00:00",
-            "updatedAt": "2026-11-19T08:09:14+00:00",
-            "readingTimeMinutes": 6,
-            "contentHash": "fe3975e25edad65236a6e3adcfd91b7eda7f44c40463ea340a693ca60fb30efe",
-            "url": "https://muslimsday.com/blog/when-was-the-quran-written",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-was-the-quran-written.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-was-the-quran-written.html"
         }
     ]
 }

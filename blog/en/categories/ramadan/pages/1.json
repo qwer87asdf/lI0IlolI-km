@@ -4,6 +4,31 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 348,
+            "translationId": 348,
+            "language": "en",
+            "slug": "what-is-shaban",
+            "title": "What Is Sha'ban? The Month Before Ramadan",
+            "excerpt": "Sha'ban is the eighth month of the Islamic calendar, and it comes right before Ramadan. If you are asking what is Sha'ban and why Muslims talk about it each yea…",
+            "featuredImage": null,
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-20T03:00:00+00:00",
+            "updatedAt": "2026-12-20T06:15:43+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "17c0fd3607885a2d318fe14e12b659c0f22043b2be1ac917852aa5e1e8ca3d93",
+            "url": "https://muslimsday.com/blog/what-is-shaban",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shaban.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shaban.html"
+        },
+        {
             "id": 347,
             "translationId": 347,
             "language": "en",
