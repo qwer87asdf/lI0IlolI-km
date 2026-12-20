@@ -22,7 +22,7 @@
     ],
     "isSticky": false,
     "publishedAt": "2026-12-09T09:12:00+00:00",
-    "updatedAt": "2026-12-14T06:24:53+00:00",
+    "updatedAt": "2026-12-20T10:34:48+00:00",
     "readingTimeMinutes": 7,
     "contentHash": "64ba52b8ec96bb384412f3a6593fa7dc4150f2d2d8f4d4a9a4218c61bdaa52d3",
     "url": "https://muslimsday.com/blog/inshallah-mashallah-alhamdulillah-subhanallah",
@@ -139,7 +139,7 @@
     "direction": "ltr",
     "stylesheetUrl": "https://data.muslimsday.com/appdata/blog/assets/blog-content.4b17ab818f.css",
     "author": {
-        "name": "Abid"
+        "name": "Muslims Day Desk"
     },
     "tags": [
         {
@@ -202,7 +202,7 @@
             "locale": "en_US",
             "image": "https://data.muslimsday.com/appdata/blog/media/2026/12/1488d53c-5e5b-416a-8c5c-c49802f1088b.jpg",
             "publishedTime": "2026-12-09T09:12:00+00:00",
-            "modifiedTime": "2026-12-14T06:24:53+00:00",
+            "modifiedTime": "2026-12-20T10:34:48+00:00",
             "section": "Education"
         },
         "twitter": {
@@ -244,11 +244,11 @@
                     }
                 },
                 "datePublished": "2026-12-09T09:12:00+00:00",
-                "dateModified": "2026-12-14T06:24:53+00:00",
+                "dateModified": "2026-12-20T10:34:48+00:00",
                 "image": "https://data.muslimsday.com/appdata/blog/media/2026/12/1488d53c-5e5b-416a-8c5c-c49802f1088b.jpg",
                 "author": {
                     "@type": "Person",
-                    "name": "Abid"
+                    "name": "Muslims Day Desk"
                 },
                 "keywords": "inshallah meaning, mashallah meaning, alhamdulillah meaning, subhanallah meaning, when to say inshallah"
             },
