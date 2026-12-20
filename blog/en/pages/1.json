@@ -33,6 +33,31 @@
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/inshallah-mashallah-alhamdulillah-subhanallah.html"
         },
         {
+            "id": 343,
+            "translationId": 343,
+            "language": "en",
+            "slug": "ramadan-terms-glossary",
+            "title": "Ramadan Terms: An A to Z Glossary of Ramadan Vocabulary",
+            "excerpt": "Ramadan comes with its own vocabulary, and the words show up everywhere: in your mosque's announcements, in family group chats and in the Muslims Day app. This…",
+            "featuredImage": null,
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-05T03:00:00+00:00",
+            "updatedAt": "2026-12-20T06:14:34+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "6dbbb12fe3cd8a5e63125c5ad7fa82a2b71fd219aba7f46efbcf6386917103fb",
+            "url": "https://muslimsday.com/blog/ramadan-terms-glossary",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-terms-glossary.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-terms-glossary.html"
+        },
+        {
             "id": 342,
             "translationId": 342,
             "language": "en",
