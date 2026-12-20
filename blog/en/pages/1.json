@@ -28,31 +28,6 @@
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shaban.html"
         },
         {
-            "id": 347,
-            "translationId": 347,
-            "language": "en",
-            "slug": "first-ramadan-new-muslim-guide",
-            "title": "Your First Ramadan as a New Muslim: A Gentle, Step-by-Step Guide",
-            "excerpt": "If you are approaching your first Ramadan as a new Muslim, here is the short version: you do not have to get everything right, and you do not have to do it all…",
-            "featuredImage": null,
-            "categories": [
-                {
-                    "id": 70,
-                    "slug": "ramadan",
-                    "name": "Ramadan",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-16T03:00:00+00:00",
-            "updatedAt": "2026-12-20T06:15:30+00:00",
-            "readingTimeMinutes": 7,
-            "contentHash": "817bba4da9de54a85af14ff85daa228720a620a5bbfb755bb2b93e0af2ac0a27",
-            "url": "https://muslimsday.com/blog/first-ramadan-new-muslim-guide",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/first-ramadan-new-muslim-guide.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/first-ramadan-new-muslim-guide.html"
-        },
-        {
             "id": 329,
             "translationId": 329,
             "language": "en",

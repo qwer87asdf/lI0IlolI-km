@@ -40,6 +40,11 @@
         "status": 301
     },
     {
+        "from": "/blog/first-ramadan-new-muslim-guide",
+        "to": null,
+        "status": 410
+    },
+    {
         "from": "/blog/how-to-respond-to-gaza-genocide",
         "to": "/bn/blog/how-to-respond-to-gaza-genocide",
         "status": 301
