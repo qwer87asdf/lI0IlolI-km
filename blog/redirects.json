@@ -125,6 +125,11 @@
         "status": 410
     },
     {
+        "from": "/blog/what-is-suhoor-sehri",
+        "to": null,
+        "status": 410
+    },
+    {
         "from": "/blog/why-different-time-in-muslims-day",
         "to": "/bn/blog/why-different-time-in-muslims-day",
         "status": 301
