@@ -4,6 +4,31 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 345,
+            "translationId": 345,
+            "language": "en",
+            "slug": "what-is-iftar",
+            "title": "What Is Iftar? Meaning, Sunnah and How to Break Your Fast",
+            "excerpt": "Iftar is the meal that ends the fast at sunset. If you are wondering what is iftar, picture the moment the day's fast is complete: the table is set, the call to…",
+            "featuredImage": null,
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-12T03:00:00+00:00",
+            "updatedAt": "2026-12-20T06:15:00+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "85cf54c6c03bb5eb85b8780f6492a5d7c42c67319fab7be4fdec351f87f2ee44",
+            "url": "https://muslimsday.com/blog/what-is-iftar",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-iftar.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-iftar.html"
+        },
+        {
             "id": 344,
             "translationId": 344,
             "language": "en",
