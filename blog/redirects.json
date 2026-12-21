@@ -55,6 +55,11 @@
         "status": 301
     },
     {
+        "from": "/blog/inshallah-mashallah-alhamdulillah-subhanallah",
+        "to": null,
+        "status": 410
+    },
+    {
         "from": "/blog/islamic-foundation-calendar-time",
         "to": "/bn/blog/islamic-foundation-calendar-time",
         "status": 301
