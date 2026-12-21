@@ -16,7 +16,7 @@
         {
             "id": 13,
             "slug": "প্রচলিত-ভুল",
-            "name": "প্রচলিত ভুল",
+            "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
             "primary": true
         }
     ],
@@ -87,7 +87,7 @@
             "image": "https://data.muslimsday.com/appdata/blog/media/2026/11/bf4e13b7-3426-4642-b488-0c80a5046b85.jpg",
             "publishedTime": "2023-03-06T00:42:45+00:00",
             "modifiedTime": "2026-11-19T08:09:18+00:00",
-            "section": "প্রচলিত ভুল"
+            "section": "ইসলাম বিষয়ক প্রচলিত ভুল"
         },
         "twitter": {
             "card": "summary_large_image",
@@ -154,7 +154,7 @@
                     {
                         "@type": "ListItem",
                         "position": 3,
-                        "name": "প্রচলিত ভুল",
+                        "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
                         "item": "https://muslimsday.com/bn/blog/category/প্রচলিত-ভুল"
                     },
                     {
