@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 343,
+            "translationId": 343,
+            "language": "en",
+            "slug": "ramadan-terms-glossary",
+            "title": "Ramadan Terms: An A to Z Glossary of Ramadan Vocabulary",
+            "excerpt": "Ramadan comes with its own vocabulary, and the words show up everywhere: in your mosque's announcements, in family group chats and in the Muslims Day app. This…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/c6e1cbbf-440e-45dd-a12c-75158df19d54.webp",
+                "alt": "A closed Quran on a wooden stand beside a lantern and dates",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-06T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:23:01+00:00",
+            "readingTimeMinutes": 9,
+            "contentHash": "5d12b13ba98eacb6abbf91669614b03440ac6115eae3859379f74bf97af92ca2",
+            "url": "https://muslimsday.com/blog/ramadan-terms-glossary",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-terms-glossary.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-terms-glossary.html"
+        },
+        {
             "id": 342,
             "translationId": 342,
             "language": "en",
