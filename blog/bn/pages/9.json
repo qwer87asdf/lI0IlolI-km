@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 165,
+            "translationId": 165,
+            "language": "bn",
+            "slug": "ওজুর-সুন্নতসমূহ",
+            "title": "ওজুর সুন্নতসমূহ",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-02-29T15:40:35+00:00",
+            "updatedAt": "2026-11-19T08:09:21+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "6a653a9406ffc2922ac2a3dba260dccce1b4c5ad302acc61c9ec4160830bd638",
+            "url": "https://muslimsday.com/bn/blog/ওজুর-সুন্নতসমূহ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজুর-সুন্নতসমূহ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজুর-সুন্নতসমূহ.html"
+        },
+        {
             "id": 166,
             "translationId": 166,
             "language": "bn",
@@ -572,36 +602,6 @@
             "url": "https://muslimsday.com/bn/blog/ওজু-করার-পদ্ধতি",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজু-করার-পদ্ধতি.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজু-করার-পদ্ধতি.html"
-        },
-        {
-            "id": 185,
-            "translationId": 185,
-            "language": "bn",
-            "slug": "মাজুর-ব্যক্তির-ওজু",
-            "title": "মাজুর বা সমস্যাগ্রস্ত ব্যক্তির ওজুর বিধান",
-            "excerpt": "Post Updated at 29 Feb, 2024 – 10:13 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-11-02T00:54:31+00:00",
-            "updatedAt": "2026-11-19T08:09:19+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "d0cc4161fc9badb29432e074463b32fe3f38d8528fe9e2b2426a76b6fa1184c0",
-            "url": "https://muslimsday.com/bn/blog/মাজুর-ব্যক্তির-ওজু",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মাজুর-ব্যক্তির-ওজু.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মাজুর-ব্যক্তির-ওজু.html"
         }
     ]
 }

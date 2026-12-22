@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 105,
+            "translationId": 105,
+            "language": "bn",
+            "slug": "calendar-page-mahfil-feed",
+            "title": "মুসলিমস ডে অ্যাপের ক্যালেন্ডার পেজ ও মাহফিল ফীড প্রসঙ্গে",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:55 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 8,
+                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
+                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-03-25T06:55:33+00:00",
+            "updatedAt": "2026-11-17T04:02:53+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "55edecfd9f060a09142c3a82e3277b3d9e7b17bbf38c3baac6f029a52d6cf6e4",
+            "url": "https://muslimsday.com/bn/blog/calendar-page-mahfil-feed",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/calendar-page-mahfil-feed.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/calendar-page-mahfil-feed.html"
+        },
+        {
             "id": 106,
             "translationId": 106,
             "language": "bn",
@@ -571,42 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/নামাযে-নিয়তের-মাসআলা",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাযে-নিয়তের-মাসআলা.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাযে-নিয়তের-মাসআলা.html"
-        },
-        {
-            "id": 125,
-            "translationId": 125,
-            "language": "bn",
-            "slug": "কুরআনের-ভাষায়-সফল-মুমিন-4",
-            "title": "কুরআনের ভাষায় সফল মুমিনের পুরস্কার",
-            "excerpt": "Post Updated at 30 Jan, 2025 – 10:47 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/5d28a92e-41b4-4b8c-bb36-eda4c5b5ba13.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 533
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": false
-                },
-                {
-                    "id": 49,
-                    "slug": "কুরআনের-শিক্ষা",
-                    "name": "কুরআনের শিক্ষা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-01-30T04:47:48+00:00",
-            "updatedAt": "2026-11-19T08:09:21+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "08ea7b015d69abcc752bb88b8a6d39a7dac0902b5c4bd9858910f8c420225411",
-            "url": "https://muslimsday.com/bn/blog/কুরআনের-ভাষায়-সফল-মুমিন-4",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরআনের-ভাষায়-সফল-মুমিন-4.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরআনের-ভাষায়-সফল-মুমিন-4.html"
         }
     ]
 }

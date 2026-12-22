@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 25,
+            "translationId": 25,
+            "language": "bn",
+            "slug": "ইসলামিক-ফাউন্ডেশন-২০২৬",
+            "title": "ইসলামিক ফাউন্ডেশনের ২০২৬ রমজান ক্যালেন্ডারে কী পরিবর্তন এসেছে?",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 4:10 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/873f225e-2441-44d3-880e-8a145255eb67.jpg",
+                "alt": "",
+                "width": 700,
+                "height": 394
+            },
+            "categories": [
+                {
+                    "id": 8,
+                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
+                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-02-27T10:10:26+00:00",
+            "updatedAt": "2026-11-17T04:00:29+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "d2670c32dd99390aef5b1e398c2adb056d301d7c346f0fba352c3d80293e07f8",
+            "url": "https://muslimsday.com/bn/blog/ইসলামিক-ফাউন্ডেশন-২০২৬",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ইসলামিক-ফাউন্ডেশন-২০২৬.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ইসলামিক-ফাউন্ডেশন-২০২৬.html"
+        },
+        {
             "id": 26,
             "translationId": 26,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/লোক-দেখানো-আমল-শিরক",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/লোক-দেখানো-আমল-শিরক.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/লোক-দেখানো-আমল-শিরক.html"
-        },
-        {
-            "id": 45,
-            "translationId": 45,
-            "language": "bn",
-            "slug": "দুআ-কবুলের-গল্পগুলো-বই-রি",
-            "title": "দুআ কবুলের গল্পগুলো – বই রিভিউ",
-            "excerpt": "Post Updated at 9 Aug, 2025 – 7:11 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/463ac76b-d747-4618-b673-f34e24177f08.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 531
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-09T01:11:03+00:00",
-            "updatedAt": "2026-11-19T08:09:20+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "7495ebb17b9350850b0ab97e3918edff6ed3db463e48f08a94645fd144c62867",
-            "url": "https://muslimsday.com/bn/blog/দুআ-কবুলের-গল্পগুলো-বই-রি",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দুআ-কবুলের-গল্পগুলো-বই-রি.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দুআ-কবুলের-গল্পগুলো-বই-রি.html"
         }
     ]
 }

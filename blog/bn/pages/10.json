@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 185,
+            "translationId": 185,
+            "language": "bn",
+            "slug": "মাজুর-ব্যক্তির-ওজু",
+            "title": "মাজুর বা সমস্যাগ্রস্ত ব্যক্তির ওজুর বিধান",
+            "excerpt": "Post Updated at 29 Feb, 2024 – 10:13 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-11-02T00:54:31+00:00",
+            "updatedAt": "2026-11-19T08:09:19+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "d0cc4161fc9badb29432e074463b32fe3f38d8528fe9e2b2426a76b6fa1184c0",
+            "url": "https://muslimsday.com/bn/blog/মাজুর-ব্যক্তির-ওজু",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মাজুর-ব্যক্তির-ওজু.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মাজুর-ব্যক্তির-ওজু.html"
+        },
+        {
             "id": 186,
             "translationId": 186,
             "language": "bn",
@@ -577,42 +607,6 @@
             "url": "https://muslimsday.com/bn/blog/নারী-ও-পুরুষের-নামাজ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নারী-ও-পুরুষের-নামাজ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নারী-ও-পুরুষের-নামাজ.html"
-        },
-        {
-            "id": 205,
-            "translationId": 205,
-            "language": "bn",
-            "slug": "হজের-আধুনিক-কিছু-মাসায়ে",
-            "title": "হজের আধুনিক কিছু মাসায়েল",
-            "excerpt": "Post Updated at 14 Jun, 2023 – 9:22 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1d054c15-000e-477a-9737-e571d670790e.jpg",
-                "alt": "",
-                "width": 1280,
-                "height": 720
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": false
-                },
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-06-06T09:52:16+00:00",
-            "updatedAt": "2026-11-19T08:09:15+00:00",
-            "readingTimeMinutes": 10,
-            "contentHash": "84b30f0e736965696606a4d0fbd8e4aca9e995ddc144d14f925477f2ea0e8d0f",
-            "url": "https://muslimsday.com/bn/blog/হজের-আধুনিক-কিছু-মাসায়ে",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজের-আধুনিক-কিছু-মাসায়ে.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজের-আধুনিক-কিছু-মাসায়ে.html"
         }
     ]
 }

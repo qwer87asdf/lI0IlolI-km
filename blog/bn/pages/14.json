@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 265,
+            "translationId": 265,
+            "language": "bn",
+            "slug": "আরবির-বাংলা-উচ্চারণ",
+            "title": "দুআগুলোর বাংলা উচ্চারণ না দেয়ার কারণ",
+            "excerpt": "Post Updated at 14 Oct, 2025 – 6:29 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 8,
+                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
+                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-03-01T14:18:50+00:00",
+            "updatedAt": "2026-11-17T04:05:59+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "43fea60645731c54e64c71fc9c471d1abfceea34dbb485ded0239c6413ba0d60",
+            "url": "https://muslimsday.com/bn/blog/আরবির-বাংলা-উচ্চারণ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আরবির-বাংলা-উচ্চারণ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আরবির-বাংলা-উচ্চারণ.html"
+        },
+        {
             "id": 266,
             "translationId": 266,
             "language": "bn",

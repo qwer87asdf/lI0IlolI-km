@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 373,
+            "translationId": 373,
+            "language": "bn",
+            "slug": "makkah-bijoy",
+            "title": "মক্কা বিজয়: ৮ হিজরির রমজানের ঘটনা ও আমাদের জন্য শিক্ষা",
+            "excerpt": "মক্কা বিজয় কবে হয়েছিল, এ প্রশ্নের সংক্ষিপ্ত উত্তর হলো ৮ হিজরির রমজান মাসে। মক্কা বিজয় ইসলামের ইতিহাসে একটি স্মরণীয় অধ্যায়। কুরআনের সূরা আন-নাসরে এমন বিজয়…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5bca0518-b364-4415-8eb9-cf18b3f25f25.webp",
+                "alt": "মরুর পাহাড়ের ওপর সোনালি সূর্যোদয় ও মিলিয়ে যাওয়া অর্ধচন্দ্র",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 6,
+                    "slug": "ইসলামের-ইতিহাস",
+                    "name": "ইসলামের ইতিহাস",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-08T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:23:42+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "816e46c127771ca892129fc2afe215369c5892749c50a5d6745e2d66f14f4735",
+            "url": "https://muslimsday.com/bn/blog/makkah-bijoy",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/makkah-bijoy.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/makkah-bijoy.html"
+        },
+        {
             "id": 372,
             "translationId": 372,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/যাকাতের-মাসায়েল",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যাকাতের-মাসায়েল.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যাকাতের-মাসায়েল.html"
-        },
-        {
-            "id": 25,
-            "translationId": 25,
-            "language": "bn",
-            "slug": "ইসলামিক-ফাউন্ডেশন-২০২৬",
-            "title": "ইসলামিক ফাউন্ডেশনের ২০২৬ রমজান ক্যালেন্ডারে কী পরিবর্তন এসেছে?",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 4:10 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/873f225e-2441-44d3-880e-8a145255eb67.jpg",
-                "alt": "",
-                "width": 700,
-                "height": 394
-            },
-            "categories": [
-                {
-                    "id": 8,
-                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
-                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-02-27T10:10:26+00:00",
-            "updatedAt": "2026-11-17T04:00:29+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "d2670c32dd99390aef5b1e398c2adb056d301d7c346f0fba352c3d80293e07f8",
-            "url": "https://muslimsday.com/bn/blog/ইসলামিক-ফাউন্ডেশন-২০২৬",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ইসলামিক-ফাউন্ডেশন-২০২৬.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ইসলামিক-ফাউন্ডেশন-২০২৬.html"
         }
     ]
 }

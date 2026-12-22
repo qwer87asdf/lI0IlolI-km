@@ -3,6 +3,42 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 225,
+            "translationId": 225,
+            "language": "bn",
+            "slug": "শাওয়ালের-ছয়-রোজা",
+            "title": "শাওয়ালের ছয়  রোজা: ঈদ পরবর্তী একটি গুরুত্বপূর্ণ আমল",
+            "excerpt": "Post Updated at 15 May, 2026 – 5:53 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/c8fb60ff-40d9-4b25-a242-f5d9d6a6eea0.jpg",
+                "alt": "",
+                "width": 1200,
+                "height": 800
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": false
+                },
+                {
+                    "id": 26,
+                    "slug": "মাসনূন-আমল",
+                    "name": "মাসনূন আমল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-04-21T04:27:19+00:00",
+            "updatedAt": "2026-11-19T08:09:15+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "68c82bbfc572d56e6365d91748193d37c5847c3bab47127556018916b31ad09e",
+            "url": "https://muslimsday.com/bn/blog/শাওয়ালের-ছয়-রোজা",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শাওয়ালের-ছয়-রোজা.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শাওয়ালের-ছয়-রোজা.html"
+        },
+        {
             "id": 226,
             "translationId": 226,
             "language": "bn",
@@ -589,36 +625,6 @@
             "url": "https://muslimsday.com/bn/blog/রোজা-ভঙ্গের-কারণসমূহ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজা-ভঙ্গের-কারণসমূহ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজা-ভঙ্গের-কারণসমূহ.html"
-        },
-        {
-            "id": 245,
-            "translationId": 245,
-            "language": "bn",
-            "slug": "রোজার-নিয়ত-মাসআলা",
-            "title": "রোজার নিয়ত সংক্রান্ত কয়েকটি মাসআলা",
-            "excerpt": "Post Updated at 7 Apr, 2023 – 11:56 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/bf4e13b7-3426-4642-b488-0c80a5046b85.jpg",
-                "alt": "",
-                "width": 1200,
-                "height": 805
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-03-13T03:47:29+00:00",
-            "updatedAt": "2026-11-19T08:09:14+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "18635d5645af2a54d47633fbdd8a1ac0021cc2004d0b05899a39a662823212dd",
-            "url": "https://muslimsday.com/bn/blog/রোজার-নিয়ত-মাসআলা",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজার-নিয়ত-মাসআলা.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজার-নিয়ত-মাসআলা.html"
         }
     ]
 }

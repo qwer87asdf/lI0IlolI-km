@@ -3,6 +3,42 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 205,
+            "translationId": 205,
+            "language": "bn",
+            "slug": "হজের-আধুনিক-কিছু-মাসায়ে",
+            "title": "হজের আধুনিক কিছু মাসায়েল",
+            "excerpt": "Post Updated at 14 Jun, 2023 – 9:22 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1d054c15-000e-477a-9737-e571d670790e.jpg",
+                "alt": "",
+                "width": 1280,
+                "height": 720
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": false
+                },
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-06-06T09:52:16+00:00",
+            "updatedAt": "2026-11-19T08:09:15+00:00",
+            "readingTimeMinutes": 10,
+            "contentHash": "84b30f0e736965696606a4d0fbd8e4aca9e995ddc144d14f925477f2ea0e8d0f",
+            "url": "https://muslimsday.com/bn/blog/হজের-আধুনিক-কিছু-মাসায়ে",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজের-আধুনিক-কিছু-মাসায়ে.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজের-আধুনিক-কিছু-মাসায়ে.html"
+        },
+        {
             "id": 206,
             "translationId": 206,
             "language": "bn",
@@ -577,42 +613,6 @@
             "url": "https://muslimsday.com/bn/blog/ঈদ-উল-ফিতর-সুন্নত-আমল",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদ-উল-ফিতর-সুন্নত-আমল.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদ-উল-ফিতর-সুন্নত-আমল.html"
-        },
-        {
-            "id": 225,
-            "translationId": 225,
-            "language": "bn",
-            "slug": "শাওয়ালের-ছয়-রোজা",
-            "title": "শাওয়ালের ছয়  রোজা: ঈদ পরবর্তী একটি গুরুত্বপূর্ণ আমল",
-            "excerpt": "Post Updated at 15 May, 2026 – 5:53 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/c8fb60ff-40d9-4b25-a242-f5d9d6a6eea0.jpg",
-                "alt": "",
-                "width": 1200,
-                "height": 800
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": false
-                },
-                {
-                    "id": 26,
-                    "slug": "মাসনূন-আমল",
-                    "name": "মাসনূন আমল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-04-21T04:27:19+00:00",
-            "updatedAt": "2026-11-19T08:09:15+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "68c82bbfc572d56e6365d91748193d37c5847c3bab47127556018916b31ad09e",
-            "url": "https://muslimsday.com/bn/blog/শাওয়ালের-ছয়-রোজা",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শাওয়ালের-ছয়-রোজা.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শাওয়ালের-ছয়-রোজা.html"
         }
     ]
 }

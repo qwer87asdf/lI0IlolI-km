@@ -3,6 +3,42 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 125,
+            "translationId": 125,
+            "language": "bn",
+            "slug": "কুরআনের-ভাষায়-সফল-মুমিন-4",
+            "title": "কুরআনের ভাষায় সফল মুমিনের পুরস্কার",
+            "excerpt": "Post Updated at 30 Jan, 2025 – 10:47 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/5d28a92e-41b4-4b8c-bb36-eda4c5b5ba13.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 533
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": false
+                },
+                {
+                    "id": 49,
+                    "slug": "কুরআনের-শিক্ষা",
+                    "name": "কুরআনের শিক্ষা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-01-30T04:47:48+00:00",
+            "updatedAt": "2026-11-19T08:09:21+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "08ea7b015d69abcc752bb88b8a6d39a7dac0902b5c4bd9858910f8c420225411",
+            "url": "https://muslimsday.com/bn/blog/কুরআনের-ভাষায়-সফল-মুমিন-4",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরআনের-ভাষায়-সফল-মুমিন-4.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরআনের-ভাষায়-সফল-মুমিন-4.html"
+        },
+        {
             "id": 126,
             "translationId": 126,
             "language": "bn",
@@ -577,36 +613,6 @@
             "url": "https://muslimsday.com/bn/blog/সরকারি-বিদ্যুৎ-ব্যবহার",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সরকারি-বিদ্যুৎ-ব্যবহার.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সরকারি-বিদ্যুৎ-ব্যবহার.html"
-        },
-        {
-            "id": 145,
-            "translationId": 145,
-            "language": "bn",
-            "slug": "ঈদুল-আযহার-সুন্নত-আমল",
-            "title": "ঈদ উল আযহার কয়েকটি মাসনূন আমল",
-            "excerpt": "Post Updated at 30 May, 2026 – 12:23 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/153987ee-5ba0-491b-b4e8-3e6317611f34.jpg",
-                "alt": "",
-                "width": 700,
-                "height": 394
-            },
-            "categories": [
-                {
-                    "id": 26,
-                    "slug": "মাসনূন-আমল",
-                    "name": "মাসনূন আমল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-06-16T13:52:42+00:00",
-            "updatedAt": "2026-11-19T08:09:17+00:00",
-            "readingTimeMinutes": 7,
-            "contentHash": "4888655bc2dcfb280dbb44620cfe23057310d4e2d8b9c22f8e84d046be8afc2b",
-            "url": "https://muslimsday.com/bn/blog/ঈদুল-আযহার-সুন্নত-আমল",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদুল-আযহার-সুন্নত-আমল.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদুল-আযহার-সুন্নত-আমল.html"
         }
     ]
 }

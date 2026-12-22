@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 145,
+            "translationId": 145,
+            "language": "bn",
+            "slug": "ঈদুল-আযহার-সুন্নত-আমল",
+            "title": "ঈদ উল আযহার কয়েকটি মাসনূন আমল",
+            "excerpt": "Post Updated at 30 May, 2026 – 12:23 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/153987ee-5ba0-491b-b4e8-3e6317611f34.jpg",
+                "alt": "",
+                "width": 700,
+                "height": 394
+            },
+            "categories": [
+                {
+                    "id": 26,
+                    "slug": "মাসনূন-আমল",
+                    "name": "মাসনূন আমল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-06-16T13:52:42+00:00",
+            "updatedAt": "2026-11-19T08:09:17+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "4888655bc2dcfb280dbb44620cfe23057310d4e2d8b9c22f8e84d046be8afc2b",
+            "url": "https://muslimsday.com/bn/blog/ঈদুল-আযহার-সুন্নত-আমল",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদুল-আযহার-সুন্নত-আমল.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদুল-আযহার-সুন্নত-আমল.html"
+        },
+        {
             "id": 146,
             "translationId": 146,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/ওজুর-ফরজসমূহ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজুর-ফরজসমূহ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজুর-ফরজসমূহ.html"
-        },
-        {
-            "id": 165,
-            "translationId": 165,
-            "language": "bn",
-            "slug": "ওজুর-সুন্নতসমূহ",
-            "title": "ওজুর সুন্নতসমূহ",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-02-29T15:40:35+00:00",
-            "updatedAt": "2026-11-19T08:09:21+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "6a653a9406ffc2922ac2a3dba260dccce1b4c5ad302acc61c9ec4160830bd638",
-            "url": "https://muslimsday.com/bn/blog/ওজুর-সুন্নতসমূহ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজুর-সুন্নতসমূহ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজুর-সুন্নতসমূহ.html"
         }
     ]
 }

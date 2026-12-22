@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 85,
+            "translationId": 85,
+            "language": "bn",
+            "slug": "আজানের-আগে-সুন্নত-পড়া",
+            "title": "আজানের আগে সুন্নত সালাত পড়াকে নিষেধ মনে করা",
+            "excerpt": "Post Updated at 5 Aug, 2025 – 9:56 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 547
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-05T03:56:37+00:00",
+            "updatedAt": "2026-11-19T08:09:18+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "86fe01b27a54e16687e6de7b1bcddcf56c00c13c36fbd81f7a141f1d86fffec3",
+            "url": "https://muslimsday.com/bn/blog/আজানের-আগে-সুন্নত-পড়া",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আজানের-আগে-সুন্নত-পড়া.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আজানের-আগে-সুন্নত-পড়া.html"
+        },
+        {
             "id": 86,
             "translationId": 86,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/muslims-day-plan-for-2025",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/muslims-day-plan-for-2025.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/muslims-day-plan-for-2025.html"
-        },
-        {
-            "id": 105,
-            "translationId": 105,
-            "language": "bn",
-            "slug": "calendar-page-mahfil-feed",
-            "title": "মুসলিমস ডে অ্যাপের ক্যালেন্ডার পেজ ও মাহফিল ফীড প্রসঙ্গে",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:55 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 8,
-                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
-                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-03-25T06:55:33+00:00",
-            "updatedAt": "2026-11-17T04:02:53+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "55edecfd9f060a09142c3a82e3277b3d9e7b17bbf38c3baac6f029a52d6cf6e4",
-            "url": "https://muslimsday.com/bn/blog/calendar-page-mahfil-feed",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/calendar-page-mahfil-feed.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/calendar-page-mahfil-feed.html"
         }
     ]
 }

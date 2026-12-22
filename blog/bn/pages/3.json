@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 45,
+            "translationId": 45,
+            "language": "bn",
+            "slug": "দুআ-কবুলের-গল্পগুলো-বই-রি",
+            "title": "দুআ কবুলের গল্পগুলো – বই রিভিউ",
+            "excerpt": "Post Updated at 9 Aug, 2025 – 7:11 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/463ac76b-d747-4618-b673-f34e24177f08.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 531
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-09T01:11:03+00:00",
+            "updatedAt": "2026-11-19T08:09:20+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "7495ebb17b9350850b0ab97e3918edff6ed3db463e48f08a94645fd144c62867",
+            "url": "https://muslimsday.com/bn/blog/দুআ-কবুলের-গল্পগুলো-বই-রি",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দুআ-কবুলের-গল্পগুলো-বই-রি.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দুআ-কবুলের-গল্পগুলো-বই-রি.html"
+        },
+        {
             "id": 46,
             "translationId": 46,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/জিবরীল-বয়স-কিসসা",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জিবরীল-বয়স-কিসসা.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জিবরীল-বয়স-কিসসা.html"
-        },
-        {
-            "id": 65,
-            "translationId": 65,
-            "language": "bn",
-            "slug": "শুক্রবার-নখ-কাটা-কি-সুন্ন",
-            "title": "শুক্রবার দিনে নির্দিষ্ট পদ্ধতিতে নখ কাটাকে সুন্নত মনে করা",
-            "excerpt": "Post Updated at 6 Aug, 2025 – 10:22 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/5aa38a67-de92-4418-b703-d28e06664130.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 686
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-06T16:22:43+00:00",
-            "updatedAt": "2026-11-17T04:01:57+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "7fe16de07f4461d2122867bdbe99f0fe4e4dc2cb3c6fb8717d9c7de5be66d0e8",
-            "url": "https://muslimsday.com/bn/blog/শুক্রবার-নখ-কাটা-কি-সুন্ন",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শুক্রবার-নখ-কাটা-কি-সুন্ন.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শুক্রবার-নখ-কাটা-কি-সুন্ন.html"
         }
     ]
 }
