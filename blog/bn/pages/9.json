@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 160,
+            "translationId": 160,
+            "language": "bn",
+            "slug": "কুরআনের-পরিচয়",
+            "title": "কুরআনের পরিচয় কুরআনের ভাষায়",
+            "excerpt": "Post Updated at 16 Mar, 2024 – 5:50 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/7078ac80-689d-48de-bbef-20d4aa69904f.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 632
+            },
+            "categories": [
+                {
+                    "id": 49,
+                    "slug": "কুরআনের-শিক্ষা",
+                    "name": "কুরআনের শিক্ষা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-03-14T09:29:32+00:00",
+            "updatedAt": "2026-11-17T04:03:41+00:00",
+            "readingTimeMinutes": 10,
+            "contentHash": "17d9e2f85da8b8c9fede1c2acfec5211074bf678d3e3a760a71ccedeafd63dd1",
+            "url": "https://muslimsday.com/bn/blog/কুরআনের-পরিচয়",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরআনের-পরিচয়.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরআনের-পরিচয়.html"
+        },
+        {
             "id": 161,
             "translationId": 161,
             "language": "bn",
@@ -572,36 +602,6 @@
             "url": "https://muslimsday.com/bn/blog/গোসলের-মাসায়েল",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/গোসলের-মাসায়েল.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/গোসলের-মাসায়েল.html"
-        },
-        {
-            "id": 180,
-            "translationId": 180,
-            "language": "bn",
-            "slug": "তায়াম্মুমের-বিধান",
-            "title": "তায়াম্মুমের বিধান",
-            "excerpt": "Post Updated at 29 Feb, 2024 – 10:20 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-11-04T05:34:55+00:00",
-            "updatedAt": "2026-11-19T08:09:14+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "57e011bb505e624c604faba96e3edde2997fdcd220a5651ac559dab3bb74e3f5",
-            "url": "https://muslimsday.com/bn/blog/তায়াম্মুমের-বিধান",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তায়াম্মুমের-বিধান.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তায়াম্মুমের-বিধান.html"
         }
     ]
 }

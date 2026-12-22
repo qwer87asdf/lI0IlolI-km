@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 80,
+            "translationId": 80,
+            "language": "bn",
+            "slug": "ইলম-আলেম-সম্পর্কে-জাল-কথা",
+            "title": "ইলম ও আলেমদের মর্যাদা প্রকাশক কিছু জাল হাদীস",
+            "excerpt": "Post Updated at 6 Aug, 2025 – 7:23 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/5aa38a67-de92-4418-b703-d28e06664130.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 686
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-06T13:23:55+00:00",
+            "updatedAt": "2026-11-19T08:09:15+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "54cf4af1f603751e2e88dc4deb24ff11b690838603ce79cd4cdda644e9e6a962",
+            "url": "https://muslimsday.com/bn/blog/ইলম-আলেম-সম্পর্কে-জাল-কথা",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ইলম-আলেম-সম্পর্কে-জাল-কথা.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ইলম-আলেম-সম্পর্কে-জাল-কথা.html"
+        },
+        {
             "id": 81,
             "translationId": 81,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/হজ-নারী-পুরুষের-পার্থক্য-2",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজ-নারী-পুরুষের-পার্থক্য-2.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজ-নারী-পুরুষের-পার্থক্য-2.html"
-        },
-        {
-            "id": 100,
-            "translationId": 100,
-            "language": "bn",
-            "slug": "নফল-উমরার-বিধান",
-            "title": "নফল ‍উমরার বিধান",
-            "excerpt": "Post Updated at 21 May, 2025 – 11:31 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1d054c15-000e-477a-9737-e571d670790e.jpg",
-                "alt": "",
-                "width": 1280,
-                "height": 720
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-05-18T16:07:54+00:00",
-            "updatedAt": "2026-11-19T08:09:21+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "6cf0f5f4e8330623aad1b2d9976069aa6d3de795df1e3ae2268bab466a5dcb10",
-            "url": "https://muslimsday.com/bn/blog/নফল-উমরার-বিধান",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নফল-উমরার-বিধান.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নফল-উমরার-বিধান.html"
         }
     ]
 }

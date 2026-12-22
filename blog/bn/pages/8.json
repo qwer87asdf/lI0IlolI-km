@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 140,
+            "translationId": 140,
+            "language": "bn",
+            "slug": "মুমিনের-বিজয়-উদযাপন",
+            "title": "মুমিনের বিজয় উদযাপন : কী করব, কী করব না?",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:52 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e6febbf3-22c4-4d6b-a8b3-92026058ca4a.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-08-06T17:26:18+00:00",
+            "updatedAt": "2026-11-17T04:03:13+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "3503176434d350f7c87171d868e31d095615b23e9e6252ef574d05cab76db4ec",
+            "url": "https://muslimsday.com/bn/blog/মুমিনের-বিজয়-উদযাপন",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মুমিনের-বিজয়-উদযাপন.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মুমিনের-বিজয়-উদযাপন.html"
+        },
+        {
             "id": 141,
             "translationId": 141,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/তারাবীর-নামায-২০-রাকাত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তারাবীর-নামায-২০-রাকাত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তারাবীর-নামায-২০-রাকাত.html"
-        },
-        {
-            "id": 160,
-            "translationId": 160,
-            "language": "bn",
-            "slug": "কুরআনের-পরিচয়",
-            "title": "কুরআনের পরিচয় কুরআনের ভাষায়",
-            "excerpt": "Post Updated at 16 Mar, 2024 – 5:50 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/7078ac80-689d-48de-bbef-20d4aa69904f.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 632
-            },
-            "categories": [
-                {
-                    "id": 49,
-                    "slug": "কুরআনের-শিক্ষা",
-                    "name": "কুরআনের শিক্ষা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-03-14T09:29:32+00:00",
-            "updatedAt": "2026-11-17T04:03:41+00:00",
-            "readingTimeMinutes": 10,
-            "contentHash": "17d9e2f85da8b8c9fede1c2acfec5211074bf678d3e3a760a71ccedeafd63dd1",
-            "url": "https://muslimsday.com/bn/blog/কুরআনের-পরিচয়",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরআনের-পরিচয়.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরআনের-পরিচয়.html"
         }
     ]
 }

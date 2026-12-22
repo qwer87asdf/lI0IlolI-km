@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 180,
+            "translationId": 180,
+            "language": "bn",
+            "slug": "তায়াম্মুমের-বিধান",
+            "title": "তায়াম্মুমের বিধান",
+            "excerpt": "Post Updated at 29 Feb, 2024 – 10:20 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-11-04T05:34:55+00:00",
+            "updatedAt": "2026-11-19T08:09:14+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "57e011bb505e624c604faba96e3edde2997fdcd220a5651ac559dab3bb74e3f5",
+            "url": "https://muslimsday.com/bn/blog/তায়াম্মুমের-বিধান",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তায়াম্মুমের-বিধান.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তায়াম্মুমের-বিধান.html"
+        },
+        {
             "id": 181,
             "translationId": 181,
             "language": "bn",
@@ -577,36 +607,6 @@
             "url": "https://muslimsday.com/bn/blog/মুহাররম-মাস-ফজিলত-ও-আমল",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মুহাররম-মাস-ফজিলত-ও-আমল.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মুহাররম-মাস-ফজিলত-ও-আমল.html"
-        },
-        {
-            "id": 200,
-            "translationId": 200,
-            "language": "bn",
-            "slug": "যানবাহনে-নামাজের-পদ্ধতি",
-            "title": "যানবাহনে নামাজ আদায়ের পদ্ধতি",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 667
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-07-01T23:54:30+00:00",
-            "updatedAt": "2026-11-19T08:09:19+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "4d9ff765dbdba1bca0a079ae062e9d50701de9533e8de63ec9b0329489e27834",
-            "url": "https://muslimsday.com/bn/blog/যানবাহনে-নামাজের-পদ্ধতি",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যানবাহনে-নামাজের-পদ্ধতি.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যানবাহনে-নামাজের-পদ্ধতি.html"
         }
     ]
 }

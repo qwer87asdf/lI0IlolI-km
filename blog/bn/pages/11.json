@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 200,
+            "translationId": 200,
+            "language": "bn",
+            "slug": "যানবাহনে-নামাজের-পদ্ধতি",
+            "title": "যানবাহনে নামাজ আদায়ের পদ্ধতি",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-07-01T23:54:30+00:00",
+            "updatedAt": "2026-11-19T08:09:19+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "4d9ff765dbdba1bca0a079ae062e9d50701de9533e8de63ec9b0329489e27834",
+            "url": "https://muslimsday.com/bn/blog/যানবাহনে-নামাজের-পদ্ধতি",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যানবাহনে-নামাজের-পদ্ধতি.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যানবাহনে-নামাজের-পদ্ধতি.html"
+        },
+        {
             "id": 201,
             "translationId": 201,
             "language": "bn",
@@ -583,36 +613,6 @@
             "url": "https://muslimsday.com/bn/blog/ওমরা-আদায়ের-পদ্ধতি",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওমরা-আদায়ের-পদ্ধতি.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওমরা-আদায়ের-পদ্ধতি.html"
-        },
-        {
-            "id": 220,
-            "translationId": 220,
-            "language": "bn",
-            "slug": "make-time-settings-automatic",
-            "title": "নামাজের সঠিক সময় দেখার জন্য ফোনের টাইম সেটিংস অটোমেটিক করে নিন",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:44 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 8,
-                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
-                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-05-01T15:31:36+00:00",
-            "updatedAt": "2026-11-17T04:05:04+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "4311971fbdb533a681cc8d3bcd274f887b102e987b1c8a0afed6148816bd5e15",
-            "url": "https://muslimsday.com/bn/blog/make-time-settings-automatic",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/make-time-settings-automatic.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/make-time-settings-automatic.html"
         }
     ]
 }

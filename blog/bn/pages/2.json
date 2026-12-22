@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 20,
+            "translationId": 20,
+            "language": "bn",
+            "slug": "কাকে-যাকাত-দেয়া-যাবে",
+            "title": "যাকাত যাদেরকে দেয়া যাবে",
+            "excerpt": "স্বামী স্ত্রীকে বা স্ত্রী স্বামীকে যাকাত দিতে পারবে? বাবা-মাকে বা শ্বশুর শ্বাশুরিকে কি যাকাত দেয়া যায়? ভাই-বোন কি নিজেদেরকে যাকাত দিতে পারে?",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e1be7445-fd71-4c32-8e4c-27e17beb0a5a.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 360
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-03-08T17:03:48+00:00",
+            "updatedAt": "2026-11-19T08:09:20+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "af3ce0714b99319e8ec87028432996027dbe81ef0f5ac8ac1552b2544c80d0c7",
+            "url": "https://muslimsday.com/bn/blog/কাকে-যাকাত-দেয়া-যাবে",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কাকে-যাকাত-দেয়া-যাবে.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কাকে-যাকাত-দেয়া-যাবে.html"
+        },
+        {
             "id": 21,
             "translationId": 21,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/শীয়াদের-ভ্রান্ত-মতবাদ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শীয়াদের-ভ্রান্ত-মতবাদ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শীয়াদের-ভ্রান্ত-মতবাদ.html"
-        },
-        {
-            "id": 40,
-            "translationId": 40,
-            "language": "bn",
-            "slug": "মজলুম-দুআ-জালিমের-শাস্তি",
-            "title": "মজলুমের দুআ ও জালিমের শাস্তি",
-            "excerpt": "Post Updated at 9 Aug, 2025 – 7:43 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/41b61f0f-f9f1-4287-86ba-a427d2b90814.jpg",
-                "alt": "",
-                "width": 728,
-                "height": 410
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-09T01:43:00+00:00",
-            "updatedAt": "2026-11-17T04:01:22+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "5bcf9d9594b86b08afef8aafa5105395c47264d2359a5fa5c59fb5efc6f68388",
-            "url": "https://muslimsday.com/bn/blog/মজলুম-দুআ-জালিমের-শাস্তি",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মজলুম-দুআ-জালিমের-শাস্তি.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মজলুম-দুআ-জালিমের-শাস্তি.html"
         }
     ]
 }

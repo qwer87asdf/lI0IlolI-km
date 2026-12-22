@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 378,
+            "translationId": 378,
+            "language": "bn",
+            "slug": "sirat-ki-ebong-utsho",
+            "title": "সিরাত কী? নবীজির জীবনী জানার প্রথম ধাপ",
+            "excerpt": "সিরাত কী, এই প্রশ্নের সহজ উত্তর হলো: সিরাত মানে নবীজি সাল্লাল্লাহু আলাইহি ওয়া সাল্লামের জীবনকাহিনি। ইসলামী পরিভাষায় তাঁর জন্ম, দাওয়াত, হিজরত, জীবনযাপন ও চরিত…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/a65e8b50-8d1b-48bc-b66a-fae3955c841d.webp",
+                "alt": "রেহালে রাখা পুরোনো পাণ্ডুলিপি ও উষ্ণ আলো",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 6,
+                    "slug": "ইসলামের-ইতিহাস",
+                    "name": "ইসলামের ইতিহাস",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-19T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:27:29+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "23b8f05ecdef1dae0e4c7117b60594f12486e7ccf2f502e160c9b1ba6913566d",
+            "url": "https://muslimsday.com/bn/blog/sirat-ki-ebong-utsho",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/sirat-ki-ebong-utsho.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/sirat-ki-ebong-utsho.html"
+        },
+        {
             "id": 377,
             "translationId": 377,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/যাকাতের-কয়েকটি-আধুনিক-ম",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যাকাতের-কয়েকটি-আধুনিক-ম.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যাকাতের-কয়েকটি-আধুনিক-ম.html"
-        },
-        {
-            "id": 20,
-            "translationId": 20,
-            "language": "bn",
-            "slug": "কাকে-যাকাত-দেয়া-যাবে",
-            "title": "যাকাত যাদেরকে দেয়া যাবে",
-            "excerpt": "স্বামী স্ত্রীকে বা স্ত্রী স্বামীকে যাকাত দিতে পারবে? বাবা-মাকে বা শ্বশুর শ্বাশুরিকে কি যাকাত দেয়া যায়? ভাই-বোন কি নিজেদেরকে যাকাত দিতে পারে?",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e1be7445-fd71-4c32-8e4c-27e17beb0a5a.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 360
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-03-08T17:03:48+00:00",
-            "updatedAt": "2026-11-19T08:09:20+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "af3ce0714b99319e8ec87028432996027dbe81ef0f5ac8ac1552b2544c80d0c7",
-            "url": "https://muslimsday.com/bn/blog/কাকে-যাকাত-দেয়া-যাবে",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কাকে-যাকাত-দেয়া-যাবে.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কাকে-যাকাত-দেয়া-যাবে.html"
         }
     ]
 }

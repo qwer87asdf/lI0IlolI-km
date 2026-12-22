@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 280,
+            "translationId": 280,
+            "language": "bn",
+            "slug": "বাংলা-তারিখ-নির্ধারণ",
+            "title": "বঙ্গাব্দ তারিখ নির্ধারণের পদ্ধতি",
+            "excerpt": "Post Updated at 21 Mar, 2023 – 9:10 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 8,
+                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
+                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-02-01T14:45:21+00:00",
+            "updatedAt": "2026-11-17T04:06:09+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "9053e438275aa16ff60b4dc2f98fef41c8ead9650ace77234671e4bec541be04",
+            "url": "https://muslimsday.com/bn/blog/বাংলা-তারিখ-নির্ধারণ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/বাংলা-তারিখ-নির্ধারণ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/বাংলা-তারিখ-নির্ধারণ.html"
+        },
+        {
             "id": 281,
             "translationId": 281,
             "language": "bn",
