@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 375,
+            "translationId": 375,
+            "language": "bn",
+            "slug": "quran-songkolon-itihas",
+            "title": "কুরআন সংকলনের ইতিহাস: কীভাবে একটি গ্রন্থে একত্র হলো আল্লাহর কালাম",
+            "excerpt": "কুরআন সংকলনের ইতিহাস জানতে চাইলে সবচেয়ে নির্ভরযোগ্য সূত্রগুলোর একটি হলো সহিহ বুখারির বর্ণনা। সেখানে এসেছে, আবু বকর রাদিয়াল্লাহু আনহুর অনুরোধে জায়েদ ইবনু সাবি…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/c4fedc3d-e2fc-4177-af2b-d42fcad27e3d.webp",
+                "alt": "কাঠের রেহালে রাখা কুরআন ও পুরোনো পাণ্ডুলিপির টেক্সচার",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 6,
+                    "slug": "ইসলামের-ইতিহাস",
+                    "name": "ইসলামের ইতিহাস",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-13T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:25:10+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "81dfe1423d6879a827ac8f231ee6fa1b65ec5ce4a31a3875d6fd39eab8a2aa12",
+            "url": "https://muslimsday.com/bn/blog/quran-songkolon-itihas",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/quran-songkolon-itihas.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/quran-songkolon-itihas.html"
+        },
+        {
             "id": 374,
             "translationId": 374,
             "language": "bn",

@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 83,
+            "translationId": 83,
+            "language": "bn",
+            "slug": "রোজা-টুথপেস্ট-দাঁত-মাজা",
+            "title": "সিয়ামরত অবস্থায় টুথপেস্ট দিয়ে দাঁত না মাজা",
+            "excerpt": "Post Updated at 5 Aug, 2025 – 11:41 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/c8fb60ff-40d9-4b25-a242-f5d9d6a6eea0.jpg",
+                "alt": "",
+                "width": 1200,
+                "height": 800
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-05T17:41:01+00:00",
+            "updatedAt": "2026-11-19T08:09:18+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "4e2213e18feb6a0009233b21426d96d35f4ca8b9f5929162a3adac203fa3361f",
+            "url": "https://muslimsday.com/bn/blog/রোজা-টুথপেস্ট-দাঁত-মাজা",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজা-টুথপেস্ট-দাঁত-মাজা.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজা-টুথপেস্ট-দাঁত-মাজা.html"
+        },
+        {
             "id": 84,
             "translationId": 84,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/why-different-time-in-muslims-day",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/why-different-time-in-muslims-day.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/why-different-time-in-muslims-day.html"
-        },
-        {
-            "id": 103,
-            "translationId": 103,
-            "language": "bn",
-            "slug": "how-to-respond-to-gaza-genocide",
-            "title": "গাজায় গণহত্যার প্রেক্ষিতে আমাদের করণীয় (১)",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:55 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/15f22f5a-4cb5-44b6-8cf5-5e30b8c9b7b5.jpg",
-                "alt": "",
-                "width": 728,
-                "height": 455
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-04-11T16:09:15+00:00",
-            "updatedAt": "2026-11-19T08:09:16+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "063286e7c91e448a462e4bec5163cccca7ceae8654067115e47de3773c72f2f0",
-            "url": "https://muslimsday.com/bn/blog/how-to-respond-to-gaza-genocide",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/how-to-respond-to-gaza-genocide.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/how-to-respond-to-gaza-genocide.html"
         }
     ]
 }

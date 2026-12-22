@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 123,
+            "translationId": 123,
+            "language": "bn",
+            "slug": "কাযা-নামায-কোথায়-কীভাবে",
+            "title": "কাযা নামায কোথায় কীভাবে আদায় করবেন ",
+            "excerpt": "Post Updated at 2 Feb, 2025 – 2:55 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 547
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-01-30T05:09:40+00:00",
+            "updatedAt": "2026-11-19T08:09:15+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "bdd599832b192bf1620a22a84f99280d3f68dfe90a10c6bf00c3dd6fb27de888",
+            "url": "https://muslimsday.com/bn/blog/কাযা-নামায-কোথায়-কীভাবে",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কাযা-নামায-কোথায়-কীভাবে.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কাযা-নামায-কোথায়-কীভাবে.html"
+        },
+        {
             "id": 124,
             "translationId": 124,
             "language": "bn",
@@ -583,36 +613,6 @@
             "url": "https://muslimsday.com/bn/blog/টাখনুর-নিচে-কাপড়-পরিধান",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/টাখনুর-নিচে-কাপড়-পরিধান.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/টাখনুর-নিচে-কাপড়-পরিধান.html"
-        },
-        {
-            "id": 143,
-            "translationId": 143,
-            "language": "bn",
-            "slug": "যঈফ-হাদীস-নিয়ে-চরমপন্থা",
-            "title": "যঈফ হাদীস নিয়ে চরমপন্থা নয়; মধ্যপন্থী অবস্থানই কাম্য",
-            "excerpt": "Post Updated at 7 Sep, 2024 – 5:58 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/41b61f0f-f9f1-4287-86ba-a427d2b90814.jpg",
-                "alt": "",
-                "width": 728,
-                "height": 410
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-06-28T14:22:04+00:00",
-            "updatedAt": "2026-11-17T04:03:21+00:00",
-            "readingTimeMinutes": 13,
-            "contentHash": "1661e18e09a701754d18d0516dcddab7aeaad3ab0549192611e1291ed696b050",
-            "url": "https://muslimsday.com/bn/blog/যঈফ-হাদীস-নিয়ে-চরমপন্থা",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যঈফ-হাদীস-নিয়ে-চরমপন্থা.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যঈফ-হাদীস-নিয়ে-চরমপন্থা.html"
         }
     ]
 }

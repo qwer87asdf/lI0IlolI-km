@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 103,
+            "translationId": 103,
+            "language": "bn",
+            "slug": "how-to-respond-to-gaza-genocide",
+            "title": "গাজায় গণহত্যার প্রেক্ষিতে আমাদের করণীয় (১)",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:55 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/15f22f5a-4cb5-44b6-8cf5-5e30b8c9b7b5.jpg",
+                "alt": "",
+                "width": 728,
+                "height": 455
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-04-11T16:09:15+00:00",
+            "updatedAt": "2026-11-19T08:09:16+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "063286e7c91e448a462e4bec5163cccca7ceae8654067115e47de3773c72f2f0",
+            "url": "https://muslimsday.com/bn/blog/how-to-respond-to-gaza-genocide",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/how-to-respond-to-gaza-genocide.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/how-to-respond-to-gaza-genocide.html"
+        },
+        {
             "id": 104,
             "translationId": 104,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/উমরী-কাযা-নামাযের-বিধান",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/উমরী-কাযা-নামাযের-বিধান.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/উমরী-কাযা-নামাযের-বিধান.html"
-        },
-        {
-            "id": 123,
-            "translationId": 123,
-            "language": "bn",
-            "slug": "কাযা-নামায-কোথায়-কীভাবে",
-            "title": "কাযা নামায কোথায় কীভাবে আদায় করবেন ",
-            "excerpt": "Post Updated at 2 Feb, 2025 – 2:55 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 547
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-01-30T05:09:40+00:00",
-            "updatedAt": "2026-11-19T08:09:15+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "bdd599832b192bf1620a22a84f99280d3f68dfe90a10c6bf00c3dd6fb27de888",
-            "url": "https://muslimsday.com/bn/blog/কাযা-নামায-কোথায়-কীভাবে",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কাযা-নামায-কোথায়-কীভাবে.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কাযা-নামায-কোথায়-কীভাবে.html"
         }
     ]
 }

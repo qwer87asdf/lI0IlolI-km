@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 143,
+            "translationId": 143,
+            "language": "bn",
+            "slug": "যঈফ-হাদীস-নিয়ে-চরমপন্থা",
+            "title": "যঈফ হাদীস নিয়ে চরমপন্থা নয়; মধ্যপন্থী অবস্থানই কাম্য",
+            "excerpt": "Post Updated at 7 Sep, 2024 – 5:58 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/41b61f0f-f9f1-4287-86ba-a427d2b90814.jpg",
+                "alt": "",
+                "width": 728,
+                "height": 410
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-06-28T14:22:04+00:00",
+            "updatedAt": "2026-11-17T04:03:21+00:00",
+            "readingTimeMinutes": 13,
+            "contentHash": "1661e18e09a701754d18d0516dcddab7aeaad3ab0549192611e1291ed696b050",
+            "url": "https://muslimsday.com/bn/blog/যঈফ-হাদীস-নিয়ে-চরমপন্থা",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যঈফ-হাদীস-নিয়ে-চরমপন্থা.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যঈফ-হাদীস-নিয়ে-চরমপন্থা.html"
+        },
+        {
             "id": 144,
             "translationId": 144,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/শিশুদের-রোযার-অনুশীলন",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শিশুদের-রোযার-অনুশীলন.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শিশুদের-রোযার-অনুশীলন.html"
-        },
-        {
-            "id": 163,
-            "translationId": 163,
-            "language": "bn",
-            "slug": "ওজুর-মাসায়েল",
-            "title": "ওজুর মাসায়েল",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-02-29T16:01:27+00:00",
-            "updatedAt": "2026-11-19T08:09:16+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "5297790319d887c8a458e25789e7f6ab93ab6cd2a45555febd52ca0c281130d6",
-            "url": "https://muslimsday.com/bn/blog/ওজুর-মাসায়েল",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজুর-মাসায়েল.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজুর-মাসায়েল.html"
         }
     ]
 }

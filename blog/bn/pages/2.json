@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 23,
+            "translationId": 23,
+            "language": "bn",
+            "slug": "ঋণ-ও-পাওনা-টাকার-যাকাত",
+            "title": "ঋণ ও পাওনা টাকার যাকাতের বিধান",
+            "excerpt": "Post Updated at 16 Mar, 2026 – 11:55 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e1be7445-fd71-4c32-8e4c-27e17beb0a5a.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 360
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-03-08T16:43:37+00:00",
+            "updatedAt": "2026-11-19T08:09:17+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "e04c4c2702f9e5279ee3eb9e4d5318b3e9c64868cb69cc0c0c6766a1c40cfbaf",
+            "url": "https://muslimsday.com/bn/blog/ঋণ-ও-পাওনা-টাকার-যাকাত",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঋণ-ও-পাওনা-টাকার-যাকাত.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঋণ-ও-পাওনা-টাকার-যাকাত.html"
+        },
+        {
             "id": 24,
             "translationId": 24,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/৩টি-গুনাহ-ও-শাস্তি",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/৩টি-গুনাহ-ও-শাস্তি.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/৩টি-গুনাহ-ও-শাস্তি.html"
-        },
-        {
-            "id": 43,
-            "translationId": 43,
-            "language": "bn",
-            "slug": "গল্পগুলো-অন্যরকম",
-            "title": "গল্পগুলো অন্যরকম – বই রিভিউ",
-            "excerpt": "Post Updated at 9 Aug, 2025 – 8:12 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/2d806cc1-ad6e-45a6-8fde-b642dfbf0155.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 601
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-09T01:21:03+00:00",
-            "updatedAt": "2026-11-19T08:09:17+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "4573dbc59db179071b332c9766f70ecf7cbaf9ad6f71d3f6956a5ec842bf96dc",
-            "url": "https://muslimsday.com/bn/blog/গল্পগুলো-অন্যরকম",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/গল্পগুলো-অন্যরকম.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/গল্পগুলো-অন্যরকম.html"
         }
     ]
 }

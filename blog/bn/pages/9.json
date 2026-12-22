@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 163,
+            "translationId": 163,
+            "language": "bn",
+            "slug": "ওজুর-মাসায়েল",
+            "title": "ওজুর মাসায়েল",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-02-29T16:01:27+00:00",
+            "updatedAt": "2026-11-19T08:09:16+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "5297790319d887c8a458e25789e7f6ab93ab6cd2a45555febd52ca0c281130d6",
+            "url": "https://muslimsday.com/bn/blog/ওজুর-মাসায়েল",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজুর-মাসায়েল.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজুর-মাসায়েল.html"
+        },
+        {
             "id": 164,
             "translationId": 164,
             "language": "bn",
@@ -572,36 +602,6 @@
             "url": "https://muslimsday.com/bn/blog/পানির-বিধান",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পানির-বিধান.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পানির-বিধান.html"
-        },
-        {
-            "id": 183,
-            "translationId": 183,
-            "language": "bn",
-            "slug": "ওজু-কখন-ভাঙে-কখন-ভাঙে-না",
-            "title": "ওজু কখন ভাঙ্গে কখন ভাঙ্গে না",
-            "excerpt": "Post Updated at 29 Feb, 2024 – 10:08 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-11-02T01:48:37+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 6,
-            "contentHash": "c61aefdcb24cbbe11fead0a54eb004f9de6c3f077ce06d191d864e26227272f0",
-            "url": "https://muslimsday.com/bn/blog/ওজু-কখন-ভাঙে-কখন-ভাঙে-না",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজু-কখন-ভাঙে-কখন-ভাঙে-না.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজু-কখন-ভাঙে-কখন-ভাঙে-না.html"
         }
     ]
 }

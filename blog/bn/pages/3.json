@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 43,
+            "translationId": 43,
+            "language": "bn",
+            "slug": "গল্পগুলো-অন্যরকম",
+            "title": "গল্পগুলো অন্যরকম – বই রিভিউ",
+            "excerpt": "Post Updated at 9 Aug, 2025 – 8:12 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/2d806cc1-ad6e-45a6-8fde-b642dfbf0155.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 601
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-09T01:21:03+00:00",
+            "updatedAt": "2026-11-19T08:09:17+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "4573dbc59db179071b332c9766f70ecf7cbaf9ad6f71d3f6956a5ec842bf96dc",
+            "url": "https://muslimsday.com/bn/blog/গল্পগুলো-অন্যরকম",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/গল্পগুলো-অন্যরকম.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/গল্পগুলো-অন্যরকম.html"
+        },
+        {
             "id": 44,
             "translationId": 44,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/ওয়ায়েস-করনী-দাঁত-ভাঙার",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওয়ায়েস-করনী-দাঁত-ভাঙার.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওয়ায়েস-করনী-দাঁত-ভাঙার.html"
-        },
-        {
-            "id": 63,
-            "translationId": 63,
-            "language": "bn",
-            "slug": "মিষ্টি-খেতে-না-করার-কিসসা",
-            "title": "নবীজির (সা) মিষ্টি খাওয়া সংক্রান্ত মিথ্যা গল্প",
-            "excerpt": "Post Updated at 7 Aug, 2025 – 11:50 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/88515718-947b-4388-91f8-468eb3a8ebd6.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 533
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-07T05:43:38+00:00",
-            "updatedAt": "2026-11-19T08:09:16+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "c5a456a35b0da37744b93e8c90f84a9d64b789f1ce187a0e8086143a296d704c",
-            "url": "https://muslimsday.com/bn/blog/মিষ্টি-খেতে-না-করার-কিসসা",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মিষ্টি-খেতে-না-করার-কিসসা.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মিষ্টি-খেতে-না-করার-কিসসা.html"
         }
     ]
 }

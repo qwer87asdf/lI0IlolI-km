@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 203,
+            "translationId": 203,
+            "language": "bn",
+            "slug": "হাজী-ঈদুল-আজহা-কুরবানি",
+            "title": "হাজীদের জন্য ঈদুল আজহার কুরবানি",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/8ce606bc-e01b-452e-803f-1f3a2d69e223.jpg",
+                "alt": "",
+                "width": 1280,
+                "height": 767
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-06-12T06:58:18+00:00",
+            "updatedAt": "2026-11-19T08:09:15+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "a4608569e92bd131bed45a70e9d6fdd3eea2b6529118ee47f69f527ac6d0d743",
+            "url": "https://muslimsday.com/bn/blog/হাজী-ঈদুল-আজহা-কুরবানি",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাজী-ঈদুল-আজহা-কুরবানি.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাজী-ঈদুল-আজহা-কুরবানি.html"
+        },
+        {
             "id": 204,
             "translationId": 204,
             "language": "bn",
@@ -583,36 +613,6 @@
             "url": "https://muslimsday.com/bn/blog/শ্রমিক-মালিক-সম্পর্ক",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শ্রমিক-মালিক-সম্পর্ক.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শ্রমিক-মালিক-সম্পর্ক.html"
-        },
-        {
-            "id": 223,
-            "translationId": 223,
-            "language": "bn",
-            "slug": "হাদীস-নম্বর-মিলে-না-কেন",
-            "title": "হাদীসের নম্বর অন্য অ্যাপের সাথে মিলে না কেন?",
-            "excerpt": "Post Updated at 21 Feb, 2024 – 5:33 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 8,
-                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
-                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-04-23T05:55:44+00:00",
-            "updatedAt": "2026-11-17T04:05:08+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "96be7873dffea6aa962ca77f89c55f2bece058e9ed93722d5fac3650fe4ca7d3",
-            "url": "https://muslimsday.com/bn/blog/হাদীস-নম্বর-মিলে-না-কেন",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাদীস-নম্বর-মিলে-না-কেন.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাদীস-নম্বর-মিলে-না-কেন.html"
         }
     ]
 }
