@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 27,
+            "translationId": 27,
+            "language": "bn",
+            "slug": "ডায়াবেটিস-রোগীর-রোজা",
+            "title": "ডায়াবেটিস রোগীর রোজা ব্যবস্থাপনা ও স্বাস্থ্য সতর্কতা",
+            "excerpt": "Post Updated at 8 Feb, 2026 – 7:41 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/701d3c58-2adc-4e3d-8d99-09fc451f3844.jpg",
+                "alt": "",
+                "width": 612,
+                "height": 414
+            },
+            "categories": [
+                {
+                    "id": 11,
+                    "slug": "বিবিধ",
+                    "name": "বিবিধ",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-02-08T13:41:07+00:00",
+            "updatedAt": "2026-11-19T08:09:17+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "7b0a537d24ab1a423964d5118ce5e315b7574cc9c5986ad5f4546e1a1b9058df",
+            "url": "https://muslimsday.com/bn/blog/ডায়াবেটিস-রোগীর-রোজা",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ডায়াবেটিস-রোগীর-রোজা.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ডায়াবেটিস-রোগীর-রোজা.html"
+        },
+        {
             "id": 28,
             "translationId": 28,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/৫-পাপের-শাস্তি-দুনিয়ায়",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/৫-পাপের-শাস্তি-দুনিয়ায়.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/৫-পাপের-শাস্তি-দুনিয়ায়.html"
-        },
-        {
-            "id": 47,
-            "translationId": 47,
-            "language": "bn",
-            "slug": "সাহাবির-মেহমানদারীর-গল্প",
-            "title": "যে সাহাবীর মেহমানদারীতে আল্লাহ হেসেছিলেন",
-            "excerpt": "Post Updated at 9 Aug, 2025 – 6:58 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/5250d5f7-6155-41e1-8a94-9136df0dd417.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 667
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-09T00:56:50+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "2739a307a32af111702a3880f5c0e520942a83e935063d0a163d667a26adca70",
-            "url": "https://muslimsday.com/bn/blog/সাহাবির-মেহমানদারীর-গল্প",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সাহাবির-মেহমানদারীর-গল্প.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সাহাবির-মেহমানদারীর-গল্প.html"
         }
     ]
 }

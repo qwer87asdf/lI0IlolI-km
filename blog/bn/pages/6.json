@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 107,
+            "translationId": 107,
+            "language": "bn",
+            "slug": "নামাজের-সময়ে-পার্থক্য",
+            "title": "মুসলিমস ডে’র সাথে অন্যান্য অ্যাপের সময়ের পার্থক্যের কারণ",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:55 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 8,
+                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
+                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-02-27T00:51:59+00:00",
+            "updatedAt": "2026-11-17T04:02:53+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "a11532ff3e0dcaf4c1bb9675ad5d0e23411e9dee1a12be01476f5e6d671d7411",
+            "url": "https://muslimsday.com/bn/blog/নামাজের-সময়ে-পার্থক্য",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-সময়ে-পার্থক্য.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-সময়ে-পার্থক্য.html"
+        },
+        {
             "id": 108,
             "translationId": 108,
             "language": "bn",
@@ -577,36 +607,6 @@
             "url": "https://muslimsday.com/bn/blog/নামায-ভঙ্গের-কারণসমূহ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামায-ভঙ্গের-কারণসমূহ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামায-ভঙ্গের-কারণসমূহ.html"
-        },
-        {
-            "id": 127,
-            "translationId": 127,
-            "language": "bn",
-            "slug": "নামাযের-মাকরুহ-বিষয়সমূহ",
-            "title": "নামাযের মাকরুহ বিষয়সমূহ",
-            "excerpt": "Post Updated at 15 Aug, 2025 – 7:05 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 547
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-01-26T15:13:10+00:00",
-            "updatedAt": "2026-11-19T08:09:19+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "667689de7bf97816bcb7089593f38071270918dcd5a160b6e3530a85f7e34d71",
-            "url": "https://muslimsday.com/bn/blog/নামাযের-মাকরুহ-বিষয়সমূহ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাযের-মাকরুহ-বিষয়সমূহ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাযের-মাকরুহ-বিষয়সমূহ.html"
         }
     ]
 }

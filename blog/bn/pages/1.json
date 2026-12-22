@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 371,
+            "translationId": 371,
+            "language": "bn",
+            "slug": "badr-juddher-itihas",
+            "title": "বদর যুদ্ধের ইতিহাস: ১৭ রমজান ও আমাদের জন্য শিক্ষা",
+            "excerpt": "বদর যুদ্ধ ইসলামের ইতিহাসের প্রথম বড় সংঘর্ষ হিসেবে পরিচিত। এটি সংঘটিত হয়েছিল ২ হিজরির ১৭ রমজান। তাই রমজান এলে বাংলাদেশের অনেক মানুষই এই দিনটির কথা স্মরণ করেন।…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/0ad1ae05-f103-46bb-b2d3-ad6d18b321a0.webp",
+                "alt": "রাতের মরু উপত্যকায় লণ্ঠন ও অর্ধচন্দ্রের শান্ত দৃশ্য",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 6,
+                    "slug": "ইসলামের-ইতিহাস",
+                    "name": "ইসলামের ইতিহাস",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-03T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:20:10+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "08a0da682b44d412df5ea4523e3e02e589b8ce27217b6608158bf59dc847f520",
+            "url": "https://muslimsday.com/bn/blog/badr-juddher-itihas",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/badr-juddher-itihas.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/badr-juddher-itihas.html"
+        },
+        {
             "id": 370,
             "translationId": 370,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/ramadan-calendar-mismatch",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ramadan-calendar-mismatch.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ramadan-calendar-mismatch.html"
-        },
-        {
-            "id": 27,
-            "translationId": 27,
-            "language": "bn",
-            "slug": "ডায়াবেটিস-রোগীর-রোজা",
-            "title": "ডায়াবেটিস রোগীর রোজা ব্যবস্থাপনা ও স্বাস্থ্য সতর্কতা",
-            "excerpt": "Post Updated at 8 Feb, 2026 – 7:41 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/701d3c58-2adc-4e3d-8d99-09fc451f3844.jpg",
-                "alt": "",
-                "width": 612,
-                "height": 414
-            },
-            "categories": [
-                {
-                    "id": 11,
-                    "slug": "বিবিধ",
-                    "name": "বিবিধ",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-02-08T13:41:07+00:00",
-            "updatedAt": "2026-11-19T08:09:17+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "7b0a537d24ab1a423964d5118ce5e315b7574cc9c5986ad5f4546e1a1b9058df",
-            "url": "https://muslimsday.com/bn/blog/ডায়াবেটিস-রোগীর-রোজা",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ডায়াবেটিস-রোগীর-রোজা.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ডায়াবেটিস-রোগীর-রোজা.html"
         }
     ]
 }

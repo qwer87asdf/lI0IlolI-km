@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 227,
+            "translationId": 227,
+            "language": "bn",
+            "slug": "ঈদের-নামাজে-রাকাত-মিস-হলে",
+            "title": "ঈদের নামাজে কেউ মাসবুক  হলে করণীয়",
+            "excerpt": "Post Updated at 24 Mar, 2026 – 6:56 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-04-20T23:15:07+00:00",
+            "updatedAt": "2026-11-19T08:09:16+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "a7b94b479d8b429cdac7b91baca0f70f2d41858dcc6e31891f4a484b82e24f7e",
+            "url": "https://muslimsday.com/bn/blog/ঈদের-নামাজে-রাকাত-মিস-হলে",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদের-নামাজে-রাকাত-মিস-হলে.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদের-নামাজে-রাকাত-মিস-হলে.html"
+        },
+        {
             "id": 228,
             "translationId": 228,
             "language": "bn",
@@ -589,36 +619,6 @@
             "url": "https://muslimsday.com/bn/blog/যেসব-কারণে-রোজা-ভাঙ্গে-না",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যেসব-কারণে-রোজা-ভাঙ্গে-না.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যেসব-কারণে-রোজা-ভাঙ্গে-না.html"
-        },
-        {
-            "id": 247,
-            "translationId": 247,
-            "language": "bn",
-            "slug": "sahri-iftar-card-reorder",
-            "title": "সাহরি-ইফতারের সময়ের কার্ডটি উপরের দিকে উঠাবো কিভাবে?",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:44 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 8,
-                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
-                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-03-10T13:29:00+00:00",
-            "updatedAt": "2026-11-17T04:05:28+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "da013686faa7b7e38437afc01076a117faf6a7c04bc58f8c57aefa1f55eadcd5",
-            "url": "https://muslimsday.com/bn/blog/sahri-iftar-card-reorder",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/sahri-iftar-card-reorder.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/sahri-iftar-card-reorder.html"
         }
     ]
 }

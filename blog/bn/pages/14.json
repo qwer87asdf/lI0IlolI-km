@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 267,
+            "translationId": 267,
+            "language": "bn",
+            "slug": "ইফতারে-সতর্কতামূলক-সময়",
+            "title": "ইফতারের সময়ে সূর্যাস্তের সাথে সতর্কতামূলক সময় যোগ করার অপশন কেন দেয়া হয়েছে?",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:43 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 8,
+                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
+                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-03-01T14:12:54+00:00",
+            "updatedAt": "2026-11-17T04:05:59+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "7d62a6461bbc4fd306ed7487f64671da276b82604d76ef34253da8661b1f2905",
+            "url": "https://muslimsday.com/bn/blog/ইফতারে-সতর্কতামূলক-সময়",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ইফতারে-সতর্কতামূলক-সময়.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ইফতারে-সতর্কতামূলক-সময়.html"
+        },
+        {
             "id": 268,
             "translationId": 268,
             "language": "bn",

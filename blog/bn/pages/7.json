@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 127,
+            "translationId": 127,
+            "language": "bn",
+            "slug": "নামাযের-মাকরুহ-বিষয়সমূহ",
+            "title": "নামাযের মাকরুহ বিষয়সমূহ",
+            "excerpt": "Post Updated at 15 Aug, 2025 – 7:05 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 547
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-01-26T15:13:10+00:00",
+            "updatedAt": "2026-11-19T08:09:19+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "667689de7bf97816bcb7089593f38071270918dcd5a160b6e3530a85f7e34d71",
+            "url": "https://muslimsday.com/bn/blog/নামাযের-মাকরুহ-বিষয়সমূহ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাযের-মাকরুহ-বিষয়সমূহ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাযের-মাকরুহ-বিষয়সমূহ.html"
+        },
+        {
             "id": 128,
             "translationId": 128,
             "language": "bn",
@@ -577,36 +607,6 @@
             "url": "https://muslimsday.com/bn/blog/তাকবীরে-তাশরীক-মাসআলা",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তাকবীরে-তাশরীক-মাসআলা.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তাকবীরে-তাশরীক-মাসআলা.html"
-        },
-        {
-            "id": 147,
-            "translationId": 147,
-            "language": "bn",
-            "slug": "কুরবানির-গুরুত্ব-ও-ফযিলত",
-            "title": "কুরবানির গুরুত্ব ও ফযিলত",
-            "excerpt": "Post Updated at 27 May, 2026 – 3:59 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/8ce606bc-e01b-452e-803f-1f3a2d69e223.jpg",
-                "alt": "",
-                "width": 1280,
-                "height": 767
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-05-26T16:18:25+00:00",
-            "updatedAt": "2026-11-19T08:09:15+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "087f6203280156583c41d304f150f4c54023a736c2f49f8db12edbf6396f297e",
-            "url": "https://muslimsday.com/bn/blog/কুরবানির-গুরুত্ব-ও-ফযিলত",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানির-গুরুত্ব-ও-ফযিলত.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানির-গুরুত্ব-ও-ফযিলত.html"
         }
     ]
 }

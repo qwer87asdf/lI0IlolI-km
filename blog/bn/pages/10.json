@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 187,
+            "translationId": 187,
+            "language": "bn",
+            "slug": "পূজা-দেখতে-যাওয়ার-বিধান",
+            "title": "অমুসলিমদের ধর্মীয় অনুষ্ঠানে অংশগ্রহনের বিধান",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/28912a3b-4764-4d48-93d5-10a88ce2cc11.jpg",
+                "alt": "",
+                "width": 2560,
+                "height": 1600
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-10-22T03:19:19+00:00",
+            "updatedAt": "2026-11-17T04:04:22+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "ba9505323e5b0d74756b862e0ceeccb7c13354e6ab57ab2e949d63047dbcc0d0",
+            "url": "https://muslimsday.com/bn/blog/পূজা-দেখতে-যাওয়ার-বিধান",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পূজা-দেখতে-যাওয়ার-বিধান.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পূজা-দেখতে-যাওয়ার-বিধান.html"
+        },
+        {
             "id": 188,
             "translationId": 188,
             "language": "bn",
@@ -583,36 +613,6 @@
             "url": "https://muslimsday.com/bn/blog/কুরবানির-ফজিলত-মাসায়েল",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানির-ফজিলত-মাসায়েল.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানির-ফজিলত-মাসায়েল.html"
-        },
-        {
-            "id": 207,
-            "translationId": 207,
-            "language": "bn",
-            "slug": "জিলহজের-১ম-দশকের-ফজিলত",
-            "title": "ফজিলতে পূর্ণ জিলহজের প্রথম দশক",
-            "excerpt": "Post Updated at 27 May, 2026 – 4:01 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 667
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-05-09T01:46:17+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "013e07071dba2019039bd730928ac38bc3dca885c49aa12bb37f71094cb25ca1",
-            "url": "https://muslimsday.com/bn/blog/জিলহজের-১ম-দশকের-ফজিলত",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জিলহজের-১ম-দশকের-ফজিলত.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জিলহজের-১ম-দশকের-ফজিলত.html"
         }
     ]
 }

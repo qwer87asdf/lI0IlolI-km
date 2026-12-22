@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 147,
+            "translationId": 147,
+            "language": "bn",
+            "slug": "কুরবানির-গুরুত্ব-ও-ফযিলত",
+            "title": "কুরবানির গুরুত্ব ও ফযিলত",
+            "excerpt": "Post Updated at 27 May, 2026 – 3:59 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/8ce606bc-e01b-452e-803f-1f3a2d69e223.jpg",
+                "alt": "",
+                "width": 1280,
+                "height": 767
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-05-26T16:18:25+00:00",
+            "updatedAt": "2026-11-19T08:09:15+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "087f6203280156583c41d304f150f4c54023a736c2f49f8db12edbf6396f297e",
+            "url": "https://muslimsday.com/bn/blog/কুরবানির-গুরুত্ব-ও-ফযিলত",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানির-গুরুত্ব-ও-ফযিলত.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানির-গুরুত্ব-ও-ফযিলত.html"
+        },
+        {
             "id": 148,
             "translationId": 148,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/মুসলিমস-ডে-অফলাইন-অ্যাপ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মুসলিমস-ডে-অফলাইন-অ্যাপ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মুসলিমস-ডে-অফলাইন-অ্যাপ.html"
-        },
-        {
-            "id": 167,
-            "translationId": 167,
-            "language": "bn",
-            "slug": "রমজান-২০২৪",
-            "title": "রমজানের প্রস্তুতি, সময়সূচী ও মাসয়ালা – [শবে বরাত ২৫ ফেব্রুয়ারি, রমজান ‌১২ মার্চ ২০২৪]",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/0cbfacb3-e5a5-4dd7-97da-26ce1ffc1981.jpg",
-                "alt": "",
-                "width": 1920,
-                "height": 1200
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-02-26T06:59:14+00:00",
-            "updatedAt": "2026-11-19T08:09:19+00:00",
-            "readingTimeMinutes": 11,
-            "contentHash": "1c592f0590b61c25a2ce7a1e4fab43d92d37e2ab820fffa89a58df8845a94ebc",
-            "url": "https://muslimsday.com/bn/blog/রমজান-২০২৪",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রমজান-২০২৪.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রমজান-২০২৪.html"
         }
     ]
 }

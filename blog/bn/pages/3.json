@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 47,
+            "translationId": 47,
+            "language": "bn",
+            "slug": "সাহাবির-মেহমানদারীর-গল্প",
+            "title": "যে সাহাবীর মেহমানদারীতে আল্লাহ হেসেছিলেন",
+            "excerpt": "Post Updated at 9 Aug, 2025 – 6:58 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/5250d5f7-6155-41e1-8a94-9136df0dd417.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-09T00:56:50+00:00",
+            "updatedAt": "2026-11-19T08:09:18+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "2739a307a32af111702a3880f5c0e520942a83e935063d0a163d667a26adca70",
+            "url": "https://muslimsday.com/bn/blog/সাহাবির-মেহমানদারীর-গল্প",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সাহাবির-মেহমানদারীর-গল্প.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সাহাবির-মেহমানদারীর-গল্প.html"
+        },
+        {
             "id": 48,
             "translationId": 48,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/পায়ে-মেহেদী-জায়েজ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-মেহেদী-জায়েজ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-মেহেদী-জায়েজ.html"
-        },
-        {
-            "id": 67,
-            "translationId": 67,
-            "language": "bn",
-            "slug": "পায়ে-সোনা-পরা-জায়েজ",
-            "title": "পায়ে স্বর্ণের অলংকার পরিধানকে নাজায়েজ মনে করা",
-            "excerpt": "Post Updated at 6 Aug, 2025 – 10:14 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/68376d80-fb48-4ef3-bb08-13753a85ea02.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 563
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-06T16:14:36+00:00",
-            "updatedAt": "2026-11-19T08:09:15+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "a498b3acb1a519cb5641c1231b9a92ec45be1f618fdf1d5421e49d869c2f5f68",
-            "url": "https://muslimsday.com/bn/blog/পায়ে-সোনা-পরা-জায়েজ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-সোনা-পরা-জায়েজ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-সোনা-পরা-জায়েজ.html"
         }
     ]
 }

@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 67,
+            "translationId": 67,
+            "language": "bn",
+            "slug": "পায়ে-সোনা-পরা-জায়েজ",
+            "title": "পায়ে স্বর্ণের অলংকার পরিধানকে নাজায়েজ মনে করা",
+            "excerpt": "Post Updated at 6 Aug, 2025 – 10:14 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/68376d80-fb48-4ef3-bb08-13753a85ea02.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 563
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-06T16:14:36+00:00",
+            "updatedAt": "2026-11-19T08:09:15+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "a498b3acb1a519cb5641c1231b9a92ec45be1f618fdf1d5421e49d869c2f5f68",
+            "url": "https://muslimsday.com/bn/blog/পায়ে-সোনা-পরা-জায়েজ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-সোনা-পরা-জায়েজ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-সোনা-পরা-জায়েজ.html"
+        },
+        {
             "id": 68,
             "translationId": 68,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/মসজিদে-আগে-বসা-পরে-নামাজ-প",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মসজিদে-আগে-বসা-পরে-নামাজ-প.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মসজিদে-আগে-বসা-পরে-নামাজ-প.html"
-        },
-        {
-            "id": 87,
-            "translationId": 87,
-            "language": "bn",
-            "slug": "মাসবুক-ভুলে-সালাম-ফিরানো",
-            "title": "মাসবুক ব্যক্তি ভুলে দুই দিকে সালাম ফিরিয়ে ফেললে কি নামায বাতিল হয়ে যায়?",
-            "excerpt": "Post Updated at 5 Aug, 2025 – 9:51 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 547
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-05T03:51:44+00:00",
-            "updatedAt": "2026-11-19T08:09:17+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "370c28af8e9d62911a21a66290ef70269bffe43a52342169faece3d12b6bcb65",
-            "url": "https://muslimsday.com/bn/blog/মাসবুক-ভুলে-সালাম-ফিরানো",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মাসবুক-ভুলে-সালাম-ফিরানো.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মাসবুক-ভুলে-সালাম-ফিরানো.html"
         }
     ]
 }

@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 371,
+            "translationId": 371,
+            "language": "bn",
+            "slug": "badr-juddher-itihas",
+            "title": "বদর যুদ্ধের ইতিহাস: ১৭ রমজান ও আমাদের জন্য শিক্ষা",
+            "excerpt": "বদর যুদ্ধ ইসলামের ইতিহাসের প্রথম বড় সংঘর্ষ হিসেবে পরিচিত। এটি সংঘটিত হয়েছিল ২ হিজরির ১৭ রমজান। তাই রমজান এলে বাংলাদেশের অনেক মানুষই এই দিনটির কথা স্মরণ করেন।…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/0ad1ae05-f103-46bb-b2d3-ad6d18b321a0.webp",
+                "alt": "রাতের মরু উপত্যকায় লণ্ঠন ও অর্ধচন্দ্রের শান্ত দৃশ্য",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 6,
+                    "slug": "ইসলামের-ইতিহাস",
+                    "name": "ইসলামের ইতিহাস",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-03T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:20:10+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "08a0da682b44d412df5ea4523e3e02e589b8ce27217b6608158bf59dc847f520",
+            "url": "https://muslimsday.com/bn/blog/badr-juddher-itihas",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/badr-juddher-itihas.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/badr-juddher-itihas.html"
+        },
+        {
             "id": 370,
             "translationId": 370,
             "language": "bn",
