@@ -2,10 +2,10 @@
     "schemaVersion": 1,
     "language": "en",
     "direction": "ltr",
-    "totalPosts": 28,
+    "totalPosts": 29,
     "pageSize": 20,
     "totalPages": 2,
-    "updatedAt": "2026-12-22T04:26:28+00:00",
+    "updatedAt": "2026-12-22T04:26:42+00:00",
     "pagesUrlPattern": "https://data.muslimsday.com/appdata/blog/en/pages/{page}.json",
     "stylesheetUrl": "https://data.muslimsday.com/appdata/blog/assets/blog-content.4b17ab818f.css",
     "ads": {

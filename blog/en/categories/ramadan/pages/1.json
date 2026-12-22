@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 355,
+            "translationId": 355,
+            "language": "en",
+            "slug": "best-duas-to-make-in-ramadan",
+            "title": "Duas for Ramadan: Quranic Prayers and How to Make Them Your Own",
+            "excerpt": "Ramadan gives you thirty or so days in which you are already thinking about Allah more than usual, and dua fits naturally into that. This guide collects duas fo…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/521b9230-977d-4de8-8f38-a4409fc469e3.webp",
+                "alt": "Lantern, mushaf and notebook on a table at dusk",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-17T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:26:42+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "901a2f79508d1a89f5721fe6485fc63b30c5b895ca67817d9ee71658b04967e0",
+            "url": "https://muslimsday.com/blog/best-duas-to-make-in-ramadan",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/best-duas-to-make-in-ramadan.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/best-duas-to-make-in-ramadan.html"
+        },
+        {
             "id": 354,
             "translationId": 354,
             "language": "en",

@@ -3,6 +3,36 @@
     "totalPages": 2,
     "items": [
         {
+            "id": 355,
+            "translationId": 355,
+            "language": "en",
+            "slug": "best-duas-to-make-in-ramadan",
+            "title": "Duas for Ramadan: Quranic Prayers and How to Make Them Your Own",
+            "excerpt": "Ramadan gives you thirty or so days in which you are already thinking about Allah more than usual, and dua fits naturally into that. This guide collects duas fo…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/521b9230-977d-4de8-8f38-a4409fc469e3.webp",
+                "alt": "Lantern, mushaf and notebook on a table at dusk",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-17T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:26:42+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "901a2f79508d1a89f5721fe6485fc63b30c5b895ca67817d9ee71658b04967e0",
+            "url": "https://muslimsday.com/blog/best-duas-to-make-in-ramadan",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/best-duas-to-make-in-ramadan.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/best-duas-to-make-in-ramadan.html"
+        },
+        {
             "id": 354,
             "translationId": 354,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/ramadan-guide-for-beginners",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-guide-for-beginners.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-guide-for-beginners.html"
-        },
-        {
-            "id": 1,
-            "translationId": 1,
-            "language": "en",
-            "slug": "contributors-impact-on-july-2026",
-            "title": "One Month, 61 Million Reminders: Contributors Impact Throughout the July 2026",
-            "excerpt": "Get the update of contributors impact throughout the month of july 2026. How people from all over the world helped us to reach many muslims and helping us making ummah better everyday.",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/7004bc3b-09dd-4c27-8b57-6ce1f60215c4.png",
-                "alt": "",
-                "width": 1254,
-                "height": 706
-            },
-            "categories": [
-                {
-                    "id": 1,
-                    "slug": "updates",
-                    "name": "Updates",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-08-17T07:47:14+00:00",
-            "updatedAt": "2026-11-17T03:48:11+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "044c60c20e3d10b2b2cbb242e71dbd43914359fdd8889f6353688258b0ec8c79",
-            "url": "https://muslimsday.com/blog/contributors-impact-on-july-2026",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/contributors-impact-on-july-2026.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/contributors-impact-on-july-2026.html"
         }
     ]
 }
