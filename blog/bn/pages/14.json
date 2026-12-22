@@ -1,7 +1,37 @@
 {
     "page": 14,
-    "totalPages": 14,
+    "totalPages": 15,
     "items": [
+        {
+            "id": 262,
+            "translationId": 262,
+            "language": "bn",
+            "slug": "শবে-বরাত-ফজিলত-আমল-বিদআত",
+            "title": "সুন্নাহর আলোকে শবে বরাতের ফজিলত ও আমল – করণীয় ও বর্জনীয়",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:41 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/eff5a75a-9b56-441c-b241-8b695d2fc112.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 533
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-03-01T14:47:51+00:00",
+            "updatedAt": "2026-11-19T08:09:18+00:00",
+            "readingTimeMinutes": 23,
+            "contentHash": "4b51355234d1a48122c7f5ff98178b9088c1c9430b803c09fd62b200a4881226",
+            "url": "https://muslimsday.com/bn/blog/শবে-বরাত-ফজিলত-আমল-বিদআত",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শবে-বরাত-ফজিলত-আমল-বিদআত.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শবে-বরাত-ফজিলত-আমল-বিদআত.html"
+        },
         {
             "id": 263,
             "translationId": 263,
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/আজকের-হিজরি-তারিখ-কত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আজকের-হিজরি-তারিখ-কত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আজকের-হিজরি-তারিখ-কত.html"
-        },
-        {
-            "id": 282,
-            "translationId": 282,
-            "language": "bn",
-            "slug": "নামাজের-নিষিদ্ধ-সময়-কখন",
-            "title": "নামাজের নিষিদ্ধ সময় নির্ধারণের পদ্ধতি",
-            "excerpt": "Post Updated at 21 Mar, 2023 – 9:11 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 8,
-                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
-                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-02-01T14:34:45+00:00",
-            "updatedAt": "2026-11-19T08:09:19+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "a3e6be9002aca61e9ec667b8e2b2106aaf4128e4f8e452b1f78cb05e184044c3",
-            "url": "https://muslimsday.com/bn/blog/নামাজের-নিষিদ্ধ-সময়-কখন",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-নিষিদ্ধ-সময়-কখন.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-নিষিদ্ধ-সময়-কখন.html"
         }
     ]
 }

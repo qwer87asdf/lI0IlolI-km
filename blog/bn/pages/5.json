@@ -1,7 +1,37 @@
 {
     "page": 5,
-    "totalPages": 14,
+    "totalPages": 15,
     "items": [
+        {
+            "id": 82,
+            "translationId": 82,
+            "language": "bn",
+            "slug": "তারাবীর-নামাজ-রোজা-কবুল",
+            "title": "তারাবীর নামাজ না পড়লে কি সিয়াম কবুল হয় না?",
+            "excerpt": "Post Updated at 5 Aug, 2025 – 11:46 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/c8fb60ff-40d9-4b25-a242-f5d9d6a6eea0.jpg",
+                "alt": "",
+                "width": 1200,
+                "height": 800
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-05T17:46:17+00:00",
+            "updatedAt": "2026-11-19T08:09:15+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "1c756febb2464714463397c2cdf9f64fe207683b7b6b25819e9fdfff3e18a771",
+            "url": "https://muslimsday.com/bn/blog/তারাবীর-নামাজ-রোজা-কবুল",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তারাবীর-নামাজ-রোজা-কবুল.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তারাবীর-নামাজ-রোজা-কবুল.html"
+        },
         {
             "id": 83,
             "translationId": 83,
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/how-to-respond-to-gaza-genocide-2",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/how-to-respond-to-gaza-genocide-2.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/how-to-respond-to-gaza-genocide-2.html"
-        },
-        {
-            "id": 102,
-            "translationId": 102,
-            "language": "bn",
-            "slug": "why-different-time-in-muslims-day",
-            "title": "মুসলিমস ডে অ্যাপ : একেক ফোনে একেক রকম সময় দেখায় কেন?",
-            "excerpt": "Post Updated at 11 Apr, 2025 – 11:28 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 8,
-                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
-                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-04-11T17:28:06+00:00",
-            "updatedAt": "2026-11-17T04:02:41+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "7128287281ff4b02f9242f4c1b96269c1d09034b544dd60c4d6f6204791ed9ee",
-            "url": "https://muslimsday.com/bn/blog/why-different-time-in-muslims-day",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/why-different-time-in-muslims-day.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/why-different-time-in-muslims-day.html"
         }
     ]
 }

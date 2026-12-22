@@ -1,7 +1,37 @@
 {
     "page": 3,
-    "totalPages": 14,
+    "totalPages": 15,
     "items": [
+        {
+            "id": 42,
+            "translationId": 42,
+            "language": "bn",
+            "slug": "৩টি-গুনাহ-ও-শাস্তি",
+            "title": "বহুল প্রচলিত ৩টি গুনাহ ও তার শাস্তি",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:55 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/68376d80-fb48-4ef3-bb08-13753a85ea02.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 563
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-09T01:25:26+00:00",
+            "updatedAt": "2026-11-17T04:01:30+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "d61d052a023baa5f0fe74f3c5313ac326f9e8ee8a7571747c2db83c60b99dac3",
+            "url": "https://muslimsday.com/bn/blog/৩টি-গুনাহ-ও-শাস্তি",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/৩টি-গুনাহ-ও-শাস্তি.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/৩টি-গুনাহ-ও-শাস্তি.html"
+        },
         {
             "id": 43,
             "translationId": 43,
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/আলী-দান-বিষয়ক-কিসসা",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আলী-দান-বিষয়ক-কিসসা.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আলী-দান-বিষয়ক-কিসসা.html"
-        },
-        {
-            "id": 62,
-            "translationId": 62,
-            "language": "bn",
-            "slug": "ওয়ায়েস-করনী-দাঁত-ভাঙার",
-            "title": "হযরত ওয়ায়েস করনী (রহ) এর দাঁত ভাঙ্গার মিথ্যা গল্প",
-            "excerpt": "Post Updated at 7 Aug, 2025 – 11:49 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/88515718-947b-4388-91f8-468eb3a8ebd6.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 533
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-07T05:49:05+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "fefdf0643a5c23ca103733758f2058873cfcca04cc94a83d400a28a919639538",
-            "url": "https://muslimsday.com/bn/blog/ওয়ায়েস-করনী-দাঁত-ভাঙার",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওয়ায়েস-করনী-দাঁত-ভাঙার.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওয়ায়েস-করনী-দাঁত-ভাঙার.html"
         }
     ]
 }

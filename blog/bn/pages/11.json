@@ -1,7 +1,37 @@
 {
     "page": 11,
-    "totalPages": 14,
+    "totalPages": 15,
     "items": [
+        {
+            "id": 202,
+            "translationId": 202,
+            "language": "bn",
+            "slug": "কুরবানি-বিষয়ে-জিজ্ঞাসা",
+            "title": "কুরবানি সম্পর্কিত কয়েকটি সাধারণ জিজ্ঞাসা",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/8ce606bc-e01b-452e-803f-1f3a2d69e223.jpg",
+                "alt": "",
+                "width": 1280,
+                "height": 767
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-06-20T01:02:09+00:00",
+            "updatedAt": "2026-11-19T08:09:20+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "d742dbecc1536c4677d6bb4d924f98131470621f7cd09548795a36545be27141",
+            "url": "https://muslimsday.com/bn/blog/কুরবানি-বিষয়ে-জিজ্ঞাসা",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানি-বিষয়ে-জিজ্ঞাসা.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানি-বিষয়ে-জিজ্ঞাসা.html"
+        },
         {
             "id": 203,
             "translationId": 203,
@@ -583,36 +613,6 @@
             "url": "https://muslimsday.com/bn/blog/শ্রমিকের-দায়-ও-অধিকার",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শ্রমিকের-দায়-ও-অধিকার.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শ্রমিকের-দায়-ও-অধিকার.html"
-        },
-        {
-            "id": 222,
-            "translationId": 222,
-            "language": "bn",
-            "slug": "শ্রমিক-মালিক-সম্পর্ক",
-            "title": "ইসলামের দৃষ্টিতে শ্রমিক-মালিক সম্পর্ক",
-            "excerpt": "Post Updated at 30 Apr, 2023 – 11:13 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/15c680d7-f899-4e9a-a72a-aa14ed8e3cb5.jpg",
-                "alt": "",
-                "width": 1200,
-                "height": 800
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-04-30T00:29:50+00:00",
-            "updatedAt": "2026-11-19T08:09:21+00:00",
-            "readingTimeMinutes": 9,
-            "contentHash": "c5802a99cefa2fa271bee1b512b0d4b91a62e9d18853ee975d2503fae7805ccf",
-            "url": "https://muslimsday.com/bn/blog/শ্রমিক-মালিক-সম্পর্ক",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শ্রমিক-মালিক-সম্পর্ক.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শ্রমিক-মালিক-সম্পর্ক.html"
         }
     ]
 }

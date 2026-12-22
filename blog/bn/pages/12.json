@@ -1,7 +1,37 @@
 {
     "page": 12,
-    "totalPages": 14,
+    "totalPages": 15,
     "items": [
+        {
+            "id": 222,
+            "translationId": 222,
+            "language": "bn",
+            "slug": "শ্রমিক-মালিক-সম্পর্ক",
+            "title": "ইসলামের দৃষ্টিতে শ্রমিক-মালিক সম্পর্ক",
+            "excerpt": "Post Updated at 30 Apr, 2023 – 11:13 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/15c680d7-f899-4e9a-a72a-aa14ed8e3cb5.jpg",
+                "alt": "",
+                "width": 1200,
+                "height": 800
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-04-30T00:29:50+00:00",
+            "updatedAt": "2026-11-19T08:09:21+00:00",
+            "readingTimeMinutes": 9,
+            "contentHash": "c5802a99cefa2fa271bee1b512b0d4b91a62e9d18853ee975d2503fae7805ccf",
+            "url": "https://muslimsday.com/bn/blog/শ্রমিক-মালিক-সম্পর্ক",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শ্রমিক-মালিক-সম্পর্ক.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শ্রমিক-মালিক-সম্পর্ক.html"
+        },
         {
             "id": 223,
             "translationId": 223,
@@ -595,36 +625,6 @@
             "url": "https://muslimsday.com/bn/blog/যাদের-জন্য-রোযা-না-রাখা",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যাদের-জন্য-রোযা-না-রাখা.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যাদের-জন্য-রোযা-না-রাখা.html"
-        },
-        {
-            "id": 242,
-            "translationId": 242,
-            "language": "bn",
-            "slug": "কসর-নামাজের-বিধান",
-            "title": "কসর নামাজের বিধান",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:43 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 667
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-03-18T06:03:21+00:00",
-            "updatedAt": "2026-11-19T08:09:16+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "c4afc56078edbcfd962b0f9c7cf3780d4943a57a665c89a089ad28f6f997195c",
-            "url": "https://muslimsday.com/bn/blog/কসর-নামাজের-বিধান",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কসর-নামাজের-বিধান.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কসর-নামাজের-বিধান.html"
         }
     ]
 }

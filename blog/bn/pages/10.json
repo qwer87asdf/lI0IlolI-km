@@ -1,7 +1,37 @@
 {
     "page": 10,
-    "totalPages": 14,
+    "totalPages": 15,
     "items": [
+        {
+            "id": 182,
+            "translationId": 182,
+            "language": "bn",
+            "slug": "পানির-বিধান",
+            "title": "ওজু-গোসলের পানির বিধান",
+            "excerpt": "Post Updated at 29 Feb, 2024 – 10:05 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-11-02T16:24:28+00:00",
+            "updatedAt": "2026-11-19T08:09:16+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "fc53c59d8257bad0096dcdf7ba60a09d98fdcad02b9bde3cecb7b8b00024a78f",
+            "url": "https://muslimsday.com/bn/blog/পানির-বিধান",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পানির-বিধান.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পানির-বিধান.html"
+        },
         {
             "id": 183,
             "translationId": 183,
@@ -577,36 +607,6 @@
             "url": "https://muslimsday.com/bn/blog/আরাফার-রোজা",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আরাফার-রোজা.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আরাফার-রোজা.html"
-        },
-        {
-            "id": 202,
-            "translationId": 202,
-            "language": "bn",
-            "slug": "কুরবানি-বিষয়ে-জিজ্ঞাসা",
-            "title": "কুরবানি সম্পর্কিত কয়েকটি সাধারণ জিজ্ঞাসা",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/8ce606bc-e01b-452e-803f-1f3a2d69e223.jpg",
-                "alt": "",
-                "width": 1280,
-                "height": 767
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-06-20T01:02:09+00:00",
-            "updatedAt": "2026-11-19T08:09:20+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "d742dbecc1536c4677d6bb4d924f98131470621f7cd09548795a36545be27141",
-            "url": "https://muslimsday.com/bn/blog/কুরবানি-বিষয়ে-জিজ্ঞাসা",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানি-বিষয়ে-জিজ্ঞাসা.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানি-বিষয়ে-জিজ্ঞাসা.html"
         }
     ]
 }

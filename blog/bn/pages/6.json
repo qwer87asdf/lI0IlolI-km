@@ -1,7 +1,37 @@
 {
     "page": 6,
-    "totalPages": 14,
+    "totalPages": 15,
     "items": [
+        {
+            "id": 102,
+            "translationId": 102,
+            "language": "bn",
+            "slug": "why-different-time-in-muslims-day",
+            "title": "মুসলিমস ডে অ্যাপ : একেক ফোনে একেক রকম সময় দেখায় কেন?",
+            "excerpt": "Post Updated at 11 Apr, 2025 – 11:28 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 8,
+                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
+                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-04-11T17:28:06+00:00",
+            "updatedAt": "2026-11-17T04:02:41+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "7128287281ff4b02f9242f4c1b96269c1d09034b544dd60c4d6f6204791ed9ee",
+            "url": "https://muslimsday.com/bn/blog/why-different-time-in-muslims-day",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/why-different-time-in-muslims-day.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/why-different-time-in-muslims-day.html"
+        },
         {
             "id": 103,
             "translationId": 103,
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/কাযা-নামায-কি-জামাতে-আদায",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কাযা-নামায-কি-জামাতে-আদায.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কাযা-নামায-কি-জামাতে-আদায.html"
-        },
-        {
-            "id": 122,
-            "translationId": 122,
-            "language": "bn",
-            "slug": "উমরী-কাযা-নামাযের-বিধান",
-            "title": "উমরী কাযা নামাযের বিধান",
-            "excerpt": "Post Updated at 30 Jan, 2025 – 11:11 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 547
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-01-30T05:11:15+00:00",
-            "updatedAt": "2026-11-19T08:09:15+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "d4b7034750d7ce4a8ed4104a342e3ee006b85cd144c946700014c12f4189b780",
-            "url": "https://muslimsday.com/bn/blog/উমরী-কাযা-নামাযের-বিধান",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/উমরী-কাযা-নামাযের-বিধান.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/উমরী-কাযা-নামাযের-বিধান.html"
         }
     ]
 }

@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 376,
+            "translationId": 376,
+            "language": "bn",
+            "slug": "romjaner-oitihasik-ghotona",
+            "title": "রমজানের ঐতিহাসিক ঘটনা: কুরআন নাজিল থেকে মক্কা বিজয় পর্যন্ত",
+            "excerpt": "রমজান মাস আমাদের কাছে সিয়াম, তারাবিহ আর ইফতারের মাস। কিন্তু ইসলামের ইতিহাসেও এই মাসের একটি আলাদা জায়গা আছে। রমজানের ঐতিহাসিক ঘটনা বলতে তিনটি বিষয় বিশেষভাবে উ…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/1cf7e5f2-3b08-4c3f-a787-293fc5b1113e.webp",
+                "alt": "পুরোনো মানচিত্রের টেক্সচারে সন্ধ্যার আকাশে অর্ধচন্দ্র",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 6,
+                    "slug": "ইসলামের-ইতিহাস",
+                    "name": "ইসলামের ইতিহাস",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-15T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:26:15+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "59de95e24f2d0e87fe0667c851667c1b7cb8877f75b836bf210253b6100b0803",
+            "url": "https://muslimsday.com/bn/blog/romjaner-oitihasik-ghotona",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/romjaner-oitihasik-ghotona.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/romjaner-oitihasik-ghotona.html"
+        },
+        {
             "id": 375,
             "translationId": 375,
             "language": "bn",

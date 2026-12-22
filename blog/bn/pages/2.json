@@ -1,7 +1,37 @@
 {
     "page": 2,
-    "totalPages": 14,
+    "totalPages": 15,
     "items": [
+        {
+            "id": 22,
+            "translationId": 22,
+            "language": "bn",
+            "slug": "মোহরানার-যাকাত",
+            "title": "মোহরানার যাকাত",
+            "excerpt": "Post Updated at 16 Mar, 2026 – 12:06 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e1be7445-fd71-4c32-8e4c-27e17beb0a5a.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 360
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-03-08T16:45:43+00:00",
+            "updatedAt": "2026-11-19T08:09:22+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "9a401967e0fdbe172c3a71bc79769142476167508e6441d2b89aece02713beb1",
+            "url": "https://muslimsday.com/bn/blog/মোহরানার-যাকাত",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মোহরানার-যাকাত.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মোহরানার-যাকাত.html"
+        },
         {
             "id": 23,
             "translationId": 23,
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/মানসাঙ্ক-বই-রিভিউ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মানসাঙ্ক-বই-রিভিউ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মানসাঙ্ক-বই-রিভিউ.html"
-        },
-        {
-            "id": 42,
-            "translationId": 42,
-            "language": "bn",
-            "slug": "৩টি-গুনাহ-ও-শাস্তি",
-            "title": "বহুল প্রচলিত ৩টি গুনাহ ও তার শাস্তি",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:55 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/68376d80-fb48-4ef3-bb08-13753a85ea02.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 563
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-09T01:25:26+00:00",
-            "updatedAt": "2026-11-17T04:01:30+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "d61d052a023baa5f0fe74f3c5313ac326f9e8ee8a7571747c2db83c60b99dac3",
-            "url": "https://muslimsday.com/bn/blog/৩টি-গুনাহ-ও-শাস্তি",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/৩টি-গুনাহ-ও-শাস্তি.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/৩টি-গুনাহ-ও-শাস্তি.html"
         }
     ]
 }

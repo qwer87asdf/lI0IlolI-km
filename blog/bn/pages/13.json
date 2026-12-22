@@ -1,7 +1,37 @@
 {
     "page": 13,
-    "totalPages": 14,
+    "totalPages": 15,
     "items": [
+        {
+            "id": 242,
+            "translationId": 242,
+            "language": "bn",
+            "slug": "কসর-নামাজের-বিধান",
+            "title": "কসর নামাজের বিধান",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:43 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-03-18T06:03:21+00:00",
+            "updatedAt": "2026-11-19T08:09:16+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "c4afc56078edbcfd962b0f9c7cf3780d4943a57a665c89a089ad28f6f997195c",
+            "url": "https://muslimsday.com/bn/blog/কসর-নামাজের-বিধান",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কসর-নামাজের-বিধান.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কসর-নামাজের-বিধান.html"
+        },
         {
             "id": 243,
             "translationId": 243,
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/রমজান-২০২৩",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রমজান-২০২৩.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রমজান-২০২৩.html"
-        },
-        {
-            "id": 262,
-            "translationId": 262,
-            "language": "bn",
-            "slug": "শবে-বরাত-ফজিলত-আমল-বিদআত",
-            "title": "সুন্নাহর আলোকে শবে বরাতের ফজিলত ও আমল – করণীয় ও বর্জনীয়",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:41 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/eff5a75a-9b56-441c-b241-8b695d2fc112.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 533
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-03-01T14:47:51+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 23,
-            "contentHash": "4b51355234d1a48122c7f5ff98178b9088c1c9430b803c09fd62b200a4881226",
-            "url": "https://muslimsday.com/bn/blog/শবে-বরাত-ফজিলত-আমল-বিদআত",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শবে-বরাত-ফজিলত-আমল-বিদআত.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শবে-বরাত-ফজিলত-আমল-বিদআত.html"
         }
     ]
 }

@@ -1,7 +1,37 @@
 {
     "page": 9,
-    "totalPages": 14,
+    "totalPages": 15,
     "items": [
+        {
+            "id": 162,
+            "translationId": 162,
+            "language": "bn",
+            "slug": "শিশুদের-রোযার-অনুশীলন",
+            "title": "শৈশব থেকেই শুরু হোক রোযার অনুশীলন",
+            "excerpt": "Post Updated at 1 Mar, 2026 – 3:07 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/c8fb60ff-40d9-4b25-a242-f5d9d6a6eea0.jpg",
+                "alt": "",
+                "width": 1200,
+                "height": 800
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-02-29T17:38:35+00:00",
+            "updatedAt": "2026-11-19T08:09:21+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "aeccaa3b8bb80f05d0e182695d008b946878072fcce8255411cb7405797dac67",
+            "url": "https://muslimsday.com/bn/blog/শিশুদের-রোযার-অনুশীলন",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শিশুদের-রোযার-অনুশীলন.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শিশুদের-রোযার-অনুশীলন.html"
+        },
         {
             "id": 163,
             "translationId": 163,
@@ -572,36 +602,6 @@
             "url": "https://muslimsday.com/bn/blog/মোজার-উপর-মাসেহ-এর-বিধান",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মোজার-উপর-মাসেহ-এর-বিধান.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মোজার-উপর-মাসেহ-এর-বিধান.html"
-        },
-        {
-            "id": 182,
-            "translationId": 182,
-            "language": "bn",
-            "slug": "পানির-বিধান",
-            "title": "ওজু-গোসলের পানির বিধান",
-            "excerpt": "Post Updated at 29 Feb, 2024 – 10:05 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-11-02T16:24:28+00:00",
-            "updatedAt": "2026-11-19T08:09:16+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "fc53c59d8257bad0096dcdf7ba60a09d98fdcad02b9bde3cecb7b8b00024a78f",
-            "url": "https://muslimsday.com/bn/blog/পানির-বিধান",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পানির-বিধান.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পানির-বিধান.html"
         }
     ]
 }
