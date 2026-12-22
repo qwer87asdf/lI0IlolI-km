@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 359,
+            "translationId": 359,
+            "language": "en",
+            "slug": "ramadan-with-kids",
+            "title": "Ramadan with Kids: A Gentle, Practical Guide for Families",
+            "excerpt": "Ramadan with kids works best when children feel invited rather than pushed. Ramadan 1448 is expected to begin around 8 February 2027, depending on moon sighting…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/346ee5fe-c9a1-46f4-aa87-6d5d71097776.webp",
+                "alt": "Ramadan lantern, paper calendar and bowl of dates on a table",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-21T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:27:56+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "e0888afebbd6bc65dbe59f7fe8645a2b4203dba2120fdd12677e212a22db8fb9",
+            "url": "https://muslimsday.com/blog/ramadan-with-kids",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-with-kids.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-with-kids.html"
+        },
+        {
             "id": 358,
             "translationId": 358,
             "language": "en",

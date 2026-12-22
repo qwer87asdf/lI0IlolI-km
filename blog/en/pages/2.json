@@ -3,6 +3,36 @@
     "totalPages": 2,
     "items": [
         {
+            "id": 286,
+            "translationId": 286,
+            "language": "en",
+            "slug": "ramadan-countdown-your-100-day-preparation-plan",
+            "title": "Ramadan Countdown: Your 100-Day Preparation Plan for Spiritual, Physical and Financial Readiness",
+            "excerpt": "Ramadan has a way of arriving before we feel ready. One moment, it seems months away. Suddenly, we are planning groceries, adjusting our sleep schedules, settin…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/52c5a0ca-2353-41b1-a413-e75871655fe6.jpg",
+                "alt": "",
+                "width": 1075,
+                "height": 716
+            },
+            "categories": [
+                {
+                    "id": 69,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-25T09:08:00+00:00",
+            "updatedAt": "2026-11-19T07:09:03+00:00",
+            "readingTimeMinutes": 12,
+            "contentHash": "7eff36558eb53a733acde7f55218447a904e65b9bd2c7a5b363a22a9d34d91bd",
+            "url": "https://muslimsday.com/blog/ramadan-countdown-your-100-day-preparation-plan",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-countdown-your-100-day-preparation-plan.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-countdown-your-100-day-preparation-plan.html"
+        },
+        {
             "id": 285,
             "translationId": 285,
             "language": "en",
