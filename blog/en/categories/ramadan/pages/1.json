@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 353,
+            "translationId": 353,
+            "language": "en",
+            "slug": "quran-reading-plan-for-ramadan",
+            "title": "A Quran Reading Plan for Ramadan: Finish in 30 Days or Read at Your Own Pace",
+            "excerpt": "If you want a Quran reading plan for Ramadan, the maths is kinder than most people expect. The Quran is divided into 30 juz, so reading about one juz a day brin…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/bc780713-4a7c-4d43-9378-a6ea1f594f6c.webp",
+                "alt": "Open mushaf on a wooden rehal beside a lantern and a bowl of dates",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-15T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:26:01+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "00f1af4e49a54415312d5fcd681068541062de7364ae034450b12c9d89599630",
+            "url": "https://muslimsday.com/blog/quran-reading-plan-for-ramadan",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/quran-reading-plan-for-ramadan.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/quran-reading-plan-for-ramadan.html"
+        },
+        {
             "id": 350,
             "translationId": 350,
             "language": "en",
