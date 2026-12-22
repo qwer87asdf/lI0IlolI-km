@@ -12,10 +12,16 @@
         "count": 1
     },
     {
+        "id": 70,
+        "slug": "gratitude",
+        "name": "Gratitude",
+        "count": 1
+    },
+    {
         "id": 68,
         "slug": "islamic-terms",
         "name": "Islamic terms",
-        "count": 1
+        "count": 2
     },
     {
         "id": 4,
@@ -33,6 +39,12 @@
         "id": 2,
         "slug": "ramadan-2027",
         "name": "Ramadan 2027",
+        "count": 1
+    },
+    {
+        "id": 69,
+        "slug": "shukr",
+        "name": "Shukr",
         "count": 1
     }
 ]

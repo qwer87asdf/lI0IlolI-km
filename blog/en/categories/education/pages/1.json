@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 322,
+            "translationId": 322,
+            "language": "en",
+            "slug": "what-is-shukr-gratitude-in-islam",
+            "title": "What Is Shukr? A Practical Guide to Gratitude in Islam",
+            "excerpt": "Ask a Muslim how they are and the answer is often \"Alhamdulillah.\" It is a lovely reflex. But what is shukr, the gratitude behind the word, and what does it ask…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/caf98e9a-9e7a-4a30-a001-467f6c9ef065.jpg",
+                "alt": "Dates, a cup and a journal on a sunlit table, a quiet moment of shukr.",
+                "width": 1200,
+                "height": 675
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-01T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:19:29+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "dc26746291d0c614b62f72da240daf77085a3d721ce04eca0bbfc95138358149",
+            "url": "https://muslimsday.com/blog/what-is-shukr-gratitude-in-islam",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shukr-gratitude-in-islam.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shukr-gratitude-in-islam.html"
+        },
+        {
             "id": 321,
             "translationId": 321,
             "language": "en",
