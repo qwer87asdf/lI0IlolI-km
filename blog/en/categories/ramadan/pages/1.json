@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 357,
+            "translationId": 357,
+            "language": "en",
+            "slug": "tahajjud-and-qiyam-in-ramadan",
+            "title": "Qiyam in Ramadan: Understanding Tahajjud, Taraweeh and the Night Prayer",
+            "excerpt": "Qiyam in Ramadan simply means standing in prayer at night during the month, and it is one of the most loved acts of worship in Ramadan. You will hear several wo…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/ff72602c-2551-4568-82ff-6f5e28cbc45d.webp",
+                "alt": "Prayer mat, lantern and mushaf by a window before dawn",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-18T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:27:15+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "1b0666be2a50a9ee1685bf3db37a9c29837cb50ca2e89216a646627bfa1af33a",
+            "url": "https://muslimsday.com/blog/tahajjud-and-qiyam-in-ramadan",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/tahajjud-and-qiyam-in-ramadan.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/tahajjud-and-qiyam-in-ramadan.html"
+        },
+        {
             "id": 355,
             "translationId": 355,
             "language": "en",

@@ -3,6 +3,36 @@
     "totalPages": 2,
     "items": [
         {
+            "id": 284,
+            "translationId": 284,
+            "language": "en",
+            "slug": "ramadan-guide-for-beginners",
+            "title": "The Complete Ramadan Guide for Beginners",
+            "excerpt": "Ramadan is the ninth month of the Islamic calendar and one of the holiest times of the year for Muslims. During this month, Muslims fast from dawn until sunset,…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/40aed1cc-2e28-4cb5-bd06-cf5fd7b51b27.jpg",
+                "alt": "",
+                "width": 1075,
+                "height": 716
+            },
+            "categories": [
+                {
+                    "id": 69,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-14T06:35:35+00:00",
+            "updatedAt": "2026-11-18T10:36:02+00:00",
+            "readingTimeMinutes": 13,
+            "contentHash": "a5bf2d7330408310aa9aaa90ad67d854f04f877144531fea456a3bb5ddb09a41",
+            "url": "https://muslimsday.com/blog/ramadan-guide-for-beginners",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-guide-for-beginners.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-guide-for-beginners.html"
+        },
+        {
             "id": 1,
             "translationId": 1,
             "language": "en",
