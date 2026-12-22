@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 358,
+            "translationId": 358,
+            "language": "en",
+            "slug": "balancing-work-study-and-worship-in-ramadan",
+            "title": "Ramadan Productivity: How to Balance Work, Study and Worship",
+            "excerpt": "Ramadan productivity does not mean doing more. It means choosing what matters, putting it in the hours when you have the most energy, and letting the rest go. R…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/454bed50-65a2-4bda-bdf3-ccd364ebbef9.webp",
+                "alt": "Desk with notebook, mushaf, dates and closed laptop in warm light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-20T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:27:43+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "1bf68670e3afc1cab4e9b56aa296b6a49ee1a7c751b1e0fbb9d599f270579569",
+            "url": "https://muslimsday.com/blog/balancing-work-study-and-worship-in-ramadan",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/balancing-work-study-and-worship-in-ramadan.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/balancing-work-study-and-worship-in-ramadan.html"
+        },
+        {
             "id": 357,
             "translationId": 357,
             "language": "en",
