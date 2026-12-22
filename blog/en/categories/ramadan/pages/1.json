@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 346,
+            "translationId": 346,
+            "language": "en",
+            "slug": "ramadan-guide-for-non-muslim-colleagues",
+            "title": "A Ramadan Guide for Colleagues: How to Support Muslim Coworkers and Friends",
+            "excerpt": "If a Muslim colleague or friend mentions that Ramadan is coming, you may be wondering what to say and what to avoid. This Ramadan guide for colleagues covers th…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/e923fa85-d5f9-417b-b870-e62585135cae.webp",
+                "alt": "Office desk with a mug, a bowl of dates and a calendar",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-09T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:23:56+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "2300182ce5e65e089262f2e77c9b6f57c5964b8e7d51bbdae6676a278587c330",
+            "url": "https://muslimsday.com/blog/ramadan-guide-for-non-muslim-colleagues",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-guide-for-non-muslim-colleagues.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-guide-for-non-muslim-colleagues.html"
+        },
+        {
             "id": 345,
             "translationId": 345,
             "language": "en",

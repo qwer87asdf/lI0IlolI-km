@@ -3,6 +3,54 @@
     "totalPages": 2,
     "items": [
         {
+            "id": 8,
+            "translationId": 8,
+            "language": "en",
+            "slug": "when-was-the-quran-written",
+            "title": "When Was the Quran Written? A Complete Timeline From Revelation to Compilation",
+            "excerpt": "Learn the history of When Was the Quran Written. Timeframe and date by date history has been showcased. A perfect guide for readers who want to know true history of Quran.",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/796ee810-4628-4025-a09f-70fbe2f56ef1.png",
+                "alt": "",
+                "width": 1536,
+                "height": 1024
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": false
+                },
+                {
+                    "id": 3,
+                    "slug": "masnun-dua",
+                    "name": "Masnun Dua",
+                    "primary": false
+                },
+                {
+                    "id": 4,
+                    "slug": "quranic-education",
+                    "name": "Quranic Education",
+                    "primary": false
+                },
+                {
+                    "id": 71,
+                    "slug": "uncategorized",
+                    "name": "Uncategorized",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-07-26T05:16:30+00:00",
+            "updatedAt": "2026-11-19T08:09:14+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "fe3975e25edad65236a6e3adcfd91b7eda7f44c40463ea340a693ca60fb30efe",
+            "url": "https://muslimsday.com/blog/when-was-the-quran-written",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-was-the-quran-written.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-was-the-quran-written.html"
+        },
+        {
             "id": 9,
             "translationId": 9,
             "language": "en",
