@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 204,
+            "translationId": 204,
+            "language": "bn",
+            "slug": "নারী-ও-পুরুষের-নামাজ",
+            "title": "নারী-পুরুষের নামাজের পার্থক্য",
+            "excerpt": "Post Updated at 20 Aug, 2025 – 5:56 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/c8fb60ff-40d9-4b25-a242-f5d9d6a6eea0.jpg",
+                "alt": "",
+                "width": 1200,
+                "height": 800
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-06-12T06:12:31+00:00",
+            "updatedAt": "2026-11-19T08:09:14+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "48e38c6579cd778ac86278419bada082f01dcb0c03c41c19129259d7e4800307",
+            "url": "https://muslimsday.com/bn/blog/নারী-ও-পুরুষের-নামাজ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নারী-ও-পুরুষের-নামাজ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নারী-ও-পুরুষের-নামাজ.html"
+        },
+        {
             "id": 205,
             "translationId": 205,
             "language": "bn",
@@ -583,36 +613,6 @@
             "url": "https://muslimsday.com/bn/blog/হাদীস-নম্বর-মিলে-না-কেন",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাদীস-নম্বর-মিলে-না-কেন.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাদীস-নম্বর-মিলে-না-কেন.html"
-        },
-        {
-            "id": 224,
-            "translationId": 224,
-            "language": "bn",
-            "slug": "ঈদ-উল-ফিতর-সুন্নত-আমল",
-            "title": "ঈদ উল ফিতর এর কয়েকটি মাসনুন আমল",
-            "excerpt": "Post Updated at 24 Mar, 2026 – 6:56 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/df7f9193-65c0-45b2-83eb-d3f520dd03f8.jpg",
-                "alt": "",
-                "width": 1024,
-                "height": 576
-            },
-            "categories": [
-                {
-                    "id": 26,
-                    "slug": "মাসনূন-আমল",
-                    "name": "মাসনূন আমল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-04-21T05:57:13+00:00",
-            "updatedAt": "2026-11-19T08:09:19+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "5ae85224bc63e63564b8173fd418601e10b8aacca9aed4f872cfdf07b4874f2e",
-            "url": "https://muslimsday.com/bn/blog/ঈদ-উল-ফিতর-সুন্নত-আমল",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদ-উল-ফিতর-সুন্নত-আমল.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদ-উল-ফিতর-সুন্নত-আমল.html"
         }
     ]
 }

@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 224,
+            "translationId": 224,
+            "language": "bn",
+            "slug": "ঈদ-উল-ফিতর-সুন্নত-আমল",
+            "title": "ঈদ উল ফিতর এর কয়েকটি মাসনুন আমল",
+            "excerpt": "Post Updated at 24 Mar, 2026 – 6:56 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/df7f9193-65c0-45b2-83eb-d3f520dd03f8.jpg",
+                "alt": "",
+                "width": 1024,
+                "height": 576
+            },
+            "categories": [
+                {
+                    "id": 26,
+                    "slug": "মাসনূন-আমল",
+                    "name": "মাসনূন আমল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-04-21T05:57:13+00:00",
+            "updatedAt": "2026-11-19T08:09:19+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "5ae85224bc63e63564b8173fd418601e10b8aacca9aed4f872cfdf07b4874f2e",
+            "url": "https://muslimsday.com/bn/blog/ঈদ-উল-ফিতর-সুন্নত-আমল",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদ-উল-ফিতর-সুন্নত-আমল.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদ-উল-ফিতর-সুন্নত-আমল.html"
+        },
+        {
             "id": 225,
             "translationId": 225,
             "language": "bn",
@@ -595,36 +625,6 @@
             "url": "https://muslimsday.com/bn/blog/রমযান-মাস-সিয়াম-তাকওয়া",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রমযান-মাস-সিয়াম-তাকওয়া.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রমযান-মাস-সিয়াম-তাকওয়া.html"
-        },
-        {
-            "id": 244,
-            "translationId": 244,
-            "language": "bn",
-            "slug": "রোজা-ভঙ্গের-কারণসমূহ",
-            "title": "রোজা ভঙ্গের কারণসমূহ",
-            "excerpt": "Post Updated at 7 Apr, 2023 – 11:56 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/bf4e13b7-3426-4642-b488-0c80a5046b85.jpg",
-                "alt": "",
-                "width": 1200,
-                "height": 805
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-03-13T04:04:25+00:00",
-            "updatedAt": "2026-11-19T08:09:21+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "3f8b8d47466338462f0037accd7671e2b834825166a110dbe2ef53b5fba4f161",
-            "url": "https://muslimsday.com/bn/blog/রোজা-ভঙ্গের-কারণসমূহ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজা-ভঙ্গের-কারণসমূহ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজা-ভঙ্গের-কারণসমূহ.html"
         }
     ]
 }

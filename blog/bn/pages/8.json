@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 144,
+            "translationId": 144,
+            "language": "bn",
+            "slug": "সরকারি-বিদ্যুৎ-ব্যবহার",
+            "title": "সরকারি বিদ্যুৎ ব্যবহার করে ব্যাডমিন্টন খেলা বা ব্যক্তিগত কাজ করা জায়েজ নয়",
+            "excerpt": "Post Updated at 11 Jan, 2025 – 5:32 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e6d9ba42-eff8-49bc-83d1-e2fc44a060f6.jpg",
+                "alt": "",
+                "width": 2560,
+                "height": 1707
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-06-27T03:59:44+00:00",
+            "updatedAt": "2026-11-17T04:03:25+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "8f534ea327d5e26ca3f0023932a9fc82269708b27c4bd6b6fca8634cf8929e68",
+            "url": "https://muslimsday.com/bn/blog/সরকারি-বিদ্যুৎ-ব্যবহার",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সরকারি-বিদ্যুৎ-ব্যবহার.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সরকারি-বিদ্যুৎ-ব্যবহার.html"
+        },
+        {
             "id": 145,
             "translationId": 145,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/ওজুর-মাসায়েল",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজুর-মাসায়েল.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজুর-মাসায়েল.html"
-        },
-        {
-            "id": 164,
-            "translationId": 164,
-            "language": "bn",
-            "slug": "ওজুর-ফরজসমূহ",
-            "title": "ওজুর ফরজসমূহ",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-02-29T15:46:07+00:00",
-            "updatedAt": "2026-11-19T08:09:14+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "32adff3a4a57803bf50111c431f86aaac219c29047ba81fa00e0d8b7d2914085",
-            "url": "https://muslimsday.com/bn/blog/ওজুর-ফরজসমূহ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজুর-ফরজসমূহ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজুর-ফরজসমূহ.html"
         }
     ]
 }

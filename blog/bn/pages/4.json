@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 64,
+            "translationId": 64,
+            "language": "bn",
+            "slug": "জিবরীল-বয়স-কিসসা",
+            "title": "জিবরীল (আ) এর বয়স সংক্রান্ত বানোয়াট কথা",
+            "excerpt": "Post Updated at 7 Aug, 2025 – 11:40 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/88515718-947b-4388-91f8-468eb3a8ebd6.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 533
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-07T05:40:51+00:00",
+            "updatedAt": "2026-11-19T08:09:20+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "0494b63ff310b742a255da33211db6d2ec61d718711c628117e896210fda3c75",
+            "url": "https://muslimsday.com/bn/blog/জিবরীল-বয়স-কিসসা",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জিবরীল-বয়স-কিসসা.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জিবরীল-বয়স-কিসসা.html"
+        },
+        {
             "id": 65,
             "translationId": 65,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/রোজা-টুথপেস্ট-দাঁত-মাজা",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজা-টুথপেস্ট-দাঁত-মাজা.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজা-টুথপেস্ট-দাঁত-মাজা.html"
-        },
-        {
-            "id": 84,
-            "translationId": 84,
-            "language": "bn",
-            "slug": "ইমাম-রুকুতে-গেলেও-সানা-পড",
-            "title": "ইমাম রুকুতে চলে গেলেও সানা পড়া",
-            "excerpt": "Post Updated at 5 Aug, 2025 – 9:59 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 547
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-05T03:59:37+00:00",
-            "updatedAt": "2026-11-19T08:09:17+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "b96cff79a0b52bd390393a27d9d7437066a75d21892156fea27aa14bbf4a4e6d",
-            "url": "https://muslimsday.com/bn/blog/ইমাম-রুকুতে-গেলেও-সানা-পড",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ইমাম-রুকুতে-গেলেও-সানা-পড.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ইমাম-রুকুতে-গেলেও-সানা-পড.html"
         }
     ]
 }

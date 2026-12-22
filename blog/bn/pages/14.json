@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 264,
+            "translationId": 264,
+            "language": "bn",
+            "slug": "মাগরিবের-ওয়াক্ত-কত-সময়",
+            "title": "অ্যাপে মাগরিবের ওয়াক্ত এত বেশি সময় দেখানো হচ্ছে কেন?",
+            "excerpt": "Post Updated at 20 Jun, 2026 – 8:19 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 8,
+                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
+                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-03-01T14:23:06+00:00",
+            "updatedAt": "2026-11-19T08:09:17+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "08667389587b3a40033ea077bf9ccd63eb48345434040f8defa21768b45b3398",
+            "url": "https://muslimsday.com/bn/blog/মাগরিবের-ওয়াক্ত-কত-সময়",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মাগরিবের-ওয়াক্ত-কত-সময়.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মাগরিবের-ওয়াক্ত-কত-সময়.html"
+        },
+        {
             "id": 265,
             "translationId": 265,
             "language": "bn",

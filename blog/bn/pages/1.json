@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 374,
+            "translationId": 374,
+            "language": "bn",
+            "slug": "khulafa-rashidin-porichiti",
+            "title": "খুলাফায়ে রাশেদিন: চার খলিফার পরিচিতি",
+            "excerpt": "খুলাফায়ে রাশেদিন বলতে বোঝানো হয় নবীজি সাল্লাল্লাহু আলাইহি ওয়া সাল্লামের ইন্তেকালের পর মুসলিম উম্মাহর দায়িত্ব নেওয়া প্রথম চারজন খলিফাকে। ক্রম অনুযায়ী তাঁরা…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/347dcd28-5397-489b-bf26-8a2490d6663c.webp",
+                "alt": "চার খলিফার পরিচিতি নিয়ে পুরোনো পাণ্ডুলিপির ঢঙে সাজানো ইসলামী নকশা",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 6,
+                    "slug": "ইসলামের-ইতিহাস",
+                    "name": "ইসলামের ইতিহাস",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-11T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:24:23+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "abc0fd9b8eadc7d4a8b02b4d12e9570db643ee954c74343bc2da82101ae5fce7",
+            "url": "https://muslimsday.com/bn/blog/khulafa-rashidin-porichiti",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/khulafa-rashidin-porichiti.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/khulafa-rashidin-porichiti.html"
+        },
+        {
             "id": 373,
             "translationId": 373,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/ঋণ-ও-পাওনা-টাকার-যাকাত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঋণ-ও-পাওনা-টাকার-যাকাত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঋণ-ও-পাওনা-টাকার-যাকাত.html"
-        },
-        {
-            "id": 24,
-            "translationId": 24,
-            "language": "bn",
-            "slug": "যাকাতের-মাসায়েল",
-            "title": "যাকাতের মাসায়েল",
-            "excerpt": "Post Updated at 16 Mar, 2026 – 11:58 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/56ef3b92-bbb3-44e4-b010-63e63d08507d.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 667
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-03-08T16:40:24+00:00",
-            "updatedAt": "2026-11-19T08:09:17+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "1dc0bb0525beb9de873a016f255a73c92a9581ee589eee5f621f57f68f1e4ff0",
-            "url": "https://muslimsday.com/bn/blog/যাকাতের-মাসায়েল",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যাকাতের-মাসায়েল.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যাকাতের-মাসায়েল.html"
         }
     ]
 }

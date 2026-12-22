@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 184,
+            "translationId": 184,
+            "language": "bn",
+            "slug": "ওজু-করার-পদ্ধতি",
+            "title": "ওজু করার ধারাবাহিক পদ্ধতি",
+            "excerpt": "Post Updated at 29 Feb, 2024 – 9:35 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-11-02T01:02:45+00:00",
+            "updatedAt": "2026-11-19T08:09:17+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "4d6602fd79bc725431b6f699a9029c3f3b05caf5aeff666e60898999ca70ff19",
+            "url": "https://muslimsday.com/bn/blog/ওজু-করার-পদ্ধতি",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজু-করার-পদ্ধতি.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজু-করার-পদ্ধতি.html"
+        },
+        {
             "id": 185,
             "translationId": 185,
             "language": "bn",
@@ -577,36 +607,6 @@
             "url": "https://muslimsday.com/bn/blog/হাজী-ঈদুল-আজহা-কুরবানি",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাজী-ঈদুল-আজহা-কুরবানি.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাজী-ঈদুল-আজহা-কুরবানি.html"
-        },
-        {
-            "id": 204,
-            "translationId": 204,
-            "language": "bn",
-            "slug": "নারী-ও-পুরুষের-নামাজ",
-            "title": "নারী-পুরুষের নামাজের পার্থক্য",
-            "excerpt": "Post Updated at 20 Aug, 2025 – 5:56 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/c8fb60ff-40d9-4b25-a242-f5d9d6a6eea0.jpg",
-                "alt": "",
-                "width": 1200,
-                "height": 800
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-06-12T06:12:31+00:00",
-            "updatedAt": "2026-11-19T08:09:14+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "48e38c6579cd778ac86278419bada082f01dcb0c03c41c19129259d7e4800307",
-            "url": "https://muslimsday.com/bn/blog/নারী-ও-পুরুষের-নামাজ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নারী-ও-পুরুষের-নামাজ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নারী-ও-পুরুষের-নামাজ.html"
         }
     ]
 }

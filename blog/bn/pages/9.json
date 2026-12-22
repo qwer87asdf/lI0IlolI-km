@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 164,
+            "translationId": 164,
+            "language": "bn",
+            "slug": "ওজুর-ফরজসমূহ",
+            "title": "ওজুর ফরজসমূহ",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-02-29T15:46:07+00:00",
+            "updatedAt": "2026-11-19T08:09:14+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "32adff3a4a57803bf50111c431f86aaac219c29047ba81fa00e0d8b7d2914085",
+            "url": "https://muslimsday.com/bn/blog/ওজুর-ফরজসমূহ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজুর-ফরজসমূহ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজুর-ফরজসমূহ.html"
+        },
+        {
             "id": 165,
             "translationId": 165,
             "language": "bn",
@@ -572,36 +602,6 @@
             "url": "https://muslimsday.com/bn/blog/ওজু-কখন-ভাঙে-কখন-ভাঙে-না",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজু-কখন-ভাঙে-কখন-ভাঙে-না.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজু-কখন-ভাঙে-কখন-ভাঙে-না.html"
-        },
-        {
-            "id": 184,
-            "translationId": 184,
-            "language": "bn",
-            "slug": "ওজু-করার-পদ্ধতি",
-            "title": "ওজু করার ধারাবাহিক পদ্ধতি",
-            "excerpt": "Post Updated at 29 Feb, 2024 – 9:35 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-11-02T01:02:45+00:00",
-            "updatedAt": "2026-11-19T08:09:17+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "4d6602fd79bc725431b6f699a9029c3f3b05caf5aeff666e60898999ca70ff19",
-            "url": "https://muslimsday.com/bn/blog/ওজু-করার-পদ্ধতি",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজু-করার-পদ্ধতি.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজু-করার-পদ্ধতি.html"
         }
     ]
 }

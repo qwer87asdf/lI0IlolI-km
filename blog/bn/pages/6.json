@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 104,
+            "translationId": 104,
+            "language": "bn",
+            "slug": "muslims-day-plan-for-2025",
+            "title": "২০২৫ সালে মুসলিমস ডে’র পরিকল্পনা কী?",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:55 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/0bf99aad-9a1a-4dc2-bb5e-4898d002681b.jpg",
+                "alt": "",
+                "width": 1200,
+                "height": 848
+            },
+            "categories": [
+                {
+                    "id": 8,
+                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
+                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-03-26T09:07:52+00:00",
+            "updatedAt": "2026-11-17T04:02:46+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "e95a99e196071b7a129335a486ca0d75307d3f93857f6ac59fe3f9405d88306a",
+            "url": "https://muslimsday.com/bn/blog/muslims-day-plan-for-2025",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/muslims-day-plan-for-2025.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/muslims-day-plan-for-2025.html"
+        },
+        {
             "id": 105,
             "translationId": 105,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/কাযা-নামায-কোথায়-কীভাবে",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কাযা-নামায-কোথায়-কীভাবে.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কাযা-নামায-কোথায়-কীভাবে.html"
-        },
-        {
-            "id": 124,
-            "translationId": 124,
-            "language": "bn",
-            "slug": "নামাযে-নিয়তের-মাসআলা",
-            "title": "নামাযে নিয়তের মাসআলা",
-            "excerpt": "Post Updated at 30 Jan, 2025 – 11:08 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 547
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-01-30T05:08:02+00:00",
-            "updatedAt": "2026-11-19T08:09:14+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "addf34f1492a97e57677decfefb964b380de1a2ced0db646c4884a6be5e2e225",
-            "url": "https://muslimsday.com/bn/blog/নামাযে-নিয়তের-মাসআলা",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাযে-নিয়তের-মাসআলা.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাযে-নিয়তের-মাসআলা.html"
         }
     ]
 }

@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 24,
+            "translationId": 24,
+            "language": "bn",
+            "slug": "যাকাতের-মাসায়েল",
+            "title": "যাকাতের মাসায়েল",
+            "excerpt": "Post Updated at 16 Mar, 2026 – 11:58 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/56ef3b92-bbb3-44e4-b010-63e63d08507d.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-03-08T16:40:24+00:00",
+            "updatedAt": "2026-11-19T08:09:17+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "1dc0bb0525beb9de873a016f255a73c92a9581ee589eee5f621f57f68f1e4ff0",
+            "url": "https://muslimsday.com/bn/blog/যাকাতের-মাসায়েল",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যাকাতের-মাসায়েল.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যাকাতের-মাসায়েল.html"
+        },
+        {
             "id": 25,
             "translationId": 25,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/গল্পগুলো-অন্যরকম",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/গল্পগুলো-অন্যরকম.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/গল্পগুলো-অন্যরকম.html"
-        },
-        {
-            "id": 44,
-            "translationId": 44,
-            "language": "bn",
-            "slug": "লোক-দেখানো-আমল-শিরক",
-            "title": "লোক দেখানো আমল করা এক প্রকার শিরক",
-            "excerpt": "Post Updated at 9 Aug, 2025 – 7:15 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/5250d5f7-6155-41e1-8a94-9136df0dd417.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 667
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-09T01:15:00+00:00",
-            "updatedAt": "2026-11-19T08:09:21+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "c48dbec26cc30c82908e833e31ee59e5f068b6c918be6a999fe0548efcaf7ed3",
-            "url": "https://muslimsday.com/bn/blog/লোক-দেখানো-আমল-শিরক",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/লোক-দেখানো-আমল-শিরক.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/লোক-দেখানো-আমল-শিরক.html"
         }
     ]
 }
