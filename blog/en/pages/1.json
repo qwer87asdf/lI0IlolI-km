@@ -1,7 +1,37 @@
 {
     "page": 1,
-    "totalPages": 1,
+    "totalPages": 2,
     "items": [
+        {
+            "id": 345,
+            "translationId": 345,
+            "language": "en",
+            "slug": "what-is-iftar",
+            "title": "What Is Iftar? Meaning, Sunnah and How to Break Your Fast",
+            "excerpt": "Iftar is the meal that ends the fast at sunset. If you are wondering what is iftar, picture the moment the day's fast is complete: the table is set, the call to…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/ca01fd0b-3c47-4ddf-ad58-9f1f8665775c.webp",
+                "alt": "Three dates, a glass of water and a lantern on an iftar table",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-08T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:23:29+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "114a9d71da8fd1f28edc1f7d8ec3caa81a976442f4ea7fe5e2cdc111d81a0688",
+            "url": "https://muslimsday.com/blog/what-is-iftar",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-iftar.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-iftar.html"
+        },
         {
             "id": 344,
             "translationId": 344,
@@ -661,54 +691,6 @@
             "url": "https://muslimsday.com/blog/when-was-the-quran-written",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-was-the-quran-written.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-was-the-quran-written.html"
-        },
-        {
-            "id": 9,
-            "translationId": 9,
-            "language": "en",
-            "slug": "istikhara-dua",
-            "title": "Istikhara Dua: When and How to Make the Right Decision in Islam",
-            "excerpt": "Learn he benefits of Istikhara Dua. When and how it does matter most. What are the benefits and step by step guide to perform.",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/6a7c33d1-2fff-4737-9fb6-3e570936c488.png",
-                "alt": "",
-                "width": 1536,
-                "height": 1024
-            },
-            "categories": [
-                {
-                    "id": 2,
-                    "slug": "education",
-                    "name": "Education",
-                    "primary": false
-                },
-                {
-                    "id": 3,
-                    "slug": "masnun-dua",
-                    "name": "Masnun Dua",
-                    "primary": false
-                },
-                {
-                    "id": 4,
-                    "slug": "quranic-education",
-                    "name": "Quranic Education",
-                    "primary": false
-                },
-                {
-                    "id": 71,
-                    "slug": "uncategorized",
-                    "name": "Uncategorized",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-07-23T07:37:57+00:00",
-            "updatedAt": "2026-11-19T08:09:20+00:00",
-            "readingTimeMinutes": 9,
-            "contentHash": "a9e6ee8831c6650193682bb3977b5e9ea73ac4e2b7775bf9046a53c0e0881d75",
-            "url": "https://muslimsday.com/blog/istikhara-dua",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/istikhara-dua.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/istikhara-dua.html"
         }
     ]
 }
