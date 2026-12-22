@@ -214,5 +214,17 @@
         "totalPages": 1,
         "url": "https://muslimsday.com/ar/blog/category/eid",
         "pagesUrlPattern": "https://data.muslimsday.com/appdata/blog/ar/categories/eid/pages/{page}.json"
+    },
+    {
+        "id": 105,
+        "slug": "common-misconceptions",
+        "name": "Common Misconceptions",
+        "description": null,
+        "parent": null,
+        "count": 0,
+        "totalPosts": 0,
+        "totalPages": 1,
+        "url": "https://muslimsday.com/ar/blog/category/common-misconceptions",
+        "pagesUrlPattern": "https://data.muslimsday.com/appdata/blog/ar/categories/common-misconceptions/pages/{page}.json"
     }
 ]
