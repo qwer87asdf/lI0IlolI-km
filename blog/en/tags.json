@@ -1,8 +1,20 @@
 [
     {
+        "id": 67,
+        "slug": "dhikr",
+        "name": "Dhikr",
+        "count": 1
+    },
+    {
         "id": 5,
         "slug": "dua",
         "name": "dua",
+        "count": 1
+    },
+    {
+        "id": 68,
+        "slug": "islamic-terms",
+        "name": "Islamic terms",
         "count": 1
     },
     {
