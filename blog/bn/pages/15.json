@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 281,
+            "translationId": 281,
+            "language": "bn",
+            "slug": "আজকের-হিজরি-তারিখ-কত",
+            "title": "মুসলিমস ডে অ্যাপের হিজরি তারিখ অন্যান্য ক্যালেন্ডারের সাথে মিলে না কেন?",
+            "excerpt": "Post Updated at 4 Aug, 2023 – 9:03 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 8,
+                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
+                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-02-01T14:42:38+00:00",
+            "updatedAt": "2026-11-17T04:06:09+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "b19a16ff7516e0202557da09ea2a1c07593c71db483dec5ed3c523ba1c93120b",
+            "url": "https://muslimsday.com/bn/blog/আজকের-হিজরি-তারিখ-কত",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আজকের-হিজরি-তারিখ-কত.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আজকের-হিজরি-তারিখ-কত.html"
+        },
+        {
             "id": 282,
             "translationId": 282,
             "language": "bn",

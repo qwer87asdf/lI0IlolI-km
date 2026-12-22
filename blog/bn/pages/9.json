@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 161,
+            "translationId": 161,
+            "language": "bn",
+            "slug": "৮-রাকাত-তারাবীর-শুরুর-কথা",
+            "title": "আট রাকাত তারাবীর সূচনা যেভাবে",
+            "excerpt": "Post Updated at 18 Feb, 2026 – 7:25 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 547
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-03-13T09:15:42+00:00",
+            "updatedAt": "2026-11-19T08:09:21+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "c9bbb602619cbaafbc9d5bf2705b6c9418383f7ce9f5fd46c5f3b70cb4f5409f",
+            "url": "https://muslimsday.com/bn/blog/৮-রাকাত-তারাবীর-শুরুর-কথা",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/৮-রাকাত-তারাবীর-শুরুর-কথা.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/৮-রাকাত-তারাবীর-শুরুর-কথা.html"
+        },
+        {
             "id": 162,
             "translationId": 162,
             "language": "bn",
@@ -572,36 +602,6 @@
             "url": "https://muslimsday.com/bn/blog/তায়াম্মুমের-বিধান",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তায়াম্মুমের-বিধান.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তায়াম্মুমের-বিধান.html"
-        },
-        {
-            "id": 181,
-            "translationId": 181,
-            "language": "bn",
-            "slug": "মোজার-উপর-মাসেহ-এর-বিধান",
-            "title": "মোজার উপর মাসেহ করার বিধান",
-            "excerpt": "Post Updated at 29 Feb, 2024 – 10:11 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-11-04T05:17:29+00:00",
-            "updatedAt": "2026-11-19T08:09:19+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "ccb623fbaca9507ffc8e8f3bd335c208eb43e6834a3ddac420341c9e7fe2fa32",
-            "url": "https://muslimsday.com/bn/blog/মোজার-উপর-মাসেহ-এর-বিধান",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মোজার-উপর-মাসেহ-এর-বিধান.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মোজার-উপর-মাসেহ-এর-বিধান.html"
         }
     ]
 }

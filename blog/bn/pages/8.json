@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 141,
+            "translationId": 141,
+            "language": "bn",
+            "slug": "স্বৈরাচার-পতনে-শুকরিয়া",
+            "title": "স্বৈরশাসনের পতন – আসুন, কৃতজ্ঞতায় নতশির হই",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:52 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/a0d03a19-1c89-4764-9961-9f5e8182ff1d.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 560
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-08-04T23:40:05+00:00",
+            "updatedAt": "2026-11-17T04:03:17+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "2d90efa65ba73bbb2ca3586bb7db091a4e9324060d564c0939efc964cc617885",
+            "url": "https://muslimsday.com/bn/blog/স্বৈরাচার-পতনে-শুকরিয়া",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/স্বৈরাচার-পতনে-শুকরিয়া.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/স্বৈরাচার-পতনে-শুকরিয়া.html"
+        },
+        {
             "id": 142,
             "translationId": 142,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/কুরআনের-পরিচয়",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরআনের-পরিচয়.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরআনের-পরিচয়.html"
-        },
-        {
-            "id": 161,
-            "translationId": 161,
-            "language": "bn",
-            "slug": "৮-রাকাত-তারাবীর-শুরুর-কথা",
-            "title": "আট রাকাত তারাবীর সূচনা যেভাবে",
-            "excerpt": "Post Updated at 18 Feb, 2026 – 7:25 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 547
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-03-13T09:15:42+00:00",
-            "updatedAt": "2026-11-19T08:09:21+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "c9bbb602619cbaafbc9d5bf2705b6c9418383f7ce9f5fd46c5f3b70cb4f5409f",
-            "url": "https://muslimsday.com/bn/blog/৮-রাকাত-তারাবীর-শুরুর-কথা",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/৮-রাকাত-তারাবীর-শুরুর-কথা.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/৮-রাকাত-তারাবীর-শুরুর-কথা.html"
         }
     ]
 }

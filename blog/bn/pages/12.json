@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 221,
+            "translationId": 221,
+            "language": "bn",
+            "slug": "শ্রমিকের-দায়-ও-অধিকার",
+            "title": "ইসলামে শ্রমিকের দায় ও অধিকার",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:44 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/2d042549-da30-484e-8b64-4a553eb23b65.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 662
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-04-30T00:31:13+00:00",
+            "updatedAt": "2026-11-19T08:09:18+00:00",
+            "readingTimeMinutes": 12,
+            "contentHash": "45d65787a217e8671e5e22da2dd2636ec81674c9292f121604a4e0f504608df6",
+            "url": "https://muslimsday.com/bn/blog/শ্রমিকের-দায়-ও-অধিকার",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শ্রমিকের-দায়-ও-অধিকার.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শ্রমিকের-দায়-ও-অধিকার.html"
+        },
+        {
             "id": 222,
             "translationId": 222,
             "language": "bn",
@@ -595,36 +625,6 @@
             "url": "https://muslimsday.com/bn/blog/মুসাফিরের-পরিচয়",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মুসাফিরের-পরিচয়.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মুসাফিরের-পরিচয়.html"
-        },
-        {
-            "id": 241,
-            "translationId": 241,
-            "language": "bn",
-            "slug": "যাদের-জন্য-রোযা-না-রাখা",
-            "title": "যাদের জন্য রোযা না রাখার অনুমতি রয়েছে",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:43 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/bf4e13b7-3426-4642-b488-0c80a5046b85.jpg",
-                "alt": "",
-                "width": 1200,
-                "height": 805
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-03-18T06:06:22+00:00",
-            "updatedAt": "2026-11-19T08:09:22+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "8c9b226c9735b895cd413a8b2eeb3ceb803ee8ceccfa328bafa2f102f890b5a1",
-            "url": "https://muslimsday.com/bn/blog/যাদের-জন্য-রোযা-না-রাখা",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যাদের-জন্য-রোযা-না-রাখা.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যাদের-জন্য-রোযা-না-রাখা.html"
         }
     ]
 }

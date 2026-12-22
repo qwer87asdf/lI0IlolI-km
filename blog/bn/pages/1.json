@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 377,
+            "translationId": 377,
+            "language": "bn",
+            "slug": "hijri-12-masher-nam",
+            "title": "হিজরি ১২ মাসের নাম ক্রমানুসারে: কোন চার মাস হারাম?",
+            "excerpt": "হিজরি ১২ মাসের নাম ক্রমানুসারে হলো: মুহাররম, সফর, রবিউল আউয়াল, রবিউস সানি, জমাদিউল উলা, জমাদিউস সানি, রজব, শাবান, রমজান, শাওয়াল, জিলকদ ও জিলহজ। এর মধ্যে জিলকদ…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/e47ec594-019f-4e06-bba3-f34d0b64d95b.webp",
+                "alt": "বারোটি অর্ধচন্দ্রের বৃত্তাকার নকশা, হিজরি বারো মাসের প্রতীক",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 6,
+                    "slug": "ইসলামের-ইতিহাস",
+                    "name": "ইসলামের ইতিহাস",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-17T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:26:56+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "ffc26a34031993da75e5c9fe710746f61e14768aee79d242b14190fccc77149e",
+            "url": "https://muslimsday.com/bn/blog/hijri-12-masher-nam",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/hijri-12-masher-nam.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/hijri-12-masher-nam.html"
+        },
+        {
             "id": 376,
             "translationId": 376,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/কাকে-যাকাত-দেয়া-যাবে",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কাকে-যাকাত-দেয়া-যাবে.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কাকে-যাকাত-দেয়া-যাবে.html"
-        },
-        {
-            "id": 21,
-            "translationId": 21,
-            "language": "bn",
-            "slug": "কখন-ও-কীভাবে-যাকাত-আদায়",
-            "title": "কখন ও কীভাবে যাকাত আদায় করবেন",
-            "excerpt": "Post Updated at 16 Mar, 2026 – 12:04 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e1be7445-fd71-4c32-8e4c-27e17beb0a5a.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 360
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-03-08T16:58:30+00:00",
-            "updatedAt": "2026-11-19T08:09:19+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "ff653d8cf8c5db4f71be23fcb0ede50ad60c7a49ec3e51eca2685b6817e004f8",
-            "url": "https://muslimsday.com/bn/blog/কখন-ও-কীভাবে-যাকাত-আদায়",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কখন-ও-কীভাবে-যাকাত-আদায়.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কখন-ও-কীভাবে-যাকাত-আদায়.html"
         }
     ]
 }

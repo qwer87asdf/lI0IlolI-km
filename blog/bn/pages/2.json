@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 21,
+            "translationId": 21,
+            "language": "bn",
+            "slug": "কখন-ও-কীভাবে-যাকাত-আদায়",
+            "title": "কখন ও কীভাবে যাকাত আদায় করবেন",
+            "excerpt": "Post Updated at 16 Mar, 2026 – 12:04 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e1be7445-fd71-4c32-8e4c-27e17beb0a5a.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 360
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-03-08T16:58:30+00:00",
+            "updatedAt": "2026-11-19T08:09:19+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "ff653d8cf8c5db4f71be23fcb0ede50ad60c7a49ec3e51eca2685b6817e004f8",
+            "url": "https://muslimsday.com/bn/blog/কখন-ও-কীভাবে-যাকাত-আদায়",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কখন-ও-কীভাবে-যাকাত-আদায়.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কখন-ও-কীভাবে-যাকাত-আদায়.html"
+        },
+        {
             "id": 22,
             "translationId": 22,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/মজলুম-দুআ-জালিমের-শাস্তি",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মজলুম-দুআ-জালিমের-শাস্তি.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মজলুম-দুআ-জালিমের-শাস্তি.html"
-        },
-        {
-            "id": 41,
-            "translationId": 41,
-            "language": "bn",
-            "slug": "মানসাঙ্ক-বই-রিভিউ",
-            "title": "মানসাঙ্ক – বই রিভিউ",
-            "excerpt": "Post Updated at 25 Aug, 2025 – 10:25 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/5250d5f7-6155-41e1-8a94-9136df0dd417.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 667
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-09T01:39:45+00:00",
-            "updatedAt": "2026-11-19T08:09:17+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "5b80a7bd7655b324d4b8f809fa3fbdf838dc894977bd3c67542a2aec8d3036db",
-            "url": "https://muslimsday.com/bn/blog/মানসাঙ্ক-বই-রিভিউ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মানসাঙ্ক-বই-রিভিউ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মানসাঙ্ক-বই-রিভিউ.html"
         }
     ]
 }

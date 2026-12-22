@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 201,
+            "translationId": 201,
+            "language": "bn",
+            "slug": "আরাফার-রোজা",
+            "title": "আরাফার দিনের রোজা কবে রাখব? আট জিলহজ, না নয় জিলহজ?",
+            "excerpt": "Post Updated at 13 Jul, 2023 – 8:58 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/c8fb60ff-40d9-4b25-a242-f5d9d6a6eea0.jpg",
+                "alt": "",
+                "width": 1200,
+                "height": 800
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-06-24T02:22:47+00:00",
+            "updatedAt": "2026-11-19T08:09:19+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "3c0c59a54917d5d4fc8bdf3871fb11af2049ee86f956a26d4eeb3493a19fee57",
+            "url": "https://muslimsday.com/bn/blog/আরাফার-রোজা",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আরাফার-রোজা.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আরাফার-রোজা.html"
+        },
+        {
             "id": 202,
             "translationId": 202,
             "language": "bn",
@@ -583,36 +613,6 @@
             "url": "https://muslimsday.com/bn/blog/make-time-settings-automatic",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/make-time-settings-automatic.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/make-time-settings-automatic.html"
-        },
-        {
-            "id": 221,
-            "translationId": 221,
-            "language": "bn",
-            "slug": "শ্রমিকের-দায়-ও-অধিকার",
-            "title": "ইসলামে শ্রমিকের দায় ও অধিকার",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:44 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/2d042549-da30-484e-8b64-4a553eb23b65.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 662
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-04-30T00:31:13+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 12,
-            "contentHash": "45d65787a217e8671e5e22da2dd2636ec81674c9292f121604a4e0f504608df6",
-            "url": "https://muslimsday.com/bn/blog/শ্রমিকের-দায়-ও-অধিকার",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শ্রমিকের-দায়-ও-অধিকার.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শ্রমিকের-দায়-ও-অধিকার.html"
         }
     ]
 }
