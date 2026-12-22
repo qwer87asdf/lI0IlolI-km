@@ -282,5 +282,12 @@
                 }
             }
         }
-    ]
+    ],
+    "ramadanCorner": {
+        "enabled": true,
+        "wallpaperEnabled": true,
+        "eidCardFromRamadanDay": 27,
+        "supportedCountries": [],
+        "notSupportedCountries": []
+      }
 }
