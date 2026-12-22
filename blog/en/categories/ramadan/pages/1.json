@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 354,
+            "translationId": 354,
+            "language": "en",
+            "slug": "what-is-taraweeh",
+            "title": "What Is Taraweeh? The Ramadan Night Prayer Explained",
+            "excerpt": "If you have ever wondered what is taraweeh, here is a quick answer: taraweeh is the special voluntary prayer that Muslims pray at night in Ramadan, after the ev…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/232c4432-a502-4535-a358-0ec49986bf7d.webp",
+                "alt": "Mosque interior with warm lanterns and empty prayer rows",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-16T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:26:28+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "a00765b70a5fa92efc4a8532f85021702fdee079c7fac99fc7337b1ec52d41f5",
+            "url": "https://muslimsday.com/blog/what-is-taraweeh",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-taraweeh.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-taraweeh.html"
+        },
+        {
             "id": 353,
             "translationId": 353,
             "language": "en",

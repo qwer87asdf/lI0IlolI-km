@@ -3,6 +3,36 @@
     "totalPages": 2,
     "items": [
         {
+            "id": 2,
+            "translationId": 2,
+            "language": "en",
+            "slug": "tree-plantation-in-islam",
+            "title": "Tree plantation in Islam",
+            "excerpt": "Explore Tree Plantation in Islam with insights from the Qur'an and Hadith. Discover its spiritual rewards, environmental benefits, and Sadaqah Jariyah.",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/d1c7627f-864d-4a02-a79e-7b59f39572ae.jpg",
+                "alt": "",
+                "width": 700,
+                "height": 400
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-08-03T11:25:07+00:00",
+            "updatedAt": "2026-11-17T03:53:13+00:00",
+            "readingTimeMinutes": 10,
+            "contentHash": "53da040b38b803e34182fd71ba3d521c4ace923848567dd9511b5a08a0e76769",
+            "url": "https://muslimsday.com/blog/tree-plantation-in-islam",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/tree-plantation-in-islam.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/tree-plantation-in-islam.html"
+        },
+        {
             "id": 3,
             "translationId": 3,
             "language": "en",

@@ -185,8 +185,8 @@
         "name": "Ramadan",
         "description": null,
         "parent": null,
-        "count": 12,
-        "totalPosts": 12,
+        "count": 13,
+        "totalPosts": 13,
         "totalPages": 1,
         "url": "https://muslimsday.com/blog/category/ramadan",
         "pagesUrlPattern": "https://data.muslimsday.com/appdata/blog/en/categories/ramadan/pages/{page}.json"
