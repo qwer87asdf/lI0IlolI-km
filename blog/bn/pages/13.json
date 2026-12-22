@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 246,
+            "translationId": 246,
+            "language": "bn",
+            "slug": "যেসব-কারণে-রোজা-ভাঙ্গে-না",
+            "title": "রোজা ভঙ্গ হয় না এমন কয়েকটি কাজ (সংক্ষিপ্ত)",
+            "excerpt": "Post Updated at 7 Apr, 2023 – 11:56 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/bf4e13b7-3426-4642-b488-0c80a5046b85.jpg",
+                "alt": "",
+                "width": 1200,
+                "height": 805
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-03-12T06:13:03+00:00",
+            "updatedAt": "2026-11-19T08:09:22+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "836d2f55d781d5713878c4da3ddaa3f2f213947b6e6c555bc8caa192cc393b99",
+            "url": "https://muslimsday.com/bn/blog/যেসব-কারণে-রোজা-ভাঙ্গে-না",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যেসব-কারণে-রোজা-ভাঙ্গে-না.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যেসব-কারণে-রোজা-ভাঙ্গে-না.html"
+        },
+        {
             "id": 247,
             "translationId": 247,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/আরবির-বাংলা-উচ্চারণ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আরবির-বাংলা-উচ্চারণ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আরবির-বাংলা-উচ্চারণ.html"
-        },
-        {
-            "id": 266,
-            "translationId": 266,
-            "language": "bn",
-            "slug": "আপনার-এলাকার-মসজিদের-ক্য",
-            "title": "আপনার এলাকার মসজিদের ক্যালেন্ডারের সাথে অ্যাপের সময়ে অমিল থাকার কারণ",
-            "excerpt": "Post Updated at 21 Mar, 2023 – 8:48 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 8,
-                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
-                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-03-01T14:16:47+00:00",
-            "updatedAt": "2026-11-17T04:05:59+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "5c0611a3e75cace820113f0fa27a3481cf6fe5257bdda9f3340613616b6d94e1",
-            "url": "https://muslimsday.com/bn/blog/আপনার-এলাকার-মসজিদের-ক্য",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আপনার-এলাকার-মসজিদের-ক্য.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আপনার-এলাকার-মসজিদের-ক্য.html"
         }
     ]
 }

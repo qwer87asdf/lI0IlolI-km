@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 126,
+            "translationId": 126,
+            "language": "bn",
+            "slug": "নামায-ভঙ্গের-কারণসমূহ",
+            "title": "নামায ভঙ্গের কারণসমূহ",
+            "excerpt": "Post Updated at 27 Jan, 2025 – 7:15 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 547
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-01-27T13:15:45+00:00",
+            "updatedAt": "2026-11-19T08:09:21+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "60af2bc9f0ffa3ddb7854ea09341f88addf22d3bc9bf880029a71ef2533c5742",
+            "url": "https://muslimsday.com/bn/blog/নামায-ভঙ্গের-কারণসমূহ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামায-ভঙ্গের-কারণসমূহ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামায-ভঙ্গের-কারণসমূহ.html"
+        },
+        {
             "id": 127,
             "translationId": 127,
             "language": "bn",
@@ -577,36 +607,6 @@
             "url": "https://muslimsday.com/bn/blog/ঈদুল-আযহার-সুন্নত-আমল",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদুল-আযহার-সুন্নত-আমল.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদুল-আযহার-সুন্নত-আমল.html"
-        },
-        {
-            "id": 146,
-            "translationId": 146,
-            "language": "bn",
-            "slug": "তাকবীরে-তাশরীক-মাসআলা",
-            "title": "তাকবীরে তাশরীক সংক্রান্ত কয়েকটি মাসআলা",
-            "excerpt": "Post Updated at 7 Sep, 2024 – 5:59 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/6309d3c6-b63f-4e4d-9132-7d8d59412a27.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 450
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-06-15T06:47:49+00:00",
-            "updatedAt": "2026-11-19T08:09:22+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "9053ed51e93923d7787a1c1398ba652e4dab67dd0706cd8a8d58ce8356950da8",
-            "url": "https://muslimsday.com/bn/blog/তাকবীরে-তাশরীক-মাসআলা",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তাকবীরে-তাশরীক-মাসআলা.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তাকবীরে-তাশরীক-মাসআলা.html"
         }
     ]
 }

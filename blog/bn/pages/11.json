@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 206,
+            "translationId": 206,
+            "language": "bn",
+            "slug": "কুরবানির-ফজিলত-মাসায়েল",
+            "title": "কুরবানির ফজিলত ও মাসায়েল",
+            "excerpt": "Post Updated at 27 May, 2024 – 8:01 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/8ce606bc-e01b-452e-803f-1f3a2d69e223.jpg",
+                "alt": "",
+                "width": 1280,
+                "height": 767
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-05-28T08:59:10+00:00",
+            "updatedAt": "2026-11-19T08:09:16+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "6d75bf13121f1b6ccd4199cb185def2b83e83b206ed823c63feb7cb75d7dc86c",
+            "url": "https://muslimsday.com/bn/blog/কুরবানির-ফজিলত-মাসায়েল",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানির-ফজিলত-মাসায়েল.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানির-ফজিলত-মাসায়েল.html"
+        },
+        {
             "id": 207,
             "translationId": 207,
             "language": "bn",
@@ -583,36 +613,6 @@
             "url": "https://muslimsday.com/bn/blog/শাওয়ালের-ছয়-রোজা",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শাওয়ালের-ছয়-রোজা.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শাওয়ালের-ছয়-রোজা.html"
-        },
-        {
-            "id": 226,
-            "translationId": 226,
-            "language": "bn",
-            "slug": "ঈদের-নামাজে-কয়েকটি-ভুল",
-            "title": "ঈদের নামাজের কয়েকটি সাধারণ ভুল",
-            "excerpt": "Post Updated at 24 Mar, 2026 – 6:56 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 667
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-04-20T23:18:16+00:00",
-            "updatedAt": "2026-11-19T08:09:17+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "405ea6c41bcf86aa9523ffd5172c1db7b0ff0976ff086255df17f51ce7996b67",
-            "url": "https://muslimsday.com/bn/blog/ঈদের-নামাজে-কয়েকটি-ভুল",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদের-নামাজে-কয়েকটি-ভুল.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদের-নামাজে-কয়েকটি-ভুল.html"
         }
     ]
 }

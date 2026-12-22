@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 106,
+            "translationId": 106,
+            "language": "bn",
+            "slug": "2025-ifa-logic-changed",
+            "title": "২০২৫ সালে ইসলামিক ফাউন্ডেশনের ক্যালেন্ডারে কী পরিবর্তন এসেছে?",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:55 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 8,
+                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
+                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-03-01T17:02:18+00:00",
+            "updatedAt": "2026-11-17T04:02:53+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "c83faf22616eaeb2f7c50bd351bd0783849d77abe1d5db4b6792356fa272e55c",
+            "url": "https://muslimsday.com/bn/blog/2025-ifa-logic-changed",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/2025-ifa-logic-changed.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/2025-ifa-logic-changed.html"
+        },
+        {
             "id": 107,
             "translationId": 107,
             "language": "bn",
@@ -577,36 +607,6 @@
             "url": "https://muslimsday.com/bn/blog/কুরআনের-ভাষায়-সফল-মুমিন-4",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরআনের-ভাষায়-সফল-মুমিন-4.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরআনের-ভাষায়-সফল-মুমিন-4.html"
-        },
-        {
-            "id": 126,
-            "translationId": 126,
-            "language": "bn",
-            "slug": "নামায-ভঙ্গের-কারণসমূহ",
-            "title": "নামায ভঙ্গের কারণসমূহ",
-            "excerpt": "Post Updated at 27 Jan, 2025 – 7:15 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 547
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-01-27T13:15:45+00:00",
-            "updatedAt": "2026-11-19T08:09:21+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "60af2bc9f0ffa3ddb7854ea09341f88addf22d3bc9bf880029a71ef2533c5742",
-            "url": "https://muslimsday.com/bn/blog/নামায-ভঙ্গের-কারণসমূহ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামায-ভঙ্গের-কারণসমূহ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামায-ভঙ্গের-কারণসমূহ.html"
         }
     ]
 }

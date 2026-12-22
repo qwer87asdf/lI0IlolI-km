@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 226,
+            "translationId": 226,
+            "language": "bn",
+            "slug": "ঈদের-নামাজে-কয়েকটি-ভুল",
+            "title": "ঈদের নামাজের কয়েকটি সাধারণ ভুল",
+            "excerpt": "Post Updated at 24 Mar, 2026 – 6:56 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-04-20T23:18:16+00:00",
+            "updatedAt": "2026-11-19T08:09:17+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "405ea6c41bcf86aa9523ffd5172c1db7b0ff0976ff086255df17f51ce7996b67",
+            "url": "https://muslimsday.com/bn/blog/ঈদের-নামাজে-কয়েকটি-ভুল",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদের-নামাজে-কয়েকটি-ভুল.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদের-নামাজে-কয়েকটি-ভুল.html"
+        },
+        {
             "id": 227,
             "translationId": 227,
             "language": "bn",
@@ -589,36 +619,6 @@
             "url": "https://muslimsday.com/bn/blog/রোজার-নিয়ত-মাসআলা",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজার-নিয়ত-মাসআলা.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজার-নিয়ত-মাসআলা.html"
-        },
-        {
-            "id": 246,
-            "translationId": 246,
-            "language": "bn",
-            "slug": "যেসব-কারণে-রোজা-ভাঙ্গে-না",
-            "title": "রোজা ভঙ্গ হয় না এমন কয়েকটি কাজ (সংক্ষিপ্ত)",
-            "excerpt": "Post Updated at 7 Apr, 2023 – 11:56 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/bf4e13b7-3426-4642-b488-0c80a5046b85.jpg",
-                "alt": "",
-                "width": 1200,
-                "height": 805
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-03-12T06:13:03+00:00",
-            "updatedAt": "2026-11-19T08:09:22+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "836d2f55d781d5713878c4da3ddaa3f2f213947b6e6c555bc8caa192cc393b99",
-            "url": "https://muslimsday.com/bn/blog/যেসব-কারণে-রোজা-ভাঙ্গে-না",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যেসব-কারণে-রোজা-ভাঙ্গে-না.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যেসব-কারণে-রোজা-ভাঙ্গে-না.html"
         }
     ]
 }

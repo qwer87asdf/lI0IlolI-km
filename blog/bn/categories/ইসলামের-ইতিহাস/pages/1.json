@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 372,
+            "translationId": 372,
+            "language": "bn",
+            "slug": "hudaybiyyah-sondhi",
+            "title": "হুদাইবিয়ার সন্ধি: ৬ হিজরির ঘটনা ও আমাদের জন্য শিক্ষা",
+            "excerpt": "হুদাইবিয়ার সন্ধি ইসলামের ইতিহাসের একটি গুরুত্বপূর্ণ ঘটনা। এটি সংঘটিত হয়েছিল ৬ হিজরিতে। অনেকে একে হুদায়বিয়ার সন্ধি বা হুদাইবিয়ার চুক্তি নামেও লেখেন। কুরআনুল…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/944450da-3b54-44bf-a9ce-6d2bb173dcfd.webp",
+                "alt": "কাঠের টেবিলে প্রদীপের পাশে ফিতা দিয়ে বাঁধা চামড়ার পুঁথি",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 6,
+                    "slug": "ইসলামের-ইতিহাস",
+                    "name": "ইসলামের ইতিহাস",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-05T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:22:48+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "cf44624db904ac194263c580b7d543e8cfcc26c12cbb71d0f83b087995c2655e",
+            "url": "https://muslimsday.com/bn/blog/hudaybiyyah-sondhi",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/hudaybiyyah-sondhi.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/hudaybiyyah-sondhi.html"
+        },
+        {
             "id": 371,
             "translationId": 371,
             "language": "bn",

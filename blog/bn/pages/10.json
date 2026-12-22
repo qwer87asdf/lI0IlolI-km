@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 186,
+            "translationId": 186,
+            "language": "bn",
+            "slug": "ধর্ম-যার-উৎসব-তার",
+            "title": "পূজামন্ডপে মুসলিম সন্তান: প্রশ্ন কেবল উদারতার নয়, বিশ্বাসেরও",
+            "excerpt": "Post Updated at 6 Oct, 2025 – 10:14 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/60367ee2-1dc3-4e03-8033-fdf0d16a3d93.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-10-22T13:02:54+00:00",
+            "updatedAt": "2026-11-17T04:04:17+00:00",
+            "readingTimeMinutes": 11,
+            "contentHash": "7b84c9b4eb96090155dc4e67fa19c7bc3e11030951b120ab8f18b4c7fc081063",
+            "url": "https://muslimsday.com/bn/blog/ধর্ম-যার-উৎসব-তার",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ধর্ম-যার-উৎসব-তার.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ধর্ম-যার-উৎসব-তার.html"
+        },
+        {
             "id": 187,
             "translationId": 187,
             "language": "bn",
@@ -583,36 +613,6 @@
             "url": "https://muslimsday.com/bn/blog/হজের-আধুনিক-কিছু-মাসায়ে",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজের-আধুনিক-কিছু-মাসায়ে.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজের-আধুনিক-কিছু-মাসায়ে.html"
-        },
-        {
-            "id": 206,
-            "translationId": 206,
-            "language": "bn",
-            "slug": "কুরবানির-ফজিলত-মাসায়েল",
-            "title": "কুরবানির ফজিলত ও মাসায়েল",
-            "excerpt": "Post Updated at 27 May, 2024 – 8:01 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/8ce606bc-e01b-452e-803f-1f3a2d69e223.jpg",
-                "alt": "",
-                "width": 1280,
-                "height": 767
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-05-28T08:59:10+00:00",
-            "updatedAt": "2026-11-19T08:09:16+00:00",
-            "readingTimeMinutes": 7,
-            "contentHash": "6d75bf13121f1b6ccd4199cb185def2b83e83b206ed823c63feb7cb75d7dc86c",
-            "url": "https://muslimsday.com/bn/blog/কুরবানির-ফজিলত-মাসায়েল",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানির-ফজিলত-মাসায়েল.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানির-ফজিলত-মাসায়েল.html"
         }
     ]
 }

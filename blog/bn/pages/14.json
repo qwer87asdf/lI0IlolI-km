@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 266,
+            "translationId": 266,
+            "language": "bn",
+            "slug": "আপনার-এলাকার-মসজিদের-ক্য",
+            "title": "আপনার এলাকার মসজিদের ক্যালেন্ডারের সাথে অ্যাপের সময়ে অমিল থাকার কারণ",
+            "excerpt": "Post Updated at 21 Mar, 2023 – 8:48 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 8,
+                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
+                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-03-01T14:16:47+00:00",
+            "updatedAt": "2026-11-17T04:05:59+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "5c0611a3e75cace820113f0fa27a3481cf6fe5257bdda9f3340613616b6d94e1",
+            "url": "https://muslimsday.com/bn/blog/আপনার-এলাকার-মসজিদের-ক্য",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আপনার-এলাকার-মসজিদের-ক্য.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আপনার-এলাকার-মসজিদের-ক্য.html"
+        },
+        {
             "id": 267,
             "translationId": 267,
             "language": "bn",

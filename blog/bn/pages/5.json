@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 86,
+            "translationId": 86,
+            "language": "bn",
+            "slug": "মসজিদে-আগে-বসা-পরে-নামাজ-প",
+            "title": "মসজিদে প্রবেশ করে আগে বসা পরে সালাতে দাঁড়ানো",
+            "excerpt": "Post Updated at 5 Aug, 2025 – 9:54 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 547
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-05T03:54:18+00:00",
+            "updatedAt": "2026-11-19T08:09:22+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "58df44051d5058d9716431973fdf7fa1e07287b7e441595e3b177b3caa8366b2",
+            "url": "https://muslimsday.com/bn/blog/মসজিদে-আগে-বসা-পরে-নামাজ-প",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মসজিদে-আগে-বসা-পরে-নামাজ-প.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মসজিদে-আগে-বসা-পরে-নামাজ-প.html"
+        },
+        {
             "id": 87,
             "translationId": 87,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/calendar-page-mahfil-feed",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/calendar-page-mahfil-feed.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/calendar-page-mahfil-feed.html"
-        },
-        {
-            "id": 106,
-            "translationId": 106,
-            "language": "bn",
-            "slug": "2025-ifa-logic-changed",
-            "title": "২০২৫ সালে ইসলামিক ফাউন্ডেশনের ক্যালেন্ডারে কী পরিবর্তন এসেছে?",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:55 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 8,
-                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
-                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-03-01T17:02:18+00:00",
-            "updatedAt": "2026-11-17T04:02:53+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "c83faf22616eaeb2f7c50bd351bd0783849d77abe1d5db4b6792356fa272e55c",
-            "url": "https://muslimsday.com/bn/blog/2025-ifa-logic-changed",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/2025-ifa-logic-changed.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/2025-ifa-logic-changed.html"
         }
     ]
 }

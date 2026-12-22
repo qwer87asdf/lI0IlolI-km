@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 146,
+            "translationId": 146,
+            "language": "bn",
+            "slug": "তাকবীরে-তাশরীক-মাসআলা",
+            "title": "তাকবীরে তাশরীক সংক্রান্ত কয়েকটি মাসআলা",
+            "excerpt": "Post Updated at 7 Sep, 2024 – 5:59 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/6309d3c6-b63f-4e4d-9132-7d8d59412a27.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 450
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-06-15T06:47:49+00:00",
+            "updatedAt": "2026-11-19T08:09:22+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "9053ed51e93923d7787a1c1398ba652e4dab67dd0706cd8a8d58ce8356950da8",
+            "url": "https://muslimsday.com/bn/blog/তাকবীরে-তাশরীক-মাসআলা",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তাকবীরে-তাশরীক-মাসআলা.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তাকবীরে-তাশরীক-মাসআলা.html"
+        },
+        {
             "id": 147,
             "translationId": 147,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/ওজুর-সুন্নতসমূহ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজুর-সুন্নতসমূহ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওজুর-সুন্নতসমূহ.html"
-        },
-        {
-            "id": 166,
-            "translationId": 166,
-            "language": "bn",
-            "slug": "মুসলিমস-ডে-অফলাইন-অ্যাপ",
-            "title": "মুসলিমস ডে অ্যাপ কি অফলাইনে চলে?",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 8,
-                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
-                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-02-26T09:43:21+00:00",
-            "updatedAt": "2026-11-17T04:03:52+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "88adaf6a11120e15b307941a0b9d02673e952ad72f58d8379983c4fb7c170fb1",
-            "url": "https://muslimsday.com/bn/blog/মুসলিমস-ডে-অফলাইন-অ্যাপ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মুসলিমস-ডে-অফলাইন-অ্যাপ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মুসলিমস-ডে-অফলাইন-অ্যাপ.html"
         }
     ]
 }
