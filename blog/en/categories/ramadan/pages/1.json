@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 349,
+            "translationId": 349,
+            "language": "en",
+            "slug": "ramadan-intentions-and-goals",
+            "title": "Ramadan Intentions and Goals: How to Set Both Sincerely",
+            "excerpt": "Setting Ramadan intentions means deciding, before the month begins, why you are fasting and what you hope to do with the time Allah gives you. Goals are the pra…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/80142076-cee1-4166-a5ec-729362a95766.webp",
+                "alt": "Open notebook with empty lines beside a pen, prayer beads and a lantern",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-13T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:24:51+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "de5041685b83c63075626325c06aa785305bc7629c36afe9db5d4a77d4ad4010",
+            "url": "https://muslimsday.com/blog/ramadan-intentions-and-goals",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-intentions-and-goals.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-intentions-and-goals.html"
+        },
+        {
             "id": 348,
             "translationId": 348,
             "language": "en",
