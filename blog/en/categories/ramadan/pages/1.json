@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 347,
+            "translationId": 347,
+            "language": "en",
+            "slug": "first-ramadan-new-muslim-guide",
+            "title": "Your First Ramadan as a New Muslim: A Gentle, Step-by-Step Guide",
+            "excerpt": "If you are approaching your first Ramadan as a new Muslim, here is the short version: you do not have to get everything right, and you do not have to do it all…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/c39cac76-76b9-4277-9b0a-c1f40b4c50e8.webp",
+                "alt": "Dates, a glass of water and a lantern on a table at dusk",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-10T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:24:10+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "58d4fa58125f1a64ad0e54d0cd38b465790c03046cb18a4f0823cf87dd6e6c6c",
+            "url": "https://muslimsday.com/blog/first-ramadan-new-muslim-guide",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/first-ramadan-new-muslim-guide.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/first-ramadan-new-muslim-guide.html"
+        },
+        {
             "id": 346,
             "translationId": 346,
             "language": "en",

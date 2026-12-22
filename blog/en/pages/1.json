@@ -3,6 +3,36 @@
     "totalPages": 2,
     "items": [
         {
+            "id": 347,
+            "translationId": 347,
+            "language": "en",
+            "slug": "first-ramadan-new-muslim-guide",
+            "title": "Your First Ramadan as a New Muslim: A Gentle, Step-by-Step Guide",
+            "excerpt": "If you are approaching your first Ramadan as a new Muslim, here is the short version: you do not have to get everything right, and you do not have to do it all…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/c39cac76-76b9-4277-9b0a-c1f40b4c50e8.webp",
+                "alt": "Dates, a glass of water and a lantern on a table at dusk",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-10T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:24:10+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "58d4fa58125f1a64ad0e54d0cd38b465790c03046cb18a4f0823cf87dd6e6c6c",
+            "url": "https://muslimsday.com/blog/first-ramadan-new-muslim-guide",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/first-ramadan-new-muslim-guide.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/first-ramadan-new-muslim-guide.html"
+        },
+        {
             "id": 346,
             "translationId": 346,
             "language": "en",
@@ -631,48 +661,6 @@
             "url": "https://muslimsday.com/blog/qibla-finder",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/qibla-finder.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/qibla-finder.html"
-        },
-        {
-            "id": 7,
-            "translationId": 7,
-            "language": "en",
-            "slug": "short-vs-long-dua-qunoot",
-            "title": "Short vs Long Dua Qunoot: Different Versions Explained",
-            "excerpt": "Learn the explanation of short vs long dua qunoot. Learn the benefits of dua qunoot and when to perform it.",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/7059f47e-49cf-4da2-9f49-5cea78cc0569.png",
-                "alt": "",
-                "width": 1536,
-                "height": 1024
-            },
-            "categories": [
-                {
-                    "id": 2,
-                    "slug": "education",
-                    "name": "Education",
-                    "primary": false
-                },
-                {
-                    "id": 3,
-                    "slug": "masnun-dua",
-                    "name": "Masnun Dua",
-                    "primary": true
-                },
-                {
-                    "id": 4,
-                    "slug": "quranic-education",
-                    "name": "Quranic Education",
-                    "primary": false
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-07-26T09:07:01+00:00",
-            "updatedAt": "2026-11-19T08:09:20+00:00",
-            "readingTimeMinutes": 9,
-            "contentHash": "1ef77592e6ec61936b45c2bb48c417b6c93f19384f619a39947fe1851746324f",
-            "url": "https://muslimsday.com/blog/short-vs-long-dua-qunoot",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/short-vs-long-dua-qunoot.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/short-vs-long-dua-qunoot.html"
         }
     ]
 }
