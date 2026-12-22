@@ -3,6 +3,48 @@
     "totalPages": 2,
     "items": [
         {
+            "id": 6,
+            "translationId": 6,
+            "language": "en",
+            "slug": "qibla-finder",
+            "title": "Qibla Compass vs GPS-Based Qibla Finder: Which Is More Accurate?",
+            "excerpt": "Get to know the real differences between the Qibla finder; traditional and digital ones. How technologies make life easier to find qibla direction.",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39ef9248-f457-4b31-9d87-3f347843165a.jpg",
+                "alt": "",
+                "width": 1075,
+                "height": 716
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                },
+                {
+                    "id": 3,
+                    "slug": "masnun-dua",
+                    "name": "Masnun Dua",
+                    "primary": false
+                },
+                {
+                    "id": 4,
+                    "slug": "quranic-education",
+                    "name": "Quranic Education",
+                    "primary": false
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-07-28T09:05:11+00:00",
+            "updatedAt": "2026-11-17T03:49:49+00:00",
+            "readingTimeMinutes": 9,
+            "contentHash": "f20f816509a42bbe035173c45f1ec63f988f181f4ea74aae21ad5d7d96b4b63f",
+            "url": "https://muslimsday.com/blog/qibla-finder",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/qibla-finder.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/qibla-finder.html"
+        },
+        {
             "id": 7,
             "translationId": 7,
             "language": "en",
