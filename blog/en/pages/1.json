@@ -3,6 +3,36 @@
     "totalPages": 2,
     "items": [
         {
+            "id": 350,
+            "translationId": 350,
+            "language": "en",
+            "slug": "why-ramadan-start-dates-differ",
+            "title": "Ramadan Moon Sighting: Why Start Dates Differ Between Countries and Communities",
+            "excerpt": "Every year, someone asks the same question: why did my neighbour start Ramadan a day before me, or why does the country I live in begin on a different day from…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/220755f1-5960-4dc5-a22b-28a37ba3f86a.webp",
+                "alt": "Thin crescent moon over a quiet horizon at twilight",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-14T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:25:29+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "f43af00e6207b476857a3b24be39f619c2f6c0fba51fa9463b8a7fab4de48f44",
+            "url": "https://muslimsday.com/blog/why-ramadan-start-dates-differ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/why-ramadan-start-dates-differ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/why-ramadan-start-dates-differ.html"
+        },
+        {
             "id": 349,
             "translationId": 349,
             "language": "en",
@@ -589,54 +619,6 @@
             "url": "https://muslimsday.com/blog/muslim-lifestyle-apps",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/muslim-lifestyle-apps.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/muslim-lifestyle-apps.html"
-        },
-        {
-            "id": 4,
-            "translationId": 4,
-            "language": "en",
-            "slug": "sahabi-tree",
-            "title": "The Story of Bahira the Monk and the Sahabi Tree: What Really Happened",
-            "excerpt": "Know the real story of Sahabi tree in Jordan. The 1,500-Year-Old Tree That Sheltered Prophet Muhammad ﷺ",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/6617dc81-b6b4-4a6e-a9bc-725862615ad4.jpg",
-                "alt": "",
-                "width": 1075,
-                "height": 716
-            },
-            "categories": [
-                {
-                    "id": 2,
-                    "slug": "education",
-                    "name": "Education",
-                    "primary": false
-                },
-                {
-                    "id": 3,
-                    "slug": "masnun-dua",
-                    "name": "Masnun Dua",
-                    "primary": false
-                },
-                {
-                    "id": 4,
-                    "slug": "quranic-education",
-                    "name": "Quranic Education",
-                    "primary": false
-                },
-                {
-                    "id": 5,
-                    "slug": "story",
-                    "name": "Story",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-07-30T08:36:34+00:00",
-            "updatedAt": "2026-11-19T08:09:17+00:00",
-            "readingTimeMinutes": 9,
-            "contentHash": "14d9af2b3049cb1ffeb9663a2f166d60a8c025ef4257261d8289a52a76f49622",
-            "url": "https://muslimsday.com/blog/sahabi-tree",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/sahabi-tree.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/sahabi-tree.html"
         }
     ]
 }
