@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 28,
+            "translationId": 28,
+            "language": "bn",
+            "slug": "রোগীদের-রোজা-১",
+            "title": "লিভার ও পাকস্থলীর রোগীদের রোজা পালনের নির্দেশনা",
+            "excerpt": "Post Updated at 8 Feb, 2026 – 7:34 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/701d3c58-2adc-4e3d-8d99-09fc451f3844.jpg",
+                "alt": "",
+                "width": 612,
+                "height": 414
+            },
+            "categories": [
+                {
+                    "id": 11,
+                    "slug": "বিবিধ",
+                    "name": "বিবিধ",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-02-08T13:34:49+00:00",
+            "updatedAt": "2026-11-19T08:09:15+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "cf51fa7dba71da93c8f6f6d94cafadd0f2a53f458944203ee49153ac827ff270",
+            "url": "https://muslimsday.com/bn/blog/রোগীদের-রোজা-১",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোগীদের-রোজা-১.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোগীদের-রোজা-১.html"
+        },
+        {
             "id": 29,
             "translationId": 29,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/সাহাবির-মেহমানদারীর-গল্প",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সাহাবির-মেহমানদারীর-গল্প.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সাহাবির-মেহমানদারীর-গল্প.html"
-        },
-        {
-            "id": 48,
-            "translationId": 48,
-            "language": "bn",
-            "slug": "খন্দকের-যুদ্ধে-মুজিজা",
-            "title": "খন্দকের যুদ্ধে নবীজির (সা) মু’জিজা",
-            "excerpt": "Post Updated at 9 Aug, 2025 – 6:51 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/68376d80-fb48-4ef3-bb08-13753a85ea02.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 563
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-09T00:51:48+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "cdff7643a8813f837fedd76155a64e22b1c981b0cb10e3d804156594d57a31df",
-            "url": "https://muslimsday.com/bn/blog/খন্দকের-যুদ্ধে-মুজিজা",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/খন্দকের-যুদ্ধে-মুজিজা.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/খন্দকের-যুদ্ধে-মুজিজা.html"
         }
     ]
 }

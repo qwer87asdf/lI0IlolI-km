@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 248,
+            "translationId": 248,
+            "language": "bn",
+            "slug": "রমজানের-খাবারের-হিসাব",
+            "title": "রমজানের খাবারের কোনো হিসাব নাই – একটি ভুল ধারনা",
+            "excerpt": "Post Updated at 10 Mar, 2023 – 9:34 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/c8fb60ff-40d9-4b25-a242-f5d9d6a6eea0.jpg",
+                "alt": "",
+                "width": 1200,
+                "height": 800
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-03-10T03:31:55+00:00",
+            "updatedAt": "2026-11-19T08:09:22+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "dfc6715dd3338977e0de5f8d7dd59041670ebee84b3cad4a250d0bc44b66d8bd",
+            "url": "https://muslimsday.com/bn/blog/রমজানের-খাবারের-হিসাব",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রমজানের-খাবারের-হিসাব.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রমজানের-খাবারের-হিসাব.html"
+        },
+        {
             "id": 249,
             "translationId": 249,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/ইফতারে-সতর্কতামূলক-সময়",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ইফতারে-সতর্কতামূলক-সময়.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ইফতারে-সতর্কতামূলক-সময়.html"
-        },
-        {
-            "id": 268,
-            "translationId": 268,
-            "language": "bn",
-            "slug": "যে-কারণে-রোজা-ভঙ্গ-হয়-না",
-            "title": "যে সকল কারণে সাওম (রোজা) ভঙ্গ হয় না",
-            "excerpt": "Post Updated at 7 Apr, 2023 – 11:57 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/bf4e13b7-3426-4642-b488-0c80a5046b85.jpg",
-                "alt": "",
-                "width": 1200,
-                "height": 805
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-02-27T16:57:11+00:00",
-            "updatedAt": "2026-11-19T08:09:15+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "a708cf810e128137a66be05bfb82218cf18ec0532e07866bdd6cef1a918beed9",
-            "url": "https://muslimsday.com/bn/blog/যে-কারণে-রোজা-ভঙ্গ-হয়-না",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যে-কারণে-রোজা-ভঙ্গ-হয়-না.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যে-কারণে-রোজা-ভঙ্গ-হয়-না.html"
         }
     ]
 }

@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 88,
+            "translationId": 88,
+            "language": "bn",
+            "slug": "কাতারের-মাঝে-সুন্নত-আদায",
+            "title": "জামায়াতের সময় কাতারের মাঝে সুন্নত আদায় করা",
+            "excerpt": "Post Updated at 5 Aug, 2025 – 9:49 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 547
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-05T03:49:48+00:00",
+            "updatedAt": "2026-11-19T08:09:19+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "7bc6c77920bc0c82ff2a81d4a0cdff53fb804805b819a957b7e7dca2c80d6474",
+            "url": "https://muslimsday.com/bn/blog/কাতারের-মাঝে-সুন্নত-আদায",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কাতারের-মাঝে-সুন্নত-আদায.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কাতারের-মাঝে-সুন্নত-আদায.html"
+        },
+        {
             "id": 89,
             "translationId": 89,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/নামাজের-সময়ে-পার্থক্য",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-সময়ে-পার্থক্য.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-সময়ে-পার্থক্য.html"
-        },
-        {
-            "id": 108,
-            "translationId": 108,
-            "language": "bn",
-            "slug": "রমযানুল-মুবারক-ও-আমাদের-উ",
-            "title": "রমযানুল মুবারক ও আমাদের উদাসীনতা",
-            "excerpt": "Post Updated at 1 Mar, 2026 – 3:05 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/784c525d-623d-4402-888c-c079c3dc0aee.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 667
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-02-19T08:39:32+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 11,
-            "contentHash": "59faa15849c4e1d51952e6d2da07eac8121b8c0cee5abb5b30837014bc54fa42",
-            "url": "https://muslimsday.com/bn/blog/রমযানুল-মুবারক-ও-আমাদের-উ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রমযানুল-মুবারক-ও-আমাদের-উ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রমযানুল-মুবারক-ও-আমাদের-উ.html"
         }
     ]
 }

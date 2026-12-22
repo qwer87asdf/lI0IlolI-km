@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 128,
+            "translationId": 128,
+            "language": "bn",
+            "slug": "বর্ষবরণ-ও-অন্যদের-অনুসরণ",
+            "title": "বর্ষবরণ ও অন্যদের অনুসরণ : ইসলাম কী বলে?",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:52 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e6febbf3-22c4-4d6b-a8b3-92026058ca4a.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-12-19T16:54:16+00:00",
+            "updatedAt": "2026-11-19T08:09:20+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "9af136926300a5492b0648689381b9c5ded8db276cb8974e956f67a43ad03a29",
+            "url": "https://muslimsday.com/bn/blog/বর্ষবরণ-ও-অন্যদের-অনুসরণ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/বর্ষবরণ-ও-অন্যদের-অনুসরণ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/বর্ষবরণ-ও-অন্যদের-অনুসরণ.html"
+        },
+        {
             "id": 129,
             "translationId": 129,
             "language": "bn",
@@ -577,36 +607,6 @@
             "url": "https://muslimsday.com/bn/blog/কুরবানির-গুরুত্ব-ও-ফযিলত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানির-গুরুত্ব-ও-ফযিলত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানির-গুরুত্ব-ও-ফযিলত.html"
-        },
-        {
-            "id": 148,
-            "translationId": 148,
-            "language": "bn",
-            "slug": "কুরবানি-করা-ওয়াজিব",
-            "title": "কুরবানির বিধান (কুরবানি ওয়াজিব নাকি সুন্নত?)",
-            "excerpt": "Post Updated at 27 May, 2026 – 3:59 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/8ce606bc-e01b-452e-803f-1f3a2d69e223.jpg",
-                "alt": "",
-                "width": 1280,
-                "height": 767
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-05-26T16:16:08+00:00",
-            "updatedAt": "2026-11-19T08:09:21+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "1f44ae7829a66c8148a2f0693a38a4109313f6265589178800c8d68db3581c58",
-            "url": "https://muslimsday.com/bn/blog/কুরবানি-করা-ওয়াজিব",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানি-করা-ওয়াজিব.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানি-করা-ওয়াজিব.html"
         }
     ]
 }

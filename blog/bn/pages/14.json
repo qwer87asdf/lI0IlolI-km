@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 268,
+            "translationId": 268,
+            "language": "bn",
+            "slug": "যে-কারণে-রোজা-ভঙ্গ-হয়-না",
+            "title": "যে সকল কারণে সাওম (রোজা) ভঙ্গ হয় না",
+            "excerpt": "Post Updated at 7 Apr, 2023 – 11:57 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/bf4e13b7-3426-4642-b488-0c80a5046b85.jpg",
+                "alt": "",
+                "width": 1200,
+                "height": 805
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-02-27T16:57:11+00:00",
+            "updatedAt": "2026-11-19T08:09:15+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "a708cf810e128137a66be05bfb82218cf18ec0532e07866bdd6cef1a918beed9",
+            "url": "https://muslimsday.com/bn/blog/যে-কারণে-রোজা-ভঙ্গ-হয়-না",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যে-কারণে-রোজা-ভঙ্গ-হয়-না.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যে-কারণে-রোজা-ভঙ্গ-হয়-না.html"
+        },
+        {
             "id": 269,
             "translationId": 269,
             "language": "bn",

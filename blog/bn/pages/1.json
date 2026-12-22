@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 370,
+            "translationId": 370,
+            "language": "bn",
+            "slug": "hijri-calendar-itihas",
+            "title": "হিজরি সন কীভাবে শুরু হলো: হিজরত থেকে আজকের ক্যালেন্ডার",
+            "excerpt": "হিজরি সন মুসলমানদের নিজস্ব সন গণনার পদ্ধতি। এর গণনা শুরু হয়েছে নবীজি সাল্লাল্লাহু আলাইহি ওয়া সাল্লাম-এর মক্কা থেকে মদিনায় হিজরতকে ভিত্তি ধরে। হিজরতের ঘটনা ঘট…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/0eb682e0-8a42-4d82-b837-58f281443264.webp",
+                "alt": "হিজরি সনের ইতিহাস নিয়ে পুরোনো পাণ্ডুলিপির ধাঁচে অর্ধচন্দ্র ও বারোটি বৃত্তের নকশা",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 6,
+                    "slug": "ইসলামের-ইতিহাস",
+                    "name": "ইসলামের ইতিহাস",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-01T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:19:42+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "b026156acf367551a01c82c915b5e3cce8867df3aaefd893aed7184cb1352ac1",
+            "url": "https://muslimsday.com/bn/blog/hijri-calendar-itihas",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/hijri-calendar-itihas.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/hijri-calendar-itihas.html"
+        },
+        {
             "id": 283,
             "translationId": 283,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/ডায়াবেটিস-রোগীর-রোজা",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ডায়াবেটিস-রোগীর-রোজা.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ডায়াবেটিস-রোগীর-রোজা.html"
-        },
-        {
-            "id": 28,
-            "translationId": 28,
-            "language": "bn",
-            "slug": "রোগীদের-রোজা-১",
-            "title": "লিভার ও পাকস্থলীর রোগীদের রোজা পালনের নির্দেশনা",
-            "excerpt": "Post Updated at 8 Feb, 2026 – 7:34 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/701d3c58-2adc-4e3d-8d99-09fc451f3844.jpg",
-                "alt": "",
-                "width": 612,
-                "height": 414
-            },
-            "categories": [
-                {
-                    "id": 11,
-                    "slug": "বিবিধ",
-                    "name": "বিবিধ",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-02-08T13:34:49+00:00",
-            "updatedAt": "2026-11-19T08:09:15+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "cf51fa7dba71da93c8f6f6d94cafadd0f2a53f458944203ee49153ac827ff270",
-            "url": "https://muslimsday.com/bn/blog/রোগীদের-রোজা-১",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোগীদের-রোজা-১.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোগীদের-রোজা-১.html"
         }
     ]
 }

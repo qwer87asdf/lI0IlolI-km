@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 48,
+            "translationId": 48,
+            "language": "bn",
+            "slug": "খন্দকের-যুদ্ধে-মুজিজা",
+            "title": "খন্দকের যুদ্ধে নবীজির (সা) মু’জিজা",
+            "excerpt": "Post Updated at 9 Aug, 2025 – 6:51 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/68376d80-fb48-4ef3-bb08-13753a85ea02.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 563
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-09T00:51:48+00:00",
+            "updatedAt": "2026-11-19T08:09:18+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "cdff7643a8813f837fedd76155a64e22b1c981b0cb10e3d804156594d57a31df",
+            "url": "https://muslimsday.com/bn/blog/খন্দকের-যুদ্ধে-মুজিজা",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/খন্দকের-যুদ্ধে-মুজিজা.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/খন্দকের-যুদ্ধে-মুজিজা.html"
+        },
+        {
             "id": 49,
             "translationId": 49,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/পায়ে-সোনা-পরা-জায়েজ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-সোনা-পরা-জায়েজ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-সোনা-পরা-জায়েজ.html"
-        },
-        {
-            "id": 68,
-            "translationId": 68,
-            "language": "bn",
-            "slug": "হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ",
-            "title": "হাঁটুর উপর কাপড় উঠে গেলে অযু ভেঙে যাওয়া",
-            "excerpt": "Post Updated at 6 Aug, 2025 – 10:11 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-06T16:11:25+00:00",
-            "updatedAt": "2026-11-19T08:09:17+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "ef98b857fa0bf6640aeb9de402b8394463fb2b7eacaabded0b2b3b9395fa3ce6",
-            "url": "https://muslimsday.com/bn/blog/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ.html"
         }
     ]
 }

@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 228,
+            "translationId": 228,
+            "language": "bn",
+            "slug": "ঈদের-আনন্দে-রমজানের-সংযম",
+            "title": "ঈদের আনন্দ : রমজানের সংযম হারিয়ে যাচ্ছে না তো?",
+            "excerpt": "Post Updated at 15 May, 2026 – 5:53 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-04-20T23:09:28+00:00",
+            "updatedAt": "2026-11-19T08:09:16+00:00",
+            "readingTimeMinutes": 10,
+            "contentHash": "455c9fc6e8b249d573c04c16b10881be4facac05e62b4504448e6aed26766ccd",
+            "url": "https://muslimsday.com/bn/blog/ঈদের-আনন্দে-রমজানের-সংযম",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদের-আনন্দে-রমজানের-সংযম.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদের-আনন্দে-রমজানের-সংযম.html"
+        },
+        {
             "id": 229,
             "translationId": 229,
             "language": "bn",
@@ -589,36 +619,6 @@
             "url": "https://muslimsday.com/bn/blog/sahri-iftar-card-reorder",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/sahri-iftar-card-reorder.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/sahri-iftar-card-reorder.html"
-        },
-        {
-            "id": 248,
-            "translationId": 248,
-            "language": "bn",
-            "slug": "রমজানের-খাবারের-হিসাব",
-            "title": "রমজানের খাবারের কোনো হিসাব নাই – একটি ভুল ধারনা",
-            "excerpt": "Post Updated at 10 Mar, 2023 – 9:34 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/c8fb60ff-40d9-4b25-a242-f5d9d6a6eea0.jpg",
-                "alt": "",
-                "width": 1200,
-                "height": 800
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-03-10T03:31:55+00:00",
-            "updatedAt": "2026-11-19T08:09:22+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "dfc6715dd3338977e0de5f8d7dd59041670ebee84b3cad4a250d0bc44b66d8bd",
-            "url": "https://muslimsday.com/bn/blog/রমজানের-খাবারের-হিসাব",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রমজানের-খাবারের-হিসাব.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রমজানের-খাবারের-হিসাব.html"
         }
     ]
 }

@@ -3,6 +3,42 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 208,
+            "translationId": 208,
+            "language": "bn",
+            "slug": "হজ-আদায়ে-কমন-কিছু-ভুল",
+            "title": "হজ আদায়ে যেসব ভুল হয়ে যেতে পারে",
+            "excerpt": "Post Updated at 5 Jun, 2023 – 12:39 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1d054c15-000e-477a-9737-e571d670790e.jpg",
+                "alt": "",
+                "width": 1280,
+                "height": 720
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": false
+                },
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-05-09T01:42:58+00:00",
+            "updatedAt": "2026-11-19T08:09:18+00:00",
+            "readingTimeMinutes": 12,
+            "contentHash": "58f8ea0a0e013c5f9ea0b89a9e103d52474b33951c94449bdb19f382fbc4f2a3",
+            "url": "https://muslimsday.com/bn/blog/হজ-আদায়ে-কমন-কিছু-ভুল",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজ-আদায়ে-কমন-কিছু-ভুল.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজ-আদায়ে-কমন-কিছু-ভুল.html"
+        },
+        {
             "id": 209,
             "translationId": 209,
             "language": "bn",
@@ -577,36 +613,6 @@
             "url": "https://muslimsday.com/bn/blog/ঈদের-নামাজে-রাকাত-মিস-হলে",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদের-নামাজে-রাকাত-মিস-হলে.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদের-নামাজে-রাকাত-মিস-হলে.html"
-        },
-        {
-            "id": 228,
-            "translationId": 228,
-            "language": "bn",
-            "slug": "ঈদের-আনন্দে-রমজানের-সংযম",
-            "title": "ঈদের আনন্দ : রমজানের সংযম হারিয়ে যাচ্ছে না তো?",
-            "excerpt": "Post Updated at 15 May, 2026 – 5:53 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 667
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-04-20T23:09:28+00:00",
-            "updatedAt": "2026-11-19T08:09:16+00:00",
-            "readingTimeMinutes": 10,
-            "contentHash": "455c9fc6e8b249d573c04c16b10881be4facac05e62b4504448e6aed26766ccd",
-            "url": "https://muslimsday.com/bn/blog/ঈদের-আনন্দে-রমজানের-সংযম",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদের-আনন্দে-রমজানের-সংযম.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদের-আনন্দে-রমজানের-সংযম.html"
         }
     ]
 }

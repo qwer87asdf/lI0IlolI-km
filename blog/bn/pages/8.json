@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 148,
+            "translationId": 148,
+            "language": "bn",
+            "slug": "কুরবানি-করা-ওয়াজিব",
+            "title": "কুরবানির বিধান (কুরবানি ওয়াজিব নাকি সুন্নত?)",
+            "excerpt": "Post Updated at 27 May, 2026 – 3:59 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/8ce606bc-e01b-452e-803f-1f3a2d69e223.jpg",
+                "alt": "",
+                "width": 1280,
+                "height": 767
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-05-26T16:16:08+00:00",
+            "updatedAt": "2026-11-19T08:09:21+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "1f44ae7829a66c8148a2f0693a38a4109313f6265589178800c8d68db3581c58",
+            "url": "https://muslimsday.com/bn/blog/কুরবানি-করা-ওয়াজিব",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানি-করা-ওয়াজিব.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানি-করা-ওয়াজিব.html"
+        },
+        {
             "id": 149,
             "translationId": 149,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/রমজান-২০২৪",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রমজান-২০২৪.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রমজান-২০২৪.html"
-        },
-        {
-            "id": 168,
-            "translationId": 168,
-            "language": "bn",
-            "slug": "সাহরির-শেষ-সময়",
-            "title": "সাহরির সময় শেষ হওয়ার সম্পর্ক সুবহে সাদিকের সঙ্গে, আজানের সঙ্গে নয়",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/bf4e13b7-3426-4642-b488-0c80a5046b85.jpg",
-                "alt": "",
-                "width": 1200,
-                "height": 805
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-02-23T13:37:42+00:00",
-            "updatedAt": "2026-11-19T08:09:21+00:00",
-            "readingTimeMinutes": 9,
-            "contentHash": "d491ab4b7caf5b9190416d0bd15f3a70a88cd1fe53b03cebc3fb63ebb3312509",
-            "url": "https://muslimsday.com/bn/blog/সাহরির-শেষ-সময়",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সাহরির-শেষ-সময়.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সাহরির-শেষ-সময়.html"
         }
     ]
 }

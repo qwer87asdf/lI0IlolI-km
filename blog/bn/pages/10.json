@@ -3,6 +3,36 @@
     "totalPages": 14,
     "items": [
         {
+            "id": 188,
+            "translationId": 188,
+            "language": "bn",
+            "slug": "ঈদে-মীলাদুন্নবীর-ইতিহাস",
+            "title": "ঈদে মীলাদুন্নবীর ইতিহাস ও হাস্যকর কিছু দাবি",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e6febbf3-22c4-4d6b-a8b3-92026058ca4a.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-09-27T04:21:15+00:00",
+            "updatedAt": "2026-11-19T08:09:15+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "2eba54990b6ddf19698d471298541d4e5aaa9a2021eb907470a14724b224d818",
+            "url": "https://muslimsday.com/bn/blog/ঈদে-মীলাদুন্নবীর-ইতিহাস",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদে-মীলাদুন্নবীর-ইতিহাস.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঈদে-মীলাদুন্নবীর-ইতিহাস.html"
+        },
+        {
             "id": 189,
             "translationId": 189,
             "language": "bn",
@@ -583,42 +613,6 @@
             "url": "https://muslimsday.com/bn/blog/জিলহজের-১ম-দশকের-ফজিলত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জিলহজের-১ম-দশকের-ফজিলত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জিলহজের-১ম-দশকের-ফজিলত.html"
-        },
-        {
-            "id": 208,
-            "translationId": 208,
-            "language": "bn",
-            "slug": "হজ-আদায়ে-কমন-কিছু-ভুল",
-            "title": "হজ আদায়ে যেসব ভুল হয়ে যেতে পারে",
-            "excerpt": "Post Updated at 5 Jun, 2023 – 12:39 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1d054c15-000e-477a-9737-e571d670790e.jpg",
-                "alt": "",
-                "width": 1280,
-                "height": 720
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": false
-                },
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-05-09T01:42:58+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 12,
-            "contentHash": "58f8ea0a0e013c5f9ea0b89a9e103d52474b33951c94449bdb19f382fbc4f2a3",
-            "url": "https://muslimsday.com/bn/blog/হজ-আদায়ে-কমন-কিছু-ভুল",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজ-আদায়ে-কমন-কিছু-ভুল.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজ-আদায়ে-কমন-কিছু-ভুল.html"
         }
     ]
 }

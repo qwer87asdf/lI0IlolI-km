@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 323,
+            "translationId": 323,
+            "language": "en",
+            "slug": "what-is-dua-meaning-and-etiquette",
+            "title": "What Is Dua? Meaning, Etiquette and How to Make It",
+            "excerpt": "Dua (دعاء) means calling out to Allah and asking Him. It can be a single sentence said on a train platform, a long quiet request after prayer, or a word from th…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/69f6e42b-1003-4377-9fc9-0f005af5b56d.jpg",
+                "alt": "Cupped hands raised in dua beside a notebook at dawn.",
+                "width": 1200,
+                "height": 675
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-02T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:19:45+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "37270ee505e300d60d30a67bbee5520286dd71755bfb6411e2e8d887dd6f0838",
+            "url": "https://muslimsday.com/blog/what-is-dua-meaning-and-etiquette",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dua-meaning-and-etiquette.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dua-meaning-and-etiquette.html"
+        },
+        {
             "id": 322,
             "translationId": 322,
             "language": "en",
