@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 379,
+            "translationId": 379,
+            "language": "bn",
+            "slug": "namajer-somoysuchi-kivabe-toiri-hoy",
+            "title": "নামাজের সময়সূচি কীভাবে তৈরি হয়",
+            "excerpt": "দেয়ালে ঝোলানো ক্যালেন্ডারে বা মসজিদের নোটিশ বোর্ডে আমরা প্রতিদিন নামাজের সময়সূচি দেখি। কিন্তু ফজর থেকে ইশা পর্যন্ত প্রতিটি ওয়াক্তের সময় কে ঠিক করে, আর প্রতি…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5c3308c9-12ef-4b2c-ab4a-98636f5308f6.webp",
+                "alt": "পিতলের লণ্ঠনের পাশে নামাজের সময়সূচির খালি ছক",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-21T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:28:15+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "708305de6972e1e32d4c3a2287e1a15aac9491e9adac08b4b8f7b394128ea1e5",
+            "url": "https://muslimsday.com/bn/blog/namajer-somoysuchi-kivabe-toiri-hoy",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/namajer-somoysuchi-kivabe-toiri-hoy.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/namajer-somoysuchi-kivabe-toiri-hoy.html"
+        },
+        {
             "id": 378,
             "translationId": 378,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/durud-reminder",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/durud-reminder.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/durud-reminder.html"
-        },
-        {
-            "id": 19,
-            "translationId": 19,
-            "language": "bn",
-            "slug": "যাকাতের-কয়েকটি-আধুনিক-ম",
-            "title": "যাকাতের কয়েকটি আধুনিক মাসআলা",
-            "excerpt": "শেয়ার মার্কেটের যাকাত যারা শুধুমাত্র ব্যবসায়িক পণ্য হিসেবে শেয়ারের লেনদেন করেন, তারা যাকাত আদায় করবেন শেয়ারের মার্কেট ভ্যালু অনুযায়ী। তাদের যাকাতের বছর যেদিন পূর্ণ হবে, সেদিন শেয়ারবাজারে ওই শেয়ারের যে মূল্য থাকবে, সেই মূল্য হিসাব করেই যাকাত দিতে হবে। আর যারা কোম্পানির ডিভিডেন্ট (লভ্যাংশ) পাও",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e1be7445-fd71-4c32-8e4c-27e17beb0a5a.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 360
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-03-08T17:06:05+00:00",
-            "updatedAt": "2026-11-19T08:09:20+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "2d76eccdc4e3ade0c6a751162b4069dc5644ec73b76c2420c4340f5aafc1decf",
-            "url": "https://muslimsday.com/bn/blog/যাকাতের-কয়েকটি-আধুনিক-ম",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যাকাতের-কয়েকটি-আধুনিক-ম.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যাকাতের-কয়েকটি-আধুনিক-ম.html"
         }
     ]
 }

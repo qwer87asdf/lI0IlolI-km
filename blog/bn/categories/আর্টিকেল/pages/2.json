@@ -1,8 +1,38 @@
 {
     "category": "আর্টিকেল",
     "page": 2,
-    "totalPages": 4,
+    "totalPages": 5,
     "items": [
+        {
+            "id": 103,
+            "translationId": 103,
+            "language": "bn",
+            "slug": "how-to-respond-to-gaza-genocide",
+            "title": "গাজায় গণহত্যার প্রেক্ষিতে আমাদের করণীয় (১)",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:55 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/15f22f5a-4cb5-44b6-8cf5-5e30b8c9b7b5.jpg",
+                "alt": "",
+                "width": 728,
+                "height": 455
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-04-11T16:09:15+00:00",
+            "updatedAt": "2026-11-19T08:09:16+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "063286e7c91e448a462e4bec5163cccca7ceae8654067115e47de3773c72f2f0",
+            "url": "https://muslimsday.com/bn/blog/how-to-respond-to-gaza-genocide",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/how-to-respond-to-gaza-genocide.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/how-to-respond-to-gaza-genocide.html"
+        },
         {
             "id": 108,
             "translationId": 108,
@@ -584,36 +614,6 @@
             "url": "https://muslimsday.com/bn/blog/নতুন-টাকা-কেনা-বেচা-রিবা",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নতুন-টাকা-কেনা-বেচা-রিবা.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নতুন-টাকা-কেনা-বেচা-রিবা.html"
-        },
-        {
-            "id": 159,
-            "translationId": 159,
-            "language": "bn",
-            "slug": "তারাবীর-নামায-২০-রাকাত",
-            "title": "তারাবীর নামায বিশ রাকাত",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 547
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-03-26T21:37:09+00:00",
-            "updatedAt": "2026-11-19T08:09:20+00:00",
-            "readingTimeMinutes": 15,
-            "contentHash": "ebc24810a9c83b99ffb0a8946870e0a7c3c73d6dec77d6024ffd43113a4424b6",
-            "url": "https://muslimsday.com/bn/blog/তারাবীর-নামায-২০-রাকাত",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তারাবীর-নামায-২০-রাকাত.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তারাবীর-নামায-২০-রাকাত.html"
         }
     ]
 }

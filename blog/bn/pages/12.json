@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 219,
+            "translationId": 219,
+            "language": "bn",
+            "slug": "ওমরা-আদায়ের-পদ্ধতি",
+            "title": "ওমরা আদায়ের ধারাবাহিক পদ্ধতি",
+            "excerpt": "Post Updated at 27 May, 2026 – 4:01 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1d054c15-000e-477a-9737-e571d670790e.jpg",
+                "alt": "",
+                "width": 1280,
+                "height": 720
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-05-04T16:48:36+00:00",
+            "updatedAt": "2026-11-19T08:09:19+00:00",
+            "readingTimeMinutes": 12,
+            "contentHash": "2213c9a75e294004c0683a042b9ca1a4b6a48f8abf162abd37054ae1ade9096e",
+            "url": "https://muslimsday.com/bn/blog/ওমরা-আদায়ের-পদ্ধতি",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওমরা-আদায়ের-পদ্ধতি.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওমরা-আদায়ের-পদ্ধতি.html"
+        },
+        {
             "id": 220,
             "translationId": 220,
             "language": "bn",
@@ -589,42 +619,6 @@
             "url": "https://muslimsday.com/bn/blog/দোয়া-স্বতন্ত্র-ইবাদত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দোয়া-স্বতন্ত্র-ইবাদত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দোয়া-স্বতন্ত্র-ইবাদত.html"
-        },
-        {
-            "id": 239,
-            "translationId": 239,
-            "language": "bn",
-            "slug": "রোজা-সংক্রান্ত-ভুল-ধারনা",
-            "title": "রোজা-রমজান সংক্রান্ত কয়েকটি সাধারণ ভুল",
-            "excerpt": "Post Updated at 16 Mar, 2026 – 12:11 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/bf4e13b7-3426-4642-b488-0c80a5046b85.jpg",
-                "alt": "",
-                "width": 1200,
-                "height": 805
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": false
-                },
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-03-18T06:34:02+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "cabc3eba226aa55243c7a49231075194c2c4f8a6baa0be36ffa7ea22e41d8a81",
-            "url": "https://muslimsday.com/bn/blog/রোজা-সংক্রান্ত-ভুল-ধারনা",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজা-সংক্রান্ত-ভুল-ধারনা.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজা-সংক্রান্ত-ভুল-ধারনা.html"
         }
     ]
 }

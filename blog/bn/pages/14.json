@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 259,
+            "translationId": 259,
+            "language": "bn",
+            "slug": "আজান-রিংটোন-নিষেধ",
+            "title": "মুসলিমস ডে অ্যাপে নামাজের অ্যালার্মে আজান প্লে হয় না কেন?",
+            "excerpt": "Post Updated at 28 Oct, 2025 – 8:24 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 8,
+                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
+                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-03-01T15:36:06+00:00",
+            "updatedAt": "2026-11-17T04:05:37+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "70f2ad7070265db0d4b82b6a42202375f016e4fd283efd284a3085e797ee67c3",
+            "url": "https://muslimsday.com/bn/blog/আজান-রিংটোন-নিষেধ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আজান-রিংটোন-নিষেধ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আজান-রিংটোন-নিষেধ.html"
+        },
+        {
             "id": 260,
             "translationId": 260,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/জুমআর-দিনের-আমল",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জুমআর-দিনের-আমল.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জুমআর-দিনের-আমল.html"
-        },
-        {
-            "id": 279,
-            "translationId": 279,
-            "language": "bn",
-            "slug": "রমজান-মাসের-প্রস্তুতি",
-            "title": "রমজান মাসের প্রস্তুতি কেমন হবে?",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:41 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/2d616ee3-a349-48f5-8bd0-087f4b533c0e.jpg",
-                "alt": "",
-                "width": 2000,
-                "height": 1342
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-02-10T02:33:05+00:00",
-            "updatedAt": "2026-11-19T08:09:16+00:00",
-            "readingTimeMinutes": 10,
-            "contentHash": "6a48fbd1c670dc301694b08aaf3e41a976a7c2af6b35b960251229a8c1f569d9",
-            "url": "https://muslimsday.com/bn/blog/রমজান-মাসের-প্রস্তুতি",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রমজান-মাসের-প্রস্তুতি.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রমজান-মাসের-প্রস্তুতি.html"
         }
     ]
 }

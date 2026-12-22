@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 19,
+            "translationId": 19,
+            "language": "bn",
+            "slug": "যাকাতের-কয়েকটি-আধুনিক-ম",
+            "title": "যাকাতের কয়েকটি আধুনিক মাসআলা",
+            "excerpt": "শেয়ার মার্কেটের যাকাত যারা শুধুমাত্র ব্যবসায়িক পণ্য হিসেবে শেয়ারের লেনদেন করেন, তারা যাকাত আদায় করবেন শেয়ারের মার্কেট ভ্যালু অনুযায়ী। তাদের যাকাতের বছর যেদিন পূর্ণ হবে, সেদিন শেয়ারবাজারে ওই শেয়ারের যে মূল্য থাকবে, সেই মূল্য হিসাব করেই যাকাত দিতে হবে। আর যারা কোম্পানির ডিভিডেন্ট (লভ্যাংশ) পাও",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e1be7445-fd71-4c32-8e4c-27e17beb0a5a.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 360
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-03-08T17:06:05+00:00",
+            "updatedAt": "2026-11-19T08:09:20+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "2d76eccdc4e3ade0c6a751162b4069dc5644ec73b76c2420c4340f5aafc1decf",
+            "url": "https://muslimsday.com/bn/blog/যাকাতের-কয়েকটি-আধুনিক-ম",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যাকাতের-কয়েকটি-আধুনিক-ম.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যাকাতের-কয়েকটি-আধুনিক-ম.html"
+        },
+        {
             "id": 20,
             "translationId": 20,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/ঘুম-পানি-পাত্র-হাত-ডুবানো",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঘুম-পানি-পাত্র-হাত-ডুবানো.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঘুম-পানি-পাত্র-হাত-ডুবানো.html"
-        },
-        {
-            "id": 39,
-            "translationId": 39,
-            "language": "bn",
-            "slug": "শীয়াদের-ভ্রান্ত-মতবাদ",
-            "title": "শীয়া মতবাদঃ বিবাদ বনাম ভ্রষ্টতা – বই রিভিউ",
-            "excerpt": "Post Updated at 9 Aug, 2025 – 7:50 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/463ac76b-d747-4618-b673-f34e24177f08.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 531
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-09T01:49:26+00:00",
-            "updatedAt": "2026-11-19T08:09:19+00:00",
-            "readingTimeMinutes": 7,
-            "contentHash": "61f3be7d16858e019d2e7d13f2c0ab37fa69ee86624a522e30c281b20e52b02e",
-            "url": "https://muslimsday.com/bn/blog/শীয়াদের-ভ্রান্ত-মতবাদ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শীয়াদের-ভ্রান্ত-মতবাদ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শীয়াদের-ভ্রান্ত-মতবাদ.html"
         }
     ]
 }

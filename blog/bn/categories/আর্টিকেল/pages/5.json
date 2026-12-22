@@ -1,0 +1,37 @@
+{
+    "category": "আর্টিকেল",
+    "page": 5,
+    "totalPages": 5,
+    "items": [
+        {
+            "id": 279,
+            "translationId": 279,
+            "language": "bn",
+            "slug": "রমজান-মাসের-প্রস্তুতি",
+            "title": "রমজান মাসের প্রস্তুতি কেমন হবে?",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:41 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/2d616ee3-a349-48f5-8bd0-087f4b533c0e.jpg",
+                "alt": "",
+                "width": 2000,
+                "height": 1342
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-02-10T02:33:05+00:00",
+            "updatedAt": "2026-11-19T08:09:16+00:00",
+            "readingTimeMinutes": 10,
+            "contentHash": "6a48fbd1c670dc301694b08aaf3e41a976a7c2af6b35b960251229a8c1f569d9",
+            "url": "https://muslimsday.com/bn/blog/রমজান-মাসের-প্রস্তুতি",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রমজান-মাসের-প্রস্তুতি.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রমজান-মাসের-প্রস্তুতি.html"
+        }
+    ]
+}

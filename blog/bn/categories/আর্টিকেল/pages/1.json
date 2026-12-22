@@ -1,8 +1,38 @@
 {
     "category": "আর্টিকেল",
     "page": 1,
-    "totalPages": 4,
+    "totalPages": 5,
     "items": [
+        {
+            "id": 379,
+            "translationId": 379,
+            "language": "bn",
+            "slug": "namajer-somoysuchi-kivabe-toiri-hoy",
+            "title": "নামাজের সময়সূচি কীভাবে তৈরি হয়",
+            "excerpt": "দেয়ালে ঝোলানো ক্যালেন্ডারে বা মসজিদের নোটিশ বোর্ডে আমরা প্রতিদিন নামাজের সময়সূচি দেখি। কিন্তু ফজর থেকে ইশা পর্যন্ত প্রতিটি ওয়াক্তের সময় কে ঠিক করে, আর প্রতি…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5c3308c9-12ef-4b2c-ab4a-98636f5308f6.webp",
+                "alt": "পিতলের লণ্ঠনের পাশে নামাজের সময়সূচির খালি ছক",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-21T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:28:15+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "708305de6972e1e32d4c3a2287e1a15aac9491e9adac08b4b8f7b394128ea1e5",
+            "url": "https://muslimsday.com/bn/blog/namajer-somoysuchi-kivabe-toiri-hoy",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/namajer-somoysuchi-kivabe-toiri-hoy.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/namajer-somoysuchi-kivabe-toiri-hoy.html"
+        },
         {
             "id": 33,
             "translationId": 33,
@@ -572,36 +602,6 @@
             "url": "https://muslimsday.com/bn/blog/how-to-respond-to-gaza-genocide-2",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/how-to-respond-to-gaza-genocide-2.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/how-to-respond-to-gaza-genocide-2.html"
-        },
-        {
-            "id": 103,
-            "translationId": 103,
-            "language": "bn",
-            "slug": "how-to-respond-to-gaza-genocide",
-            "title": "গাজায় গণহত্যার প্রেক্ষিতে আমাদের করণীয় (১)",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:55 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/15f22f5a-4cb5-44b6-8cf5-5e30b8c9b7b5.jpg",
-                "alt": "",
-                "width": 728,
-                "height": 455
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-04-11T16:09:15+00:00",
-            "updatedAt": "2026-11-19T08:09:16+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "063286e7c91e448a462e4bec5163cccca7ceae8654067115e47de3773c72f2f0",
-            "url": "https://muslimsday.com/bn/blog/how-to-respond-to-gaza-genocide",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/how-to-respond-to-gaza-genocide.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/how-to-respond-to-gaza-genocide.html"
         }
     ]
 }

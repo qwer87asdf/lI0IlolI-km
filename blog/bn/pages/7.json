@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 119,
+            "translationId": 119,
+            "language": "bn",
+            "slug": "কাযা-নামাযের-পরিচয়-ও-বিধ",
+            "title": "কাযা নামাযের পরিচয় ও বিধান ",
+            "excerpt": "Post Updated at 30 Jan, 2025 – 11:15 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 547
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-01-30T05:15:44+00:00",
+            "updatedAt": "2026-11-19T08:09:18+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "18084085a04fc55e0b75836f52a3b476b85893f13ff0dc9713e6d5e15ee72e5c",
+            "url": "https://muslimsday.com/bn/blog/কাযা-নামাযের-পরিচয়-ও-বিধ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কাযা-নামাযের-পরিচয়-ও-বিধ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কাযা-নামাযের-পরিচয়-ও-বিধ.html"
+        },
+        {
             "id": 120,
             "translationId": 120,
             "language": "bn",
@@ -583,36 +613,6 @@
             "url": "https://muslimsday.com/bn/blog/আকস্মিক-বন্যায়-সহযোগিতা",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আকস্মিক-বন্যায়-সহযোগিতা.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আকস্মিক-বন্যায়-সহযোগিতা.html"
-        },
-        {
-            "id": 139,
-            "translationId": 139,
-            "language": "bn",
-            "slug": "নফল-নামাযের-ফযিলত",
-            "title": "নফল নামাযের ফযিলত",
-            "excerpt": "Post Updated at 26 Aug, 2024 – 7:55 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 547
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-08-22T03:17:52+00:00",
-            "updatedAt": "2026-11-19T08:09:19+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "bd4cf6482727ac3ccbabd2c21c97b1540df7cb6a59bd9fbdbc6b09f9718c7fad",
-            "url": "https://muslimsday.com/bn/blog/নফল-নামাযের-ফযিলত",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নফল-নামাযের-ফযিলত.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নফল-নামাযের-ফযিলত.html"
         }
     ]
 }

@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 139,
+            "translationId": 139,
+            "language": "bn",
+            "slug": "নফল-নামাযের-ফযিলত",
+            "title": "নফল নামাযের ফযিলত",
+            "excerpt": "Post Updated at 26 Aug, 2024 – 7:55 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 547
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-08-22T03:17:52+00:00",
+            "updatedAt": "2026-11-19T08:09:19+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "bd4cf6482727ac3ccbabd2c21c97b1540df7cb6a59bd9fbdbc6b09f9718c7fad",
+            "url": "https://muslimsday.com/bn/blog/নফল-নামাযের-ফযিলত",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নফল-নামাযের-ফযিলত.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নফল-নামাযের-ফযিলত.html"
+        },
+        {
             "id": 140,
             "translationId": 140,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/নতুন-টাকা-কেনা-বেচা-রিবা",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নতুন-টাকা-কেনা-বেচা-রিবা.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নতুন-টাকা-কেনা-বেচা-রিবা.html"
-        },
-        {
-            "id": 159,
-            "translationId": 159,
-            "language": "bn",
-            "slug": "তারাবীর-নামায-২০-রাকাত",
-            "title": "তারাবীর নামায বিশ রাকাত",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 547
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-03-26T21:37:09+00:00",
-            "updatedAt": "2026-11-19T08:09:20+00:00",
-            "readingTimeMinutes": 15,
-            "contentHash": "ebc24810a9c83b99ffb0a8946870e0a7c3c73d6dec77d6024ffd43113a4424b6",
-            "url": "https://muslimsday.com/bn/blog/তারাবীর-নামায-২০-রাকাত",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তারাবীর-নামায-২০-রাকাত.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তারাবীর-নামায-২০-রাকাত.html"
         }
     ]
 }

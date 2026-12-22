@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 39,
+            "translationId": 39,
+            "language": "bn",
+            "slug": "শীয়াদের-ভ্রান্ত-মতবাদ",
+            "title": "শীয়া মতবাদঃ বিবাদ বনাম ভ্রষ্টতা – বই রিভিউ",
+            "excerpt": "Post Updated at 9 Aug, 2025 – 7:50 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/463ac76b-d747-4618-b673-f34e24177f08.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 531
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-09T01:49:26+00:00",
+            "updatedAt": "2026-11-19T08:09:19+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "61f3be7d16858e019d2e7d13f2c0ab37fa69ee86624a522e30c281b20e52b02e",
+            "url": "https://muslimsday.com/bn/blog/শীয়াদের-ভ্রান্ত-মতবাদ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শীয়াদের-ভ্রান্ত-মতবাদ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শীয়াদের-ভ্রান্ত-মতবাদ.html"
+        },
+        {
             "id": 40,
             "translationId": 40,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/ফাতেমার-ঘরে-জান্নাতি-খাব",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ফাতেমার-ঘরে-জান্নাতি-খাব.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ফাতেমার-ঘরে-জান্নাতি-খাব.html"
-        },
-        {
-            "id": 59,
-            "translationId": 59,
-            "language": "bn",
-            "slug": "আবু-জেহেলের-গর্ত-খোঁড়া",
-            "title": "আবু জেহেলের গর্ত খোঁড়ার একটি ভিত্তিহীন কিচ্ছা",
-            "excerpt": "Post Updated at 7 Aug, 2025 – 1:17 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/88515718-947b-4388-91f8-468eb3a8ebd6.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 533
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-07T07:09:36+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "38b18e7ccc7093f08e85382cd2c77e4deb63f75fa50ba8a83fae5260221fabab",
-            "url": "https://muslimsday.com/bn/blog/আবু-জেহেলের-গর্ত-খোঁড়া",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আবু-জেহেলের-গর্ত-খোঁড়া.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আবু-জেহেলের-গর্ত-খোঁড়া.html"
         }
     ]
 }

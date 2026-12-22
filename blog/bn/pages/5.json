@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 79,
+            "translationId": 79,
+            "language": "bn",
+            "slug": "স্বামীর-পায়ের-নিচে-বেহে",
+            "title": "স্বামীর পায়ের নিচে স্ত্রীর বেহেশত – একটি জাল কথা",
+            "excerpt": "Post Updated at 6 Aug, 2025 – 7:29 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/15c680d7-f899-4e9a-a72a-aa14ed8e3cb5.jpg",
+                "alt": "",
+                "width": 1200,
+                "height": 800
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-06T13:29:02+00:00",
+            "updatedAt": "2026-11-17T04:02:19+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "35ad7f40aeaee2623b5ade70cacecb013bf0d6650b656f54966c15e0d96026e3",
+            "url": "https://muslimsday.com/bn/blog/স্বামীর-পায়ের-নিচে-বেহে",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/স্বামীর-পায়ের-নিচে-বেহে.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/স্বামীর-পায়ের-নিচে-বেহে.html"
+        },
+        {
             "id": 80,
             "translationId": 80,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/নিয়ত-ছাড়া-ইহরাম-কাপড়",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নিয়ত-ছাড়া-ইহরাম-কাপড়.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নিয়ত-ছাড়া-ইহরাম-কাপড়.html"
-        },
-        {
-            "id": 99,
-            "translationId": 99,
-            "language": "bn",
-            "slug": "হজ-নারী-পুরুষের-পার্থক্য-2",
-            "title": "হজের বিধিবিধানে নারী-পুরুষের পার্থক্য",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:55 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1d054c15-000e-477a-9737-e571d670790e.jpg",
-                "alt": "",
-                "width": 1280,
-                "height": 720
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-05-19T07:03:38+00:00",
-            "updatedAt": "2026-11-19T08:09:20+00:00",
-            "readingTimeMinutes": 7,
-            "contentHash": "bd471aa356a043187b8f2b83d84fb5bb09128f64dc0cf7b2776da4b22e416958",
-            "url": "https://muslimsday.com/bn/blog/হজ-নারী-পুরুষের-পার্থক্য-2",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজ-নারী-পুরুষের-পার্থক্য-2.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজ-নারী-পুরুষের-পার্থক্য-2.html"
         }
     ]
 }

@@ -3,6 +3,42 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 239,
+            "translationId": 239,
+            "language": "bn",
+            "slug": "রোজা-সংক্রান্ত-ভুল-ধারনা",
+            "title": "রোজা-রমজান সংক্রান্ত কয়েকটি সাধারণ ভুল",
+            "excerpt": "Post Updated at 16 Mar, 2026 – 12:11 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/bf4e13b7-3426-4642-b488-0c80a5046b85.jpg",
+                "alt": "",
+                "width": 1200,
+                "height": 805
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": false
+                },
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-03-18T06:34:02+00:00",
+            "updatedAt": "2026-11-19T08:09:18+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "cabc3eba226aa55243c7a49231075194c2c4f8a6baa0be36ffa7ea22e41d8a81",
+            "url": "https://muslimsday.com/bn/blog/রোজা-সংক্রান্ত-ভুল-ধারনা",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজা-সংক্রান্ত-ভুল-ধারনা.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজা-সংক্রান্ত-ভুল-ধারনা.html"
+        },
+        {
             "id": 240,
             "translationId": 240,
             "language": "bn",
@@ -571,36 +607,6 @@
             "url": "https://muslimsday.com/bn/blog/islamic-foundation-calendar-time",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/islamic-foundation-calendar-time.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/islamic-foundation-calendar-time.html"
-        },
-        {
-            "id": 259,
-            "translationId": 259,
-            "language": "bn",
-            "slug": "আজান-রিংটোন-নিষেধ",
-            "title": "মুসলিমস ডে অ্যাপে নামাজের অ্যালার্মে আজান প্লে হয় না কেন?",
-            "excerpt": "Post Updated at 28 Oct, 2025 – 8:24 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 8,
-                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
-                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-03-01T15:36:06+00:00",
-            "updatedAt": "2026-11-17T04:05:37+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "70f2ad7070265db0d4b82b6a42202375f016e4fd283efd284a3085e797ee67c3",
-            "url": "https://muslimsday.com/bn/blog/আজান-রিংটোন-নিষেধ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আজান-রিংটোন-নিষেধ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আজান-রিংটোন-নিষেধ.html"
         }
     ]
 }

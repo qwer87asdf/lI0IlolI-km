@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 199,
+            "translationId": 199,
+            "language": "bn",
+            "slug": "মুহাররম-মাস-ফজিলত-ও-আমল",
+            "title": "মুহাররম মাস : ফজিলত ও আমল",
+            "excerpt": "Post Updated at 6 Jul, 2026 – 12:50 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/88868996-a9e5-4b07-8988-2c4591fefcb9.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 450
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-07-13T10:10:12+00:00",
+            "updatedAt": "2026-11-19T08:09:18+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "6767c3c7a0c802fa68864fc0b32dd981bc018910e820bba2a49635dd848407f7",
+            "url": "https://muslimsday.com/bn/blog/মুহাররম-মাস-ফজিলত-ও-আমল",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মুহাররম-মাস-ফজিলত-ও-আমল.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মুহাররম-মাস-ফজিলত-ও-আমল.html"
+        },
+        {
             "id": 200,
             "translationId": 200,
             "language": "bn",
@@ -583,36 +613,6 @@
             "url": "https://muslimsday.com/bn/blog/কবুল-হজ-কয়েকটি-লক্ষণীয়",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কবুল-হজ-কয়েকটি-লক্ষণীয়.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কবুল-হজ-কয়েকটি-লক্ষণীয়.html"
-        },
-        {
-            "id": 219,
-            "translationId": 219,
-            "language": "bn",
-            "slug": "ওমরা-আদায়ের-পদ্ধতি",
-            "title": "ওমরা আদায়ের ধারাবাহিক পদ্ধতি",
-            "excerpt": "Post Updated at 27 May, 2026 – 4:01 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1d054c15-000e-477a-9737-e571d670790e.jpg",
-                "alt": "",
-                "width": 1280,
-                "height": 720
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-05-04T16:48:36+00:00",
-            "updatedAt": "2026-11-19T08:09:19+00:00",
-            "readingTimeMinutes": 12,
-            "contentHash": "2213c9a75e294004c0683a042b9ca1a4b6a48f8abf162abd37054ae1ade9096e",
-            "url": "https://muslimsday.com/bn/blog/ওমরা-আদায়ের-পদ্ধতি",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওমরা-আদায়ের-পদ্ধতি.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওমরা-আদায়ের-পদ্ধতি.html"
         }
     ]
 }
