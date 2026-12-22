@@ -3,6 +3,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 344,
+            "translationId": 344,
+            "language": "en",
+            "slug": "what-is-suhoor-sehri",
+            "title": "What Is Suhoor (Sehri)? Meaning, Sunnah and Timing",
+            "excerpt": "Suhoor is the meal Muslims eat before dawn, just before the fast begins. In many parts of South Asia the same meal is called sehri. If you are asking what is su…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/fb5344c2-0f8a-49ea-9a8d-d510a0186676.webp",
+                "alt": "Plate of dates and a glass of water on a table before dawn",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-07T03:00:00+00:00",
+            "updatedAt": "2026-12-22T04:23:15+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "8aac1fc7be21b27f601dfd412c9f3658b297c5031bdbbd22104db9bd4345008d",
+            "url": "https://muslimsday.com/blog/what-is-suhoor-sehri",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-suhoor-sehri.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-suhoor-sehri.html"
+        },
+        {
             "id": 343,
             "translationId": 343,
             "language": "en",
