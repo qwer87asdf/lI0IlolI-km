@@ -4,6 +4,186 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 412,
+            "translationId": 412,
+            "language": "en",
+            "slug": "choosing-auspicious-wedding-day-islam",
+            "title": "Choosing an Auspicious Wedding Day: What Islam Teaches",
+            "excerpt": "Someone was seen searching for an almanac. When asked why, he said a wedding date had to be fixed, and he would pick an auspicious day and date from the almanac…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/a2ab9c8e-7b80-4e22-a569-f246826f8dc4.webp",
+                "alt": "Empty open notebook and a pen beside a small lantern",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-29T06:09:00+00:00",
+            "updatedAt": "2026-12-23T05:17:00+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "ce117498d6eb553bed19167d90c2a649008389c74f35ec5d3085954d2db34748",
+            "url": "https://muslimsday.com/blog/choosing-auspicious-wedding-day-islam",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/choosing-auspicious-wedding-day-islam.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/choosing-auspicious-wedding-day-islam.html"
+        },
+        {
+            "id": 411,
+            "translationId": 411,
+            "language": "en",
+            "slug": "dog-touching-clothes-najis",
+            "title": "Does a Dog Touching Your Clothes Make Them Impure?",
+            "excerpt": "Many people think a dog's body is impure, so if their body or clothes touch a dog, they become impure. This is a mistaken idea. A dog's saliva is impure, but a…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/fdf90792-2e60-41e3-8e9a-cf912180d336.webp",
+                "alt": "Folded clothes on a garden bench in soft light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-26T15:58:00+00:00",
+            "updatedAt": "2026-12-23T05:16:59+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "a4fdfb93a902e28c800a41c203a4cf91fae72d86ba0831cd64cc0a50ada1b907",
+            "url": "https://muslimsday.com/blog/dog-touching-clothes-najis",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/dog-touching-clothes-najis.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/dog-touching-clothes-najis.html"
+        },
+        {
+            "id": 410,
+            "translationId": 410,
+            "language": "en",
+            "slug": "impurity-on-clothes-wash-only-corner",
+            "title": "Impurity on Clothes: Is It Enough to Wash Just One Corner?",
+            "excerpt": "Some people think that when impurity or a splash of impurity lands on a piece of clothing, washing one corner of the cloth makes the whole garment clean. That i…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/afe66eda-0fa7-4268-b46a-b9de97a621e0.webp",
+                "alt": "Folded white shirt beside a basin of clean water",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-24T14:45:00+00:00",
+            "updatedAt": "2026-12-23T05:16:57+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "aae3a231cfdcb08c8376ac6babeb86b7e125bbc33b76a5a7d0e5f07cd9bffc72",
+            "url": "https://muslimsday.com/blog/impurity-on-clothes-wash-only-corner",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/impurity-on-clothes-wash-only-corner.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/impurity-on-clothes-wash-only-corner.html"
+        },
+        {
+            "id": 409,
+            "translationId": 409,
+            "language": "en",
+            "slug": "is-animal-slaughtered-by-a-woman-halal",
+            "title": "Is an Animal Slaughtered by a Woman Halal?",
+            "excerpt": "Some people think that if a woman slaughters a chicken or another animal, it is not halal to eat. This is a misconception. An animal slaughtered by a woman in t…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/d391c916-cebf-4cbe-a069-449374b1b7fd.webp",
+                "alt": "Kitchen counter with a basket of eggs and herbs in morning light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-23T15:20:00+00:00",
+            "updatedAt": "2026-12-23T05:16:56+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "58d9119c9520cc1afce501980d286a69fea75457c49806e8c582ce343af3e45e",
+            "url": "https://muslimsday.com/blog/is-animal-slaughtered-by-a-woman-halal",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/is-animal-slaughtered-by-a-woman-halal.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/is-animal-slaughtered-by-a-woman-halal.html"
+        },
+        {
+            "id": 408,
+            "translationId": 408,
+            "language": "en",
+            "slug": "aqiqah-meat-can-parents-eat-it",
+            "title": "Can Parents Eat the Aqiqah Meat of Their Own Child?",
+            "excerpt": "Some people believe that the parents of a newborn cannot eat the aqiqah meat. According to this idea, all of it must be given away to the neighbours and to poor…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/850b9d81-e1da-46cb-aca6-372377b12f0e.webp",
+                "alt": "Plates of shared food on a wooden table in warm light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-22T11:09:00+00:00",
+            "updatedAt": "2026-12-23T05:16:55+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "25157169e3e5f232b7d751c844cc505ea0e159e5c3e3e18675296be27949ada8",
+            "url": "https://muslimsday.com/blog/aqiqah-meat-can-parents-eat-it",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/aqiqah-meat-can-parents-eat-it.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/aqiqah-meat-can-parents-eat-it.html"
+        },
+        {
+            "id": 407,
+            "translationId": 407,
+            "language": "en",
+            "slug": "groom-father-seeing-bride-before-marriage",
+            "title": "Should the Groom's Father Also See the Bride Before the Wedding?",
+            "excerpt": "In many families, when the groom's side goes to see a prospective bride, the groom's father looks at her too. The thinking is that there is no harm in a father…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5ee6f59a-ea5f-4eec-8c2b-e842d69ee5be.webp",
+                "alt": "Closed wooden door beside a lantern in soft light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-20T15:36:00+00:00",
+            "updatedAt": "2026-12-23T05:16:53+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "00ccbc49a7269bb0f7bf5722a4d4d6babd9b3842e0d10eb2529680f2b89043b5",
+            "url": "https://muslimsday.com/blog/groom-father-seeing-bride-before-marriage",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/groom-father-seeing-bride-before-marriage.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/groom-father-seeing-bride-before-marriage.html"
+        },
+        {
             "id": 406,
             "translationId": 406,
             "language": "en",

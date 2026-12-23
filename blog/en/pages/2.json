@@ -63,6 +63,66 @@
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/laylat-al-qadr-2027.html"
         },
         {
+            "id": 412,
+            "translationId": 412,
+            "language": "en",
+            "slug": "choosing-auspicious-wedding-day-islam",
+            "title": "Choosing an Auspicious Wedding Day: What Islam Teaches",
+            "excerpt": "Someone was seen searching for an almanac. When asked why, he said a wedding date had to be fixed, and he would pick an auspicious day and date from the almanac…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/a2ab9c8e-7b80-4e22-a569-f246826f8dc4.webp",
+                "alt": "Empty open notebook and a pen beside a small lantern",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-29T06:09:00+00:00",
+            "updatedAt": "2026-12-23T05:17:00+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "ce117498d6eb553bed19167d90c2a649008389c74f35ec5d3085954d2db34748",
+            "url": "https://muslimsday.com/blog/choosing-auspicious-wedding-day-islam",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/choosing-auspicious-wedding-day-islam.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/choosing-auspicious-wedding-day-islam.html"
+        },
+        {
+            "id": 411,
+            "translationId": 411,
+            "language": "en",
+            "slug": "dog-touching-clothes-najis",
+            "title": "Does a Dog Touching Your Clothes Make Them Impure?",
+            "excerpt": "Many people think a dog's body is impure, so if their body or clothes touch a dog, they become impure. This is a mistaken idea. A dog's saliva is impure, but a…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/fdf90792-2e60-41e3-8e9a-cf912180d336.webp",
+                "alt": "Folded clothes on a garden bench in soft light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-26T15:58:00+00:00",
+            "updatedAt": "2026-12-23T05:16:59+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "a4fdfb93a902e28c800a41c203a4cf91fae72d86ba0831cd64cc0a50ada1b907",
+            "url": "https://muslimsday.com/blog/dog-touching-clothes-najis",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/dog-touching-clothes-najis.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/dog-touching-clothes-najis.html"
+        },
+        {
             "id": 286,
             "translationId": 286,
             "language": "en",
@@ -121,6 +181,126 @@
             "url": "https://muslimsday.com/blog/when-is-ramadan-2027",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-is-ramadan-2027.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-is-ramadan-2027.html"
+        },
+        {
+            "id": 410,
+            "translationId": 410,
+            "language": "en",
+            "slug": "impurity-on-clothes-wash-only-corner",
+            "title": "Impurity on Clothes: Is It Enough to Wash Just One Corner?",
+            "excerpt": "Some people think that when impurity or a splash of impurity lands on a piece of clothing, washing one corner of the cloth makes the whole garment clean. That i…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/afe66eda-0fa7-4268-b46a-b9de97a621e0.webp",
+                "alt": "Folded white shirt beside a basin of clean water",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-24T14:45:00+00:00",
+            "updatedAt": "2026-12-23T05:16:57+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "aae3a231cfdcb08c8376ac6babeb86b7e125bbc33b76a5a7d0e5f07cd9bffc72",
+            "url": "https://muslimsday.com/blog/impurity-on-clothes-wash-only-corner",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/impurity-on-clothes-wash-only-corner.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/impurity-on-clothes-wash-only-corner.html"
+        },
+        {
+            "id": 409,
+            "translationId": 409,
+            "language": "en",
+            "slug": "is-animal-slaughtered-by-a-woman-halal",
+            "title": "Is an Animal Slaughtered by a Woman Halal?",
+            "excerpt": "Some people think that if a woman slaughters a chicken or another animal, it is not halal to eat. This is a misconception. An animal slaughtered by a woman in t…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/d391c916-cebf-4cbe-a069-449374b1b7fd.webp",
+                "alt": "Kitchen counter with a basket of eggs and herbs in morning light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-23T15:20:00+00:00",
+            "updatedAt": "2026-12-23T05:16:56+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "58d9119c9520cc1afce501980d286a69fea75457c49806e8c582ce343af3e45e",
+            "url": "https://muslimsday.com/blog/is-animal-slaughtered-by-a-woman-halal",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/is-animal-slaughtered-by-a-woman-halal.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/is-animal-slaughtered-by-a-woman-halal.html"
+        },
+        {
+            "id": 408,
+            "translationId": 408,
+            "language": "en",
+            "slug": "aqiqah-meat-can-parents-eat-it",
+            "title": "Can Parents Eat the Aqiqah Meat of Their Own Child?",
+            "excerpt": "Some people believe that the parents of a newborn cannot eat the aqiqah meat. According to this idea, all of it must be given away to the neighbours and to poor…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/850b9d81-e1da-46cb-aca6-372377b12f0e.webp",
+                "alt": "Plates of shared food on a wooden table in warm light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-22T11:09:00+00:00",
+            "updatedAt": "2026-12-23T05:16:55+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "25157169e3e5f232b7d751c844cc505ea0e159e5c3e3e18675296be27949ada8",
+            "url": "https://muslimsday.com/blog/aqiqah-meat-can-parents-eat-it",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/aqiqah-meat-can-parents-eat-it.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/aqiqah-meat-can-parents-eat-it.html"
+        },
+        {
+            "id": 407,
+            "translationId": 407,
+            "language": "en",
+            "slug": "groom-father-seeing-bride-before-marriage",
+            "title": "Should the Groom's Father Also See the Bride Before the Wedding?",
+            "excerpt": "In many families, when the groom's side goes to see a prospective bride, the groom's father looks at her too. The thinking is that there is no harm in a father…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5ee6f59a-ea5f-4eec-8c2b-e842d69ee5be.webp",
+                "alt": "Closed wooden door beside a lantern in soft light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-20T15:36:00+00:00",
+            "updatedAt": "2026-12-23T05:16:53+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "00ccbc49a7269bb0f7bf5722a4d4d6babd9b3842e0d10eb2529680f2b89043b5",
+            "url": "https://muslimsday.com/blog/groom-father-seeing-bride-before-marriage",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/groom-father-seeing-bride-before-marriage.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/groom-father-seeing-bride-before-marriage.html"
         },
         {
             "id": 406,
@@ -421,186 +601,6 @@
             "url": "https://muslimsday.com/blog/abu-jahl-pit-story-baseless",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/abu-jahl-pit-story-baseless.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/abu-jahl-pit-story-baseless.html"
-        },
-        {
-            "id": 397,
-            "translationId": 397,
-            "language": "en",
-            "slug": "fatima-paradise-food-story-fabricated",
-            "title": "The Story of Food From Paradise at Fatima's Home: A Fabricated Tale",
-            "excerpt": "A story about Fatima, may Allah be pleased with her, the daughter of the Prophet, peace be upon him, is well known by word of mouth and appears in various books…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/21989798-b574-404e-b556-ce031b2264af.webp",
-                "alt": "A flat loaf of bread on a cloth beside a lantern",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-09-30T04:37:00+00:00",
-            "updatedAt": "2026-12-23T05:16:38+00:00",
-            "readingTimeMinutes": 6,
-            "contentHash": "d574f7fd0ab31c7be12cbf085f39da343dbd02d5be459762396f67540379b8d1",
-            "url": "https://muslimsday.com/blog/fatima-paradise-food-story-fabricated",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fatima-paradise-food-story-fabricated.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fatima-paradise-food-story-fabricated.html"
-        },
-        {
-            "id": 396,
-            "translationId": 396,
-            "language": "en",
-            "slug": "prophet-ali-date-seeds-story-not-authentic",
-            "title": "The Prophet and Ali Eating Dates With Seeds: Is the Funny Story Authentic?",
-            "excerpt": "A humorous story about the Prophet, peace be upon him, eating dates with his Companions is very well known. Public speakers tell it, and even a well-known natio…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/c087488a-17a5-4703-92f5-15ce9f2dcfec.webp",
-                "alt": "A wooden bowl of dates on a cloth in soft morning light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-09-28T10:38:00+00:00",
-            "updatedAt": "2026-12-23T05:16:37+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "585594136947a5b1dc6fbe594d95c3a14fe290d3d17ba7499f3f24a8d3aa6d0b",
-            "url": "https://muslimsday.com/blog/prophet-ali-date-seeds-story-not-authentic",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/prophet-ali-date-seeds-story-not-authentic.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/prophet-ali-date-seeds-story-not-authentic.html"
-        },
-        {
-            "id": 395,
-            "translationId": 395,
-            "language": "en",
-            "slug": "donation-box-during-jumuah-khutbah",
-            "title": "Passing a Donation Box During the Jumuah Khutbah: Why It Should Be Avoided",
-            "excerpt": "In many mosques, the donation box keeps moving along the rows while the imam is delivering the Friday khutbah. It is a familiar sight, and the intention behind…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/524976c5-a644-4310-bd30-b14df09d3851.webp",
-                "alt": "Empty rows of prayer mats in a quiet mosque with soft light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-09-27T13:49:00+00:00",
-            "updatedAt": "2026-12-23T05:16:35+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "0c861453a29850384b690706a3d7b7e1eb7e93d2c00187f83dc88e4c6eec176e",
-            "url": "https://muslimsday.com/blog/donation-box-during-jumuah-khutbah",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/donation-box-during-jumuah-khutbah.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/donation-box-during-jumuah-khutbah.html"
-        },
-        {
-            "id": 394,
-            "translationId": 394,
-            "language": "en",
-            "slug": "durood-listening-fish-story-fabricated",
-            "title": "The Fish That Listened to Durood: A Fabricated Story",
-            "excerpt": "A book published from a library in Dhaka, called Baro Chander Fazilat, tells a story to explain the virtue of durood (salawat on the Prophet, peace be upon him)…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/013b5959-d4d7-41d9-babc-f7fac9baa769.webp",
-                "alt": "A wooden boat silhouette on a calm river at dusk",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-09-24T02:52:00+00:00",
-            "updatedAt": "2026-12-23T05:16:33+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "f44456f271b60dc14656b4b4e5cb09c9b8e03f7ae0c1595b4acd502e078aed34",
-            "url": "https://muslimsday.com/blog/durood-listening-fish-story-fabricated",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/durood-listening-fish-story-fabricated.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/durood-listening-fish-story-fabricated.html"
-        },
-        {
-            "id": 1,
-            "translationId": 1,
-            "language": "en",
-            "slug": "contributors-impact-on-july-2026",
-            "title": "One Month, 61 Million Reminders: Contributors Impact Throughout the July 2026",
-            "excerpt": "Get the update of contributors impact throughout the month of july 2026. How people from all over the world helped us to reach many muslims and helping us making ummah better everyday.",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/7004bc3b-09dd-4c27-8b57-6ce1f60215c4.png",
-                "alt": "",
-                "width": 1254,
-                "height": 706
-            },
-            "categories": [
-                {
-                    "id": 1,
-                    "slug": "updates",
-                    "name": "Updates",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-08-17T07:47:14+00:00",
-            "updatedAt": "2026-11-17T03:48:11+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "044c60c20e3d10b2b2cbb242e71dbd43914359fdd8889f6353688258b0ec8c79",
-            "url": "https://muslimsday.com/blog/contributors-impact-on-july-2026",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/contributors-impact-on-july-2026.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/contributors-impact-on-july-2026.html"
-        },
-        {
-            "id": 2,
-            "translationId": 2,
-            "language": "en",
-            "slug": "tree-plantation-in-islam",
-            "title": "Tree plantation in Islam",
-            "excerpt": "Explore Tree Plantation in Islam with insights from the Qur'an and Hadith. Discover its spiritual rewards, environmental benefits, and Sadaqah Jariyah.",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/d1c7627f-864d-4a02-a79e-7b59f39572ae.jpg",
-                "alt": "",
-                "width": 700,
-                "height": 400
-            },
-            "categories": [
-                {
-                    "id": 2,
-                    "slug": "education",
-                    "name": "Education",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-08-03T11:25:07+00:00",
-            "updatedAt": "2026-11-17T03:53:13+00:00",
-            "readingTimeMinutes": 10,
-            "contentHash": "53da040b38b803e34182fd71ba3d521c4ace923848567dd9511b5a08a0e76769",
-            "url": "https://muslimsday.com/blog/tree-plantation-in-islam",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/tree-plantation-in-islam.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/tree-plantation-in-islam.html"
         }
     ]
 }
