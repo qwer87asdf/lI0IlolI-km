@@ -1,6 +1,6 @@
 {
     "page": 2,
-    "totalPages": 2,
+    "totalPages": 3,
     "items": [
         {
             "id": 321,
@@ -151,6 +151,156 @@
             "url": "https://muslimsday.com/blog/ramadan-guide-for-beginners",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-guide-for-beginners.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-guide-for-beginners.html"
+        },
+        {
+            "id": 400,
+            "translationId": 400,
+            "language": "en",
+            "slug": "uways-al-qarani-teeth-story-false",
+            "title": "Did Uways al-Qarani Break His Teeth for the Prophet? A False Story Explained",
+            "excerpt": "It is widely said that when Uways al-Qarani, may Allah have mercy on him, heard that a tooth of the Prophet, peace be upon him, was broken at Uhud, he broke all…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/cb2f9737-6c03-4baa-9976-6f464bf27c7e.webp",
+                "alt": "A closed book with a blank cover on a wooden stand beside a lantern",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-09T01:30:00+00:00",
+            "updatedAt": "2026-12-23T05:16:43+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "36c1cf299f7ade5a2e84f8e261df8e31f102b8e72d9057c492f561aa764eb76e",
+            "url": "https://muslimsday.com/blog/uways-al-qarani-teeth-story-false",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/uways-al-qarani-teeth-story-false.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/uways-al-qarani-teeth-story-false.html"
+        },
+        {
+            "id": 399,
+            "translationId": 399,
+            "language": "en",
+            "slug": "ali-six-dirhams-charity-story-false",
+            "title": "Ali's Six Dirhams and the Camel Sold by Angels: A False Story",
+            "excerpt": "A story is well known by word of mouth about Ali, may Allah be pleased with him, giving six dirhams in charity, and about Jibril and Mikail, peace be upon them,…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/c19eba12-d33d-40f4-85cc-833dcb012125.webp",
+                "alt": "A few silver coins held in cupped hands over a cloth",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-08T15:36:00+00:00",
+            "updatedAt": "2026-12-23T05:16:42+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "eaa2adde4347dd4724d10d60c8029aa9b241bb9f7305b8b8f56bdb6952a4bb0f",
+            "url": "https://muslimsday.com/blog/ali-six-dirhams-charity-story-false",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ali-six-dirhams-charity-story-false.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ali-six-dirhams-charity-story-false.html"
+        },
+        {
+            "id": 398,
+            "translationId": 398,
+            "language": "en",
+            "slug": "abu-jahl-pit-story-baseless",
+            "title": "Abu Jahl and the Pit: A Popular Story With No Basis",
+            "excerpt": "One story is told widely by word of mouth. Abu Jahl is said to have dug a pit on the Prophet's path to harm him, and to have fallen into it himself. The Abu Jah…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/4624e756-0576-490b-b8ac-bbbc0b30b8d0.webp",
+                "alt": "A quiet sandy path at dawn with a distant mosque silhouette",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-03T03:50:00+00:00",
+            "updatedAt": "2026-12-23T05:16:40+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "c9dc2ae4cfb3a81425aa70e5c1a3064d0b1ff4790c041e623d9e8a72df3db626",
+            "url": "https://muslimsday.com/blog/abu-jahl-pit-story-baseless",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/abu-jahl-pit-story-baseless.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/abu-jahl-pit-story-baseless.html"
+        },
+        {
+            "id": 397,
+            "translationId": 397,
+            "language": "en",
+            "slug": "fatima-paradise-food-story-fabricated",
+            "title": "The Story of Food From Paradise at Fatima's Home: A Fabricated Tale",
+            "excerpt": "A story about Fatima, may Allah be pleased with her, the daughter of the Prophet, peace be upon him, is well known by word of mouth and appears in various books…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/21989798-b574-404e-b556-ce031b2264af.webp",
+                "alt": "A flat loaf of bread on a cloth beside a lantern",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-09-30T04:37:00+00:00",
+            "updatedAt": "2026-12-23T05:16:38+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "d574f7fd0ab31c7be12cbf085f39da343dbd02d5be459762396f67540379b8d1",
+            "url": "https://muslimsday.com/blog/fatima-paradise-food-story-fabricated",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fatima-paradise-food-story-fabricated.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fatima-paradise-food-story-fabricated.html"
+        },
+        {
+            "id": 396,
+            "translationId": 396,
+            "language": "en",
+            "slug": "prophet-ali-date-seeds-story-not-authentic",
+            "title": "The Prophet and Ali Eating Dates With Seeds: Is the Funny Story Authentic?",
+            "excerpt": "A humorous story about the Prophet, peace be upon him, eating dates with his Companions is very well known. Public speakers tell it, and even a well-known natio…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/c087488a-17a5-4703-92f5-15ce9f2dcfec.webp",
+                "alt": "A wooden bowl of dates on a cloth in soft morning light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-09-28T10:38:00+00:00",
+            "updatedAt": "2026-12-23T05:16:37+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "585594136947a5b1dc6fbe594d95c3a14fe290d3d17ba7499f3f24a8d3aa6d0b",
+            "url": "https://muslimsday.com/blog/prophet-ali-date-seeds-story-not-authentic",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/prophet-ali-date-seeds-story-not-authentic.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/prophet-ali-date-seeds-story-not-authentic.html"
         },
         {
             "id": 395,
@@ -541,54 +691,6 @@
             "url": "https://muslimsday.com/blog/when-was-the-quran-written",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-was-the-quran-written.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-was-the-quran-written.html"
-        },
-        {
-            "id": 9,
-            "translationId": 9,
-            "language": "en",
-            "slug": "istikhara-dua",
-            "title": "Istikhara Dua: When and How to Make the Right Decision in Islam",
-            "excerpt": "Learn he benefits of Istikhara Dua. When and how it does matter most. What are the benefits and step by step guide to perform.",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/6a7c33d1-2fff-4737-9fb6-3e570936c488.png",
-                "alt": "",
-                "width": 1536,
-                "height": 1024
-            },
-            "categories": [
-                {
-                    "id": 2,
-                    "slug": "education",
-                    "name": "Education",
-                    "primary": false
-                },
-                {
-                    "id": 3,
-                    "slug": "masnun-dua",
-                    "name": "Masnun Dua",
-                    "primary": false
-                },
-                {
-                    "id": 4,
-                    "slug": "quranic-education",
-                    "name": "Quranic Education",
-                    "primary": false
-                },
-                {
-                    "id": 71,
-                    "slug": "uncategorized",
-                    "name": "Uncategorized",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-07-23T07:37:57+00:00",
-            "updatedAt": "2026-11-19T08:09:20+00:00",
-            "readingTimeMinutes": 9,
-            "contentHash": "a9e6ee8831c6650193682bb3977b5e9ea73ac4e2b7775bf9046a53c0e0881d75",
-            "url": "https://muslimsday.com/blog/istikhara-dua",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/istikhara-dua.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/istikhara-dua.html"
         }
     ]
 }
