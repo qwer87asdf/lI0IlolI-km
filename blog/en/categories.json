@@ -17,8 +17,8 @@
         "name": "Education",
         "description": null,
         "parent": null,
-        "count": 11,
-        "totalPosts": 11,
+        "count": 12,
+        "totalPosts": 12,
         "totalPages": 1,
         "url": "https://muslimsday.com/blog/category/education",
         "pagesUrlPattern": "https://data.muslimsday.com/appdata/blog/en/categories/education/pages/{page}.json"

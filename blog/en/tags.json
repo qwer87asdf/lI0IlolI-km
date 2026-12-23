@@ -1,5 +1,11 @@
 [
     {
+        "id": 71,
+        "slug": "barakah",
+        "name": "Barakah",
+        "count": 1
+    },
+    {
         "id": 67,
         "slug": "dhikr",
         "name": "Dhikr",
@@ -21,7 +27,7 @@
         "id": 68,
         "slug": "islamic-terms",
         "name": "Islamic terms",
-        "count": 3
+        "count": 4
     },
     {
         "id": 4,

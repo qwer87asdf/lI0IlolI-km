@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 324,
+            "translationId": 324,
+            "language": "en",
+            "slug": "what-is-barakah-meaning",
+            "title": "What Is Barakah? Meaning, Examples and How to Seek It",
+            "excerpt": "You have probably heard someone say \"Allah put barakah in it\" about a small salary that somehow covers the month, or about an afternoon that held more than its…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/58c157d7-00b2-422b-b70b-554e8864a6f2.jpg",
+                "alt": "Hands holding a cup beside a simple breakfast in warm morning light, a reminder of everyday barakah.",
+                "width": 1200,
+                "height": 675
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-23T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:42:42+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "c2052ac309feeec07a342558a387ed87b8605baa6d11258674a2af1184a43011",
+            "url": "https://muslimsday.com/blog/what-is-barakah-meaning",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-barakah-meaning.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-barakah-meaning.html"
+        },
+        {
             "id": 323,
             "translationId": 323,
             "language": "en",

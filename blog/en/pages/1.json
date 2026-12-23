@@ -3,6 +3,36 @@
     "totalPages": 2,
     "items": [
         {
+            "id": 324,
+            "translationId": 324,
+            "language": "en",
+            "slug": "what-is-barakah-meaning",
+            "title": "What Is Barakah? Meaning, Examples and How to Seek It",
+            "excerpt": "You have probably heard someone say \"Allah put barakah in it\" about a small salary that somehow covers the month, or about an afternoon that held more than its…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/58c157d7-00b2-422b-b70b-554e8864a6f2.jpg",
+                "alt": "Hands holding a cup beside a simple breakfast in warm morning light, a reminder of everyday barakah.",
+                "width": 1200,
+                "height": 675
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-23T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:42:42+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "c2052ac309feeec07a342558a387ed87b8605baa6d11258674a2af1184a43011",
+            "url": "https://muslimsday.com/blog/what-is-barakah-meaning",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-barakah-meaning.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-barakah-meaning.html"
+        },
+        {
             "id": 360,
             "translationId": 360,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/what-is-shukr-gratitude-in-islam",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shukr-gratitude-in-islam.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shukr-gratitude-in-islam.html"
-        },
-        {
-            "id": 321,
-            "translationId": 321,
-            "language": "en",
-            "slug": "what-is-dhikr",
-            "title": "What Is Dhikr? Meaning, Types and How to Make It a Daily Habit",
-            "excerpt": "You are waiting in a queue, and your lips move quietly: SubhanAllah, Alhamdulillah, Allahu Akbar. That is dhikr. So what is dhikr in full? It is the remembrance…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/4d9c8267-6978-4750-983f-96c44eac4668.jpg",
-                "alt": "Hands holding prayer beads during dhikr.",
-                "width": 1200,
-                "height": 675
-            },
-            "categories": [
-                {
-                    "id": 2,
-                    "slug": "education",
-                    "name": "Education",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-30T03:00:00+00:00",
-            "updatedAt": "2026-12-22T11:42:43+00:00",
-            "readingTimeMinutes": 6,
-            "contentHash": "d7c8b88388aa06aae927696a5881e8bba8aa84c2af427fa170a53302ccf533ba",
-            "url": "https://muslimsday.com/blog/what-is-dhikr",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dhikr.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dhikr.html"
         }
     ]
 }

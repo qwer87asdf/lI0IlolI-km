@@ -3,6 +3,36 @@
     "totalPages": 2,
     "items": [
         {
+            "id": 321,
+            "translationId": 321,
+            "language": "en",
+            "slug": "what-is-dhikr",
+            "title": "What Is Dhikr? Meaning, Types and How to Make It a Daily Habit",
+            "excerpt": "You are waiting in a queue, and your lips move quietly: SubhanAllah, Alhamdulillah, Allahu Akbar. That is dhikr. So what is dhikr in full? It is the remembrance…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/4d9c8267-6978-4750-983f-96c44eac4668.jpg",
+                "alt": "Hands holding prayer beads during dhikr.",
+                "width": 1200,
+                "height": 675
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-30T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:42:43+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "d7c8b88388aa06aae927696a5881e8bba8aa84c2af427fa170a53302ccf533ba",
+            "url": "https://muslimsday.com/blog/what-is-dhikr",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dhikr.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dhikr.html"
+        },
+        {
             "id": 287,
             "translationId": 287,
             "language": "en",
