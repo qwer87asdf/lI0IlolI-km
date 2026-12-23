@@ -4,6 +4,186 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 406,
+            "translationId": 406,
+            "language": "en",
+            "slug": "does-exposing-knee-break-wudu",
+            "title": "Does Wudu Break if Your Knee Is Exposed?",
+            "excerpt": "Some people say that if the knee shows after wudu, or the clothing rises above the knee, then wudu is broken. The same is said if the knee shows while washing t…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/61c3e030-a3e7-43d3-b7a6-bb3c247fac19.webp",
+                "alt": "Water jug and basin prepared for wudu",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-19T03:02:00+00:00",
+            "updatedAt": "2026-12-23T05:16:52+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "b093db9642a5989b497a92beb3921f295163dd7dff90a18315e815215b6774ee",
+            "url": "https://muslimsday.com/blog/does-exposing-knee-break-wudu",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/does-exposing-knee-break-wudu.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/does-exposing-knee-break-wudu.html"
+        },
+        {
+            "id": 405,
+            "translationId": 405,
+            "language": "en",
+            "slug": "wearing-gold-on-feet-permissible",
+            "title": "Is Wearing Gold Jewellery on the Feet Permissible in Islam?",
+            "excerpt": "Some Muslims say it is not permissible to wear a gold anklet or other gold jewellery on the feet, and some even believe it is haram. Is that true? No. The Islam…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/b6cfa976-8fc6-455f-83cd-51cba1f9369c.webp",
+                "alt": "A simple gold anklet on a folded cloth",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-18T12:16:00+00:00",
+            "updatedAt": "2026-12-23T05:16:50+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "22bd93af814b318d0cbc59e94b62ff2860aba07464c4f920f1facb19b6426389",
+            "url": "https://muslimsday.com/blog/wearing-gold-on-feet-permissible",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/wearing-gold-on-feet-permissible.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/wearing-gold-on-feet-permissible.html"
+        },
+        {
+            "id": 404,
+            "translationId": 404,
+            "language": "en",
+            "slug": "henna-on-feet-permissible",
+            "title": "Is Applying Henna on the Feet Permissible?",
+            "excerpt": "Some people say that applying henna on the feet is not permissible, or is against etiquette. For women, this is a mistaken idea. Henna on the hands or feet is p…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/3a2c4be2-0dac-4ced-9c29-2bd85695c4c7.webp",
+                "alt": "Henna cone and small bowl on a cloth",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-16T04:46:00+00:00",
+            "updatedAt": "2026-12-23T05:16:49+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "1ae786b512a7ef4a6cbc0d946ef8a4a1c4e7f78c7dadd90adc93d627c6c84056",
+            "url": "https://muslimsday.com/blog/henna-on-feet-permissible",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/henna-on-feet-permissible.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/henna-on-feet-permissible.html"
+        },
+        {
+            "id": 403,
+            "translationId": 403,
+            "language": "en",
+            "slug": "is-cutting-nails-on-friday-sunnah",
+            "title": "Is Cutting Nails on Friday a Sunnah? What Is and Is Not Proven",
+            "excerpt": "Many Muslims treat cutting nails on Friday as a sunnah, and many follow a set order for the fingers and toes. Cutting nails on Friday is not established as a su…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/fd219bf1-8b4f-4a39-8c96-89e90cea91da.webp",
+                "alt": "Small scissors and a folded towel on a clean surface",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-14T02:58:00+00:00",
+            "updatedAt": "2026-12-23T05:16:47+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "38c028f8d292d55458f18058283874e74cfbd8b87b4e31f3fdf9350ef56ea960",
+            "url": "https://muslimsday.com/blog/is-cutting-nails-on-friday-sunnah",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/is-cutting-nails-on-friday-sunnah.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/is-cutting-nails-on-friday-sunnah.html"
+        },
+        {
+            "id": 402,
+            "translationId": 402,
+            "language": "en",
+            "slug": "jibril-age-story-fabricated",
+            "title": "The Story About Jibril's Age and the Star: Fabricated and Baseless",
+            "excerpt": "A story about the age of Jibril, peace be upon him, is sometimes heard in sermons and unreliable books. The Jibril age story is fabricated and baseless, and no…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/f31edaef-feb0-49ea-b172-e9a93b6302e7.webp",
+                "alt": "Night sky with one star above a mosque silhouette",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-11T14:06:00+00:00",
+            "updatedAt": "2026-12-23T05:16:46+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "0ca6b7b00ebaa78e72c5ad5eebac6b5f1efabcffe388de5e7a35425ac2157b90",
+            "url": "https://muslimsday.com/blog/jibril-age-story-fabricated",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/jibril-age-story-fabricated.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/jibril-age-story-fabricated.html"
+        },
+        {
+            "id": 401,
+            "translationId": 401,
+            "language": "en",
+            "slug": "prophet-sweets-story-fabricated",
+            "title": "The Story of the Prophet and the Child Who Ate Too Many Sweets: Is It Authentic?",
+            "excerpt": "Many people have heard a story about the Prophet, peace be upon him, telling a child to stop eating sweets. It is often used to teach a good lesson, but the sto…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/a22c39e9-ebf5-4d3d-b97e-a3e1400d540e.webp",
+                "alt": "Plate of sweets and dates beside an empty notebook in soft light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-10T08:39:00+00:00",
+            "updatedAt": "2026-12-23T05:16:44+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "80c92b7e2af0748812735fc4b36436ec8f3941b39d72637cc0e19e71c6d92973",
+            "url": "https://muslimsday.com/blog/prophet-sweets-story-fabricated",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/prophet-sweets-story-fabricated.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/prophet-sweets-story-fabricated.html"
+        },
+        {
             "id": 400,
             "translationId": 400,
             "language": "en",
