@@ -33,6 +33,36 @@
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dhikr.html"
         },
         {
+            "id": 417,
+            "translationId": 417,
+            "language": "en",
+            "slug": "wifes-paradise-under-husbands-feet-not-a-hadith",
+            "title": "\"A Wife's Paradise Lies Under Her Husband's Feet\": Is It a Hadith?",
+            "excerpt": "A saying common in our society holds that a wife's paradise is under her husband's feet. Neither the Quran nor the hadith contains this sentence. Presenting it…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/61a74090-8d20-41d6-b65e-3f3e6de6dbde.webp",
+                "alt": "Two cups of tea beside a closed mushaf on a wooden stand.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-07T02:57:00+00:00",
+            "updatedAt": "2026-12-23T05:17:09+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "dd85e27f6adb3e14f355939c5f97601c8eb97a87aa6da4cc7692cb4124bd3eb8",
+            "url": "https://muslimsday.com/blog/wifes-paradise-under-husbands-feet-not-a-hadith",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/wifes-paradise-under-husbands-feet-not-a-hadith.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/wifes-paradise-under-husbands-feet-not-a-hadith.html"
+        },
+        {
             "id": 287,
             "translationId": 287,
             "language": "en",
@@ -61,6 +91,126 @@
             "url": "https://muslimsday.com/blog/laylat-al-qadr-2027",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/laylat-al-qadr-2027.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/laylat-al-qadr-2027.html"
+        },
+        {
+            "id": 416,
+            "translationId": 416,
+            "language": "en",
+            "slug": "shab-e-miraj-shoes-throne-fabricated-saying",
+            "title": "Shab-e-Miraj: The Story of the Prophet's Shoes and the Throne Is Fabricated",
+            "excerpt": "Many wrong things are said about the night of Miraj. One popular story claims that the Prophet, peace be upon him, wanted to take off his shoes before entering…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5621540c-0a21-4832-b10d-47d0d483bdd6.webp",
+                "alt": "A closed mushaf on a wooden stand by an arched window at night.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-05T08:58:00+00:00",
+            "updatedAt": "2026-12-23T05:17:07+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "9ecd22db9c5770a6bf8e5d7458088cf991548dc064eae8377ad273dc0cbb3d96",
+            "url": "https://muslimsday.com/blog/shab-e-miraj-shoes-throne-fabricated-saying",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-shoes-throne-fabricated-saying.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-shoes-throne-fabricated-saying.html"
+        },
+        {
+            "id": 415,
+            "translationId": 415,
+            "language": "en",
+            "slug": "washing-plate-and-drinking-water-sunnah",
+            "title": "Is Washing the Plate and Drinking the Water a Sunnah?",
+            "excerpt": "Some people finish a meal, rinse their hand in the plate and drink that water, believing it is a sunnah and a source of reward. The books of hadith and sunnah d…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/ebf9a4df-5adf-4af6-b1ee-739b1051a73f.webp",
+                "alt": "An empty plate and a glass of water on a wooden table in soft light.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-03T04:28:00+00:00",
+            "updatedAt": "2026-12-23T05:17:05+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "8e77bf3f87f24ba01d9e3c615b0d720f532fa5458193abb9b66bec2b034a9030",
+            "url": "https://muslimsday.com/blog/washing-plate-and-drinking-water-sunnah",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/washing-plate-and-drinking-water-sunnah.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/washing-plate-and-drinking-water-sunnah.html"
+        },
+        {
+            "id": 414,
+            "translationId": 414,
+            "language": "en",
+            "slug": "reciting-kalima-aloud-carrying-bier",
+            "title": "Reciting the Kalima Aloud While Carrying the Bier",
+            "excerpt": "In most areas, people recite the kalima aloud while carrying the bier of a deceased person. This is a mistaken practice. The Prophet, peace be upon him, and his…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/70b95139-5717-4a83-ae38-e8b0e1fbf360.webp",
+                "alt": "Quiet graveyard path with plain headstones under a lone tree at sunset",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-01T02:48:00+00:00",
+            "updatedAt": "2026-12-23T05:17:03+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "deb5c6a42b26ba17e0b781e9898eac6ac13e54d0fa81dbc22e2f2dcc80af0900",
+            "url": "https://muslimsday.com/blog/reciting-kalima-aloud-carrying-bier",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/reciting-kalima-aloud-carrying-bier.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/reciting-kalima-aloud-carrying-bier.html"
+        },
+        {
+            "id": 413,
+            "translationId": 413,
+            "language": "en",
+            "slug": "beard-sunnah-or-wajib",
+            "title": "Is Keeping a Beard Sunnah or Wajib?",
+            "excerpt": "Many people treat keeping a beard as an optional sunnah. The position set out here is that this is a mistake: keeping the beard is wajib, and a man has no leewa…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5ed0559d-916a-4e63-b172-b99f2adbbe47.webp",
+                "alt": "Wooden comb and folded towel on a shelf",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-30T05:06:00+00:00",
+            "updatedAt": "2026-12-23T05:17:02+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "c0deb9d62100cfadbe81ba1a51f2bd71a593962ac33ac33c54951ad1cfccee66",
+            "url": "https://muslimsday.com/blog/beard-sunnah-or-wajib",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/beard-sunnah-or-wajib.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/beard-sunnah-or-wajib.html"
         },
         {
             "id": 412,
@@ -451,156 +601,6 @@
             "url": "https://muslimsday.com/blog/is-cutting-nails-on-friday-sunnah",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/is-cutting-nails-on-friday-sunnah.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/is-cutting-nails-on-friday-sunnah.html"
-        },
-        {
-            "id": 402,
-            "translationId": 402,
-            "language": "en",
-            "slug": "jibril-age-story-fabricated",
-            "title": "The Story About Jibril's Age and the Star: Fabricated and Baseless",
-            "excerpt": "A story about the age of Jibril, peace be upon him, is sometimes heard in sermons and unreliable books. The Jibril age story is fabricated and baseless, and no…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/f31edaef-feb0-49ea-b172-e9a93b6302e7.webp",
-                "alt": "Night sky with one star above a mosque silhouette",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-11T14:06:00+00:00",
-            "updatedAt": "2026-12-23T05:16:46+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "0ca6b7b00ebaa78e72c5ad5eebac6b5f1efabcffe388de5e7a35425ac2157b90",
-            "url": "https://muslimsday.com/blog/jibril-age-story-fabricated",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/jibril-age-story-fabricated.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/jibril-age-story-fabricated.html"
-        },
-        {
-            "id": 401,
-            "translationId": 401,
-            "language": "en",
-            "slug": "prophet-sweets-story-fabricated",
-            "title": "The Story of the Prophet and the Child Who Ate Too Many Sweets: Is It Authentic?",
-            "excerpt": "Many people have heard a story about the Prophet, peace be upon him, telling a child to stop eating sweets. It is often used to teach a good lesson, but the sto…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/a22c39e9-ebf5-4d3d-b97e-a3e1400d540e.webp",
-                "alt": "Plate of sweets and dates beside an empty notebook in soft light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-10T08:39:00+00:00",
-            "updatedAt": "2026-12-23T05:16:44+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "80c92b7e2af0748812735fc4b36436ec8f3941b39d72637cc0e19e71c6d92973",
-            "url": "https://muslimsday.com/blog/prophet-sweets-story-fabricated",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/prophet-sweets-story-fabricated.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/prophet-sweets-story-fabricated.html"
-        },
-        {
-            "id": 400,
-            "translationId": 400,
-            "language": "en",
-            "slug": "uways-al-qarani-teeth-story-false",
-            "title": "Did Uways al-Qarani Break His Teeth for the Prophet? A False Story Explained",
-            "excerpt": "It is widely said that when Uways al-Qarani, may Allah have mercy on him, heard that a tooth of the Prophet, peace be upon him, was broken at Uhud, he broke all…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/cb2f9737-6c03-4baa-9976-6f464bf27c7e.webp",
-                "alt": "A closed book with a blank cover on a wooden stand beside a lantern",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-09T01:30:00+00:00",
-            "updatedAt": "2026-12-23T05:16:43+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "36c1cf299f7ade5a2e84f8e261df8e31f102b8e72d9057c492f561aa764eb76e",
-            "url": "https://muslimsday.com/blog/uways-al-qarani-teeth-story-false",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/uways-al-qarani-teeth-story-false.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/uways-al-qarani-teeth-story-false.html"
-        },
-        {
-            "id": 399,
-            "translationId": 399,
-            "language": "en",
-            "slug": "ali-six-dirhams-charity-story-false",
-            "title": "Ali's Six Dirhams and the Camel Sold by Angels: A False Story",
-            "excerpt": "A story is well known by word of mouth about Ali, may Allah be pleased with him, giving six dirhams in charity, and about Jibril and Mikail, peace be upon them,…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/c19eba12-d33d-40f4-85cc-833dcb012125.webp",
-                "alt": "A few silver coins held in cupped hands over a cloth",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-08T15:36:00+00:00",
-            "updatedAt": "2026-12-23T05:16:42+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "eaa2adde4347dd4724d10d60c8029aa9b241bb9f7305b8b8f56bdb6952a4bb0f",
-            "url": "https://muslimsday.com/blog/ali-six-dirhams-charity-story-false",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ali-six-dirhams-charity-story-false.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ali-six-dirhams-charity-story-false.html"
-        },
-        {
-            "id": 398,
-            "translationId": 398,
-            "language": "en",
-            "slug": "abu-jahl-pit-story-baseless",
-            "title": "Abu Jahl and the Pit: A Popular Story With No Basis",
-            "excerpt": "One story is told widely by word of mouth. Abu Jahl is said to have dug a pit on the Prophet's path to harm him, and to have fallen into it himself. The Abu Jah…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/4624e756-0576-490b-b8ac-bbbc0b30b8d0.webp",
-                "alt": "A quiet sandy path at dawn with a distant mosque silhouette",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-03T03:50:00+00:00",
-            "updatedAt": "2026-12-23T05:16:40+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "c9dc2ae4cfb3a81425aa70e5c1a3064d0b1ff4790c041e623d9e8a72df3db626",
-            "url": "https://muslimsday.com/blog/abu-jahl-pit-story-baseless",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/abu-jahl-pit-story-baseless.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/abu-jahl-pit-story-baseless.html"
         }
     ]
 }

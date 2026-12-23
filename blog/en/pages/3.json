@@ -3,6 +3,156 @@
     "totalPages": 3,
     "items": [
         {
+            "id": 402,
+            "translationId": 402,
+            "language": "en",
+            "slug": "jibril-age-story-fabricated",
+            "title": "The Story About Jibril's Age and the Star: Fabricated and Baseless",
+            "excerpt": "A story about the age of Jibril, peace be upon him, is sometimes heard in sermons and unreliable books. The Jibril age story is fabricated and baseless, and no…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/f31edaef-feb0-49ea-b172-e9a93b6302e7.webp",
+                "alt": "Night sky with one star above a mosque silhouette",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-11T14:06:00+00:00",
+            "updatedAt": "2026-12-23T05:16:46+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "0ca6b7b00ebaa78e72c5ad5eebac6b5f1efabcffe388de5e7a35425ac2157b90",
+            "url": "https://muslimsday.com/blog/jibril-age-story-fabricated",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/jibril-age-story-fabricated.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/jibril-age-story-fabricated.html"
+        },
+        {
+            "id": 401,
+            "translationId": 401,
+            "language": "en",
+            "slug": "prophet-sweets-story-fabricated",
+            "title": "The Story of the Prophet and the Child Who Ate Too Many Sweets: Is It Authentic?",
+            "excerpt": "Many people have heard a story about the Prophet, peace be upon him, telling a child to stop eating sweets. It is often used to teach a good lesson, but the sto…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/a22c39e9-ebf5-4d3d-b97e-a3e1400d540e.webp",
+                "alt": "Plate of sweets and dates beside an empty notebook in soft light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-10T08:39:00+00:00",
+            "updatedAt": "2026-12-23T05:16:44+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "80c92b7e2af0748812735fc4b36436ec8f3941b39d72637cc0e19e71c6d92973",
+            "url": "https://muslimsday.com/blog/prophet-sweets-story-fabricated",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/prophet-sweets-story-fabricated.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/prophet-sweets-story-fabricated.html"
+        },
+        {
+            "id": 400,
+            "translationId": 400,
+            "language": "en",
+            "slug": "uways-al-qarani-teeth-story-false",
+            "title": "Did Uways al-Qarani Break His Teeth for the Prophet? A False Story Explained",
+            "excerpt": "It is widely said that when Uways al-Qarani, may Allah have mercy on him, heard that a tooth of the Prophet, peace be upon him, was broken at Uhud, he broke all…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/cb2f9737-6c03-4baa-9976-6f464bf27c7e.webp",
+                "alt": "A closed book with a blank cover on a wooden stand beside a lantern",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-09T01:30:00+00:00",
+            "updatedAt": "2026-12-23T05:16:43+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "36c1cf299f7ade5a2e84f8e261df8e31f102b8e72d9057c492f561aa764eb76e",
+            "url": "https://muslimsday.com/blog/uways-al-qarani-teeth-story-false",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/uways-al-qarani-teeth-story-false.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/uways-al-qarani-teeth-story-false.html"
+        },
+        {
+            "id": 399,
+            "translationId": 399,
+            "language": "en",
+            "slug": "ali-six-dirhams-charity-story-false",
+            "title": "Ali's Six Dirhams and the Camel Sold by Angels: A False Story",
+            "excerpt": "A story is well known by word of mouth about Ali, may Allah be pleased with him, giving six dirhams in charity, and about Jibril and Mikail, peace be upon them,…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/c19eba12-d33d-40f4-85cc-833dcb012125.webp",
+                "alt": "A few silver coins held in cupped hands over a cloth",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-08T15:36:00+00:00",
+            "updatedAt": "2026-12-23T05:16:42+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "eaa2adde4347dd4724d10d60c8029aa9b241bb9f7305b8b8f56bdb6952a4bb0f",
+            "url": "https://muslimsday.com/blog/ali-six-dirhams-charity-story-false",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ali-six-dirhams-charity-story-false.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ali-six-dirhams-charity-story-false.html"
+        },
+        {
+            "id": 398,
+            "translationId": 398,
+            "language": "en",
+            "slug": "abu-jahl-pit-story-baseless",
+            "title": "Abu Jahl and the Pit: A Popular Story With No Basis",
+            "excerpt": "One story is told widely by word of mouth. Abu Jahl is said to have dug a pit on the Prophet's path to harm him, and to have fallen into it himself. The Abu Jah…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/4624e756-0576-490b-b8ac-bbbc0b30b8d0.webp",
+                "alt": "A quiet sandy path at dawn with a distant mosque silhouette",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-03T03:50:00+00:00",
+            "updatedAt": "2026-12-23T05:16:40+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "c9dc2ae4cfb3a81425aa70e5c1a3064d0b1ff4790c041e623d9e8a72df3db626",
+            "url": "https://muslimsday.com/blog/abu-jahl-pit-story-baseless",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/abu-jahl-pit-story-baseless.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/abu-jahl-pit-story-baseless.html"
+        },
+        {
             "id": 397,
             "translationId": 397,
             "language": "en",
