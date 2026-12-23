@@ -3,6 +3,156 @@
     "totalPages": 4,
     "items": [
         {
+            "id": 286,
+            "translationId": 286,
+            "language": "en",
+            "slug": "ramadan-countdown-your-100-day-preparation-plan",
+            "title": "Ramadan Countdown: Your 100-Day Preparation Plan for Spiritual, Physical and Financial Readiness",
+            "excerpt": "Ramadan has a way of arriving before we feel ready. One moment, it seems months away. Suddenly, we are planning groceries, adjusting our sleep schedules, settin…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/52c5a0ca-2353-41b1-a413-e75871655fe6.jpg",
+                "alt": "",
+                "width": 1075,
+                "height": 716
+            },
+            "categories": [
+                {
+                    "id": 69,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-25T09:08:00+00:00",
+            "updatedAt": "2026-11-19T07:09:03+00:00",
+            "readingTimeMinutes": 12,
+            "contentHash": "7eff36558eb53a733acde7f55218447a904e65b9bd2c7a5b363a22a9d34d91bd",
+            "url": "https://muslimsday.com/blog/ramadan-countdown-your-100-day-preparation-plan",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-countdown-your-100-day-preparation-plan.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-countdown-your-100-day-preparation-plan.html"
+        },
+        {
+            "id": 285,
+            "translationId": 285,
+            "language": "en",
+            "slug": "when-is-ramadan-2027",
+            "title": "When Is Ramadan 2027? Dates, Moon Sighting and Eid Prediction",
+            "excerpt": "Ramadan 2027 is expected to begin in February, bringing the holy month of fasting, prayer, Quran recitation, charity, and spiritual reflection to Muslims around…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/628fadd8-ed85-4f78-9a35-1db22d73b727.jpg",
+                "alt": "",
+                "width": 1169,
+                "height": 658
+            },
+            "categories": [
+                {
+                    "id": 69,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-25T08:02:36+00:00",
+            "updatedAt": "2026-11-18T10:36:18+00:00",
+            "readingTimeMinutes": 11,
+            "contentHash": "9dabf6d22f2ec118d0aedaceb1ce90d391f8f190692d440a3e3c31fe62c65102",
+            "url": "https://muslimsday.com/blog/when-is-ramadan-2027",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-is-ramadan-2027.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-is-ramadan-2027.html"
+        },
+        {
+            "id": 410,
+            "translationId": 410,
+            "language": "en",
+            "slug": "impurity-on-clothes-wash-only-corner",
+            "title": "Impurity on Clothes: Is It Enough to Wash Just One Corner?",
+            "excerpt": "Some people think that when impurity or a splash of impurity lands on a piece of clothing, washing one corner of the cloth makes the whole garment clean. That i…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/afe66eda-0fa7-4268-b46a-b9de97a621e0.webp",
+                "alt": "Folded white shirt beside a basin of clean water",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-24T14:45:00+00:00",
+            "updatedAt": "2026-12-23T05:16:57+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "aae3a231cfdcb08c8376ac6babeb86b7e125bbc33b76a5a7d0e5f07cd9bffc72",
+            "url": "https://muslimsday.com/blog/impurity-on-clothes-wash-only-corner",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/impurity-on-clothes-wash-only-corner.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/impurity-on-clothes-wash-only-corner.html"
+        },
+        {
+            "id": 409,
+            "translationId": 409,
+            "language": "en",
+            "slug": "is-animal-slaughtered-by-a-woman-halal",
+            "title": "Is an Animal Slaughtered by a Woman Halal?",
+            "excerpt": "Some people think that if a woman slaughters a chicken or another animal, it is not halal to eat. This is a misconception. An animal slaughtered by a woman in t…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/d391c916-cebf-4cbe-a069-449374b1b7fd.webp",
+                "alt": "Kitchen counter with a basket of eggs and herbs in morning light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-23T15:20:00+00:00",
+            "updatedAt": "2026-12-23T05:16:56+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "58d9119c9520cc1afce501980d286a69fea75457c49806e8c582ce343af3e45e",
+            "url": "https://muslimsday.com/blog/is-animal-slaughtered-by-a-woman-halal",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/is-animal-slaughtered-by-a-woman-halal.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/is-animal-slaughtered-by-a-woman-halal.html"
+        },
+        {
+            "id": 408,
+            "translationId": 408,
+            "language": "en",
+            "slug": "aqiqah-meat-can-parents-eat-it",
+            "title": "Can Parents Eat the Aqiqah Meat of Their Own Child?",
+            "excerpt": "Some people believe that the parents of a newborn cannot eat the aqiqah meat. According to this idea, all of it must be given away to the neighbours and to poor…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/850b9d81-e1da-46cb-aca6-372377b12f0e.webp",
+                "alt": "Plates of shared food on a wooden table in warm light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-22T11:09:00+00:00",
+            "updatedAt": "2026-12-23T05:16:55+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "25157169e3e5f232b7d751c844cc505ea0e159e5c3e3e18675296be27949ada8",
+            "url": "https://muslimsday.com/blog/aqiqah-meat-can-parents-eat-it",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/aqiqah-meat-can-parents-eat-it.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/aqiqah-meat-can-parents-eat-it.html"
+        },
+        {
             "id": 407,
             "translationId": 407,
             "language": "en",
@@ -451,204 +601,6 @@
             "url": "https://muslimsday.com/blog/durood-listening-fish-story-fabricated",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/durood-listening-fish-story-fabricated.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/durood-listening-fish-story-fabricated.html"
-        },
-        {
-            "id": 1,
-            "translationId": 1,
-            "language": "en",
-            "slug": "contributors-impact-on-july-2026",
-            "title": "One Month, 61 Million Reminders: Contributors Impact Throughout the July 2026",
-            "excerpt": "Get the update of contributors impact throughout the month of july 2026. How people from all over the world helped us to reach many muslims and helping us making ummah better everyday.",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/7004bc3b-09dd-4c27-8b57-6ce1f60215c4.png",
-                "alt": "",
-                "width": 1254,
-                "height": 706
-            },
-            "categories": [
-                {
-                    "id": 1,
-                    "slug": "updates",
-                    "name": "Updates",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-08-17T07:47:14+00:00",
-            "updatedAt": "2026-11-17T03:48:11+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "044c60c20e3d10b2b2cbb242e71dbd43914359fdd8889f6353688258b0ec8c79",
-            "url": "https://muslimsday.com/blog/contributors-impact-on-july-2026",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/contributors-impact-on-july-2026.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/contributors-impact-on-july-2026.html"
-        },
-        {
-            "id": 2,
-            "translationId": 2,
-            "language": "en",
-            "slug": "tree-plantation-in-islam",
-            "title": "Tree plantation in Islam",
-            "excerpt": "Explore Tree Plantation in Islam with insights from the Qur'an and Hadith. Discover its spiritual rewards, environmental benefits, and Sadaqah Jariyah.",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/d1c7627f-864d-4a02-a79e-7b59f39572ae.jpg",
-                "alt": "",
-                "width": 700,
-                "height": 400
-            },
-            "categories": [
-                {
-                    "id": 2,
-                    "slug": "education",
-                    "name": "Education",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-08-03T11:25:07+00:00",
-            "updatedAt": "2026-11-17T03:53:13+00:00",
-            "readingTimeMinutes": 10,
-            "contentHash": "53da040b38b803e34182fd71ba3d521c4ace923848567dd9511b5a08a0e76769",
-            "url": "https://muslimsday.com/blog/tree-plantation-in-islam",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/tree-plantation-in-islam.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/tree-plantation-in-islam.html"
-        },
-        {
-            "id": 3,
-            "translationId": 3,
-            "language": "en",
-            "slug": "muslim-lifestyle-apps",
-            "title": "10 Must-Have Muslim Lifestyle Apps for New Muslims",
-            "excerpt": "Best muslim lifestyle apps suggestion for the new muslims who are in need ot daily guidance of islamic rules.",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/4618d301-1cc5-4688-81c6-5c7b14bc8a22.png",
-                "alt": "",
-                "width": 1536,
-                "height": 1024
-            },
-            "categories": [
-                {
-                    "id": 2,
-                    "slug": "education",
-                    "name": "Education",
-                    "primary": false
-                },
-                {
-                    "id": 3,
-                    "slug": "masnun-dua",
-                    "name": "Masnun Dua",
-                    "primary": true
-                },
-                {
-                    "id": 4,
-                    "slug": "quranic-education",
-                    "name": "Quranic Education",
-                    "primary": false
-                },
-                {
-                    "id": 71,
-                    "slug": "uncategorized",
-                    "name": "Uncategorized",
-                    "primary": false
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-07-30T11:54:37+00:00",
-            "updatedAt": "2026-11-19T08:09:19+00:00",
-            "readingTimeMinutes": 10,
-            "contentHash": "afedfe6a80271b53cf36615daf4a7768ab09e63f60b32eeb8d95b6c1bb96cf6d",
-            "url": "https://muslimsday.com/blog/muslim-lifestyle-apps",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/muslim-lifestyle-apps.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/muslim-lifestyle-apps.html"
-        },
-        {
-            "id": 4,
-            "translationId": 4,
-            "language": "en",
-            "slug": "sahabi-tree",
-            "title": "The Story of Bahira the Monk and the Sahabi Tree: What Really Happened",
-            "excerpt": "Know the real story of Sahabi tree in Jordan. The 1,500-Year-Old Tree That Sheltered Prophet Muhammad ﷺ",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/6617dc81-b6b4-4a6e-a9bc-725862615ad4.jpg",
-                "alt": "",
-                "width": 1075,
-                "height": 716
-            },
-            "categories": [
-                {
-                    "id": 2,
-                    "slug": "education",
-                    "name": "Education",
-                    "primary": false
-                },
-                {
-                    "id": 3,
-                    "slug": "masnun-dua",
-                    "name": "Masnun Dua",
-                    "primary": false
-                },
-                {
-                    "id": 4,
-                    "slug": "quranic-education",
-                    "name": "Quranic Education",
-                    "primary": false
-                },
-                {
-                    "id": 5,
-                    "slug": "story",
-                    "name": "Story",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-07-30T08:36:34+00:00",
-            "updatedAt": "2026-11-19T08:09:17+00:00",
-            "readingTimeMinutes": 9,
-            "contentHash": "14d9af2b3049cb1ffeb9663a2f166d60a8c025ef4257261d8289a52a76f49622",
-            "url": "https://muslimsday.com/blog/sahabi-tree",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/sahabi-tree.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/sahabi-tree.html"
-        },
-        {
-            "id": 5,
-            "translationId": 5,
-            "language": "en",
-            "slug": "surah-yaseen-heart-of-quran",
-            "title": "Why Is Surah Yaseen Called the ‘Heart of the Quran?",
-            "excerpt": "Learn the explanation of Surah Yaseen being called the heart of The Quran. Benefits of Yaseen and how to and when recite it. Learn the hadith and other reference behind claim.",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/f94bfa52-91ee-4b27-80e5-94c60d0e4a45.jpg",
-                "alt": "",
-                "width": 1075,
-                "height": 716
-            },
-            "categories": [
-                {
-                    "id": 2,
-                    "slug": "education",
-                    "name": "Education",
-                    "primary": true
-                },
-                {
-                    "id": 3,
-                    "slug": "masnun-dua",
-                    "name": "Masnun Dua",
-                    "primary": false
-                },
-                {
-                    "id": 4,
-                    "slug": "quranic-education",
-                    "name": "Quranic Education",
-                    "primary": false
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-07-29T06:17:22+00:00",
-            "updatedAt": "2026-11-17T03:49:35+00:00",
-            "readingTimeMinutes": 9,
-            "contentHash": "afd21b109605063db478235fe2d9885d137e2c271634a9261daecb273a9b60d4",
-            "url": "https://muslimsday.com/blog/surah-yaseen-heart-of-quran",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/surah-yaseen-heart-of-quran.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/surah-yaseen-heart-of-quran.html"
         }
     ]
 }

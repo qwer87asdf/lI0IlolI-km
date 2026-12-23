@@ -221,8 +221,8 @@
         "name": "Common Misconceptions",
         "description": null,
         "parent": null,
-        "count": 30,
-        "totalPosts": 30,
+        "count": 35,
+        "totalPosts": 35,
         "totalPages": 2,
         "url": "https://muslimsday.com/blog/category/common-misconceptions",
         "pagesUrlPattern": "https://data.muslimsday.com/appdata/blog/en/categories/common-misconceptions/pages/{page}.json"

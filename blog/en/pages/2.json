@@ -33,6 +33,156 @@
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dhikr.html"
         },
         {
+            "id": 428,
+            "translationId": 428,
+            "language": "en",
+            "slug": "turban-prayer-seventy-times-reward",
+            "title": "Does Praying in a Turban Earn 70 Times More Reward?",
+            "excerpt": "A saying is common in many communities about the virtue of praying in a turban. This article looks at the claim that praying in a turban earns seventy times mor…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/ec48ed9e-010a-47ea-9b52-f3ff62e78767.webp",
+                "alt": "A folded cloth beside a prayer mat in soft light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-27T15:11:00+00:00",
+            "updatedAt": "2026-12-23T05:17:26+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "50a30ef6b19721ee7aaa9afa5b25898dacb7b5cc41216d078175bdf7b32e8b86",
+            "url": "https://muslimsday.com/blog/turban-prayer-seventy-times-reward",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/turban-prayer-seventy-times-reward.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/turban-prayer-seventy-times-reward.html"
+        },
+        {
+            "id": 427,
+            "translationId": 427,
+            "language": "en",
+            "slug": "joining-jamaah-at-final-sitting",
+            "title": "Arrived During the Final Sitting? Still Join the Congregation",
+            "excerpt": "You reach the mosque and the congregation is already in the last sitting, reciting the tashahhud. Should you join, or start your own prayer? This article answer…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/378d443b-4cc1-497b-9b1f-2f16312bbc35.webp",
+                "alt": "A mosque door slightly open with warm light inside",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-25T12:04:00+00:00",
+            "updatedAt": "2026-12-23T05:17:25+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "5df4255f52ea6bc6e6f90909e3b043c7a8f33b8f16b1539077f80299aee56cbc",
+            "url": "https://muslimsday.com/blog/joining-jamaah-at-final-sitting",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/joining-jamaah-at-final-sitting.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/joining-jamaah-at-final-sitting.html"
+        },
+        {
+            "id": 426,
+            "translationId": 426,
+            "language": "en",
+            "slug": "praying-sunnah-in-the-row-during-jamaah",
+            "title": "Praying Sunnah in the Row While the Congregation Is Praying",
+            "excerpt": "Some worshippers stand in or beside the rows of the congregation and pray sunnah while the imam is leading the prayer. This article explains why that is a mista…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/20b64283-f7f7-4613-a783-4e9fc41d2cd1.webp",
+                "alt": "A mosque veranda with pillars in early light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-24T06:44:00+00:00",
+            "updatedAt": "2026-12-23T05:17:23+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "17ce4fb5b0fac15d912ce4d4cb93fc67f203a95598bdf403f855ba98e4a25420",
+            "url": "https://muslimsday.com/blog/praying-sunnah-in-the-row-during-jamaah",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/praying-sunnah-in-the-row-during-jamaah.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/praying-sunnah-in-the-row-during-jamaah.html"
+        },
+        {
+            "id": 425,
+            "translationId": 425,
+            "language": "en",
+            "slug": "masbuq-salam-with-imam-by-mistake",
+            "title": "Is the Prayer Void if a Masbuq Gives Salam to Both Sides by Mistake?",
+            "excerpt": "A masbuq is someone who joined the congregation after it had begun and still has rak'ahs to complete. Some people think that if a masbuq turns the salam to both…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/159479b7-995a-4b91-a9df-8758180f1cb6.webp",
+                "alt": "A row of empty prayer mats in soft light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-22T15:33:00+00:00",
+            "updatedAt": "2026-12-23T05:17:22+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "1af9b92cfab07f3e8327be6a6db367246aba77000649bf61f3684b40f293faed",
+            "url": "https://muslimsday.com/blog/masbuq-salam-with-imam-by-mistake",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/masbuq-salam-with-imam-by-mistake.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/masbuq-salam-with-imam-by-mistake.html"
+        },
+        {
+            "id": 424,
+            "translationId": 424,
+            "language": "en",
+            "slug": "pray-two-rakah-before-sitting-in-mosque",
+            "title": "Pray Before You Sit: The Sunnah of Entering the Mosque",
+            "excerpt": "Many people enter the mosque, sit for a moment, and only then stand to pray. The hadith guidance is the other way round: pray first, then sit. This article expl…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/4aee0bc7-68f5-403f-9292-1d02b4f7c73c.webp",
+                "alt": "Soft light through a mosque doorway onto a prayer mat",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-17T03:34:00+00:00",
+            "updatedAt": "2026-12-23T05:17:20+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "afdaa5fff975d3bb99088c109492da7732dcc4222e78ddec1f124eaf7ca30467",
+            "url": "https://muslimsday.com/blog/pray-two-rakah-before-sitting-in-mosque",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/pray-two-rakah-before-sitting-in-mosque.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/pray-two-rakah-before-sitting-in-mosque.html"
+        },
+        {
             "id": 423,
             "translationId": 423,
             "language": "en",
@@ -451,156 +601,6 @@
             "url": "https://muslimsday.com/blog/dog-touching-clothes-najis",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/dog-touching-clothes-najis.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/dog-touching-clothes-najis.html"
-        },
-        {
-            "id": 286,
-            "translationId": 286,
-            "language": "en",
-            "slug": "ramadan-countdown-your-100-day-preparation-plan",
-            "title": "Ramadan Countdown: Your 100-Day Preparation Plan for Spiritual, Physical and Financial Readiness",
-            "excerpt": "Ramadan has a way of arriving before we feel ready. One moment, it seems months away. Suddenly, we are planning groceries, adjusting our sleep schedules, settin…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/52c5a0ca-2353-41b1-a413-e75871655fe6.jpg",
-                "alt": "",
-                "width": 1075,
-                "height": 716
-            },
-            "categories": [
-                {
-                    "id": 69,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-25T09:08:00+00:00",
-            "updatedAt": "2026-11-19T07:09:03+00:00",
-            "readingTimeMinutes": 12,
-            "contentHash": "7eff36558eb53a733acde7f55218447a904e65b9bd2c7a5b363a22a9d34d91bd",
-            "url": "https://muslimsday.com/blog/ramadan-countdown-your-100-day-preparation-plan",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-countdown-your-100-day-preparation-plan.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-countdown-your-100-day-preparation-plan.html"
-        },
-        {
-            "id": 285,
-            "translationId": 285,
-            "language": "en",
-            "slug": "when-is-ramadan-2027",
-            "title": "When Is Ramadan 2027? Dates, Moon Sighting and Eid Prediction",
-            "excerpt": "Ramadan 2027 is expected to begin in February, bringing the holy month of fasting, prayer, Quran recitation, charity, and spiritual reflection to Muslims around…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/628fadd8-ed85-4f78-9a35-1db22d73b727.jpg",
-                "alt": "",
-                "width": 1169,
-                "height": 658
-            },
-            "categories": [
-                {
-                    "id": 69,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-25T08:02:36+00:00",
-            "updatedAt": "2026-11-18T10:36:18+00:00",
-            "readingTimeMinutes": 11,
-            "contentHash": "9dabf6d22f2ec118d0aedaceb1ce90d391f8f190692d440a3e3c31fe62c65102",
-            "url": "https://muslimsday.com/blog/when-is-ramadan-2027",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-is-ramadan-2027.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-is-ramadan-2027.html"
-        },
-        {
-            "id": 410,
-            "translationId": 410,
-            "language": "en",
-            "slug": "impurity-on-clothes-wash-only-corner",
-            "title": "Impurity on Clothes: Is It Enough to Wash Just One Corner?",
-            "excerpt": "Some people think that when impurity or a splash of impurity lands on a piece of clothing, washing one corner of the cloth makes the whole garment clean. That i…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/afe66eda-0fa7-4268-b46a-b9de97a621e0.webp",
-                "alt": "Folded white shirt beside a basin of clean water",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-24T14:45:00+00:00",
-            "updatedAt": "2026-12-23T05:16:57+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "aae3a231cfdcb08c8376ac6babeb86b7e125bbc33b76a5a7d0e5f07cd9bffc72",
-            "url": "https://muslimsday.com/blog/impurity-on-clothes-wash-only-corner",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/impurity-on-clothes-wash-only-corner.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/impurity-on-clothes-wash-only-corner.html"
-        },
-        {
-            "id": 409,
-            "translationId": 409,
-            "language": "en",
-            "slug": "is-animal-slaughtered-by-a-woman-halal",
-            "title": "Is an Animal Slaughtered by a Woman Halal?",
-            "excerpt": "Some people think that if a woman slaughters a chicken or another animal, it is not halal to eat. This is a misconception. An animal slaughtered by a woman in t…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/d391c916-cebf-4cbe-a069-449374b1b7fd.webp",
-                "alt": "Kitchen counter with a basket of eggs and herbs in morning light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-23T15:20:00+00:00",
-            "updatedAt": "2026-12-23T05:16:56+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "58d9119c9520cc1afce501980d286a69fea75457c49806e8c582ce343af3e45e",
-            "url": "https://muslimsday.com/blog/is-animal-slaughtered-by-a-woman-halal",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/is-animal-slaughtered-by-a-woman-halal.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/is-animal-slaughtered-by-a-woman-halal.html"
-        },
-        {
-            "id": 408,
-            "translationId": 408,
-            "language": "en",
-            "slug": "aqiqah-meat-can-parents-eat-it",
-            "title": "Can Parents Eat the Aqiqah Meat of Their Own Child?",
-            "excerpt": "Some people believe that the parents of a newborn cannot eat the aqiqah meat. According to this idea, all of it must be given away to the neighbours and to poor…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/850b9d81-e1da-46cb-aca6-372377b12f0e.webp",
-                "alt": "Plates of shared food on a wooden table in warm light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-22T11:09:00+00:00",
-            "updatedAt": "2026-12-23T05:16:55+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "25157169e3e5f232b7d751c844cc505ea0e159e5c3e3e18675296be27949ada8",
-            "url": "https://muslimsday.com/blog/aqiqah-meat-can-parents-eat-it",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/aqiqah-meat-can-parents-eat-it.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/aqiqah-meat-can-parents-eat-it.html"
         }
     ]
 }
