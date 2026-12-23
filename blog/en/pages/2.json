@@ -1,6 +1,6 @@
 {
     "page": 2,
-    "totalPages": 3,
+    "totalPages": 4,
     "items": [
         {
             "id": 321,
@@ -31,6 +31,186 @@
             "url": "https://muslimsday.com/blog/what-is-dhikr",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dhikr.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dhikr.html"
+        },
+        {
+            "id": 423,
+            "translationId": 423,
+            "language": "en",
+            "slug": "praying-sunnah-before-adhan",
+            "title": "Can You Pray Sunnah Before the Adhan Is Called?",
+            "excerpt": "Some people arrive at the mosque after the prayer time has begun, then sit and wait because the adhan has not been called yet. They ask themselves how they can…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/698046f8-d87d-40bb-a2a9-898426dff7f1.webp",
+                "alt": "Silhouette of a mosque minaret at dawn",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-16T02:42:00+00:00",
+            "updatedAt": "2026-12-23T05:17:19+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "332970ccd4f55e27b5da87e927fdbdc00a18c8ed16142177411df07b91a99d82",
+            "url": "https://muslimsday.com/blog/praying-sunnah-before-adhan",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/praying-sunnah-before-adhan.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/praying-sunnah-before-adhan.html"
+        },
+        {
+            "id": 422,
+            "translationId": 422,
+            "language": "en",
+            "slug": "thana-when-imam-is-in-ruku",
+            "title": "Should You Recite Thana When the Imam Is Already in Ruku?",
+            "excerpt": "You walk into the mosque, the congregation has started, and the imam is already bowing in ruku. What do you do first? Many people recite thana, the opening supp…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/19899fce-fa5f-4159-9cc0-05e2cff0e817.webp",
+                "alt": "Empty rows of prayer mats in a calm mosque in soft light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-13T05:00:00+00:00",
+            "updatedAt": "2026-12-23T05:17:18+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "3945a69d2c7007a83205bfdcdf482e90ce557331a840164f09b6fc8b5a84ccd3",
+            "url": "https://muslimsday.com/blog/thana-when-imam-is-in-ruku",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/thana-when-imam-is-in-ruku.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/thana-when-imam-is-in-ruku.html"
+        },
+        {
+            "id": 421,
+            "translationId": 421,
+            "language": "en",
+            "slug": "brushing-teeth-with-toothpaste-while-fasting",
+            "title": "Brushing Teeth With Toothpaste While Fasting",
+            "excerpt": "Many people think that brushing with toothpaste during a fast breaks it. That is not correct. This article explains what the ruling is and what to do instead.",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/47558441-b296-430a-a7d8-533643248c54.webp",
+                "alt": "A miswak stick on a clean wooden surface.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-12T02:58:00+00:00",
+            "updatedAt": "2026-12-23T05:17:16+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "6671a1ded0545bfdecd8d6121cb30e2129d612ef45a1d74e2f36af42ddc46d23",
+            "url": "https://muslimsday.com/blog/brushing-teeth-with-toothpaste-while-fasting",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/brushing-teeth-with-toothpaste-while-fasting.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/brushing-teeth-with-toothpaste-while-fasting.html"
+        },
+        {
+            "id": 420,
+            "translationId": 420,
+            "language": "en",
+            "slug": "taraweeh-and-fasting-acceptance",
+            "title": "If You Miss Taraweeh, Is Your Fast Not Accepted?",
+            "excerpt": "A common idea says that if you cannot pray Taraweeh , there is no need to fast, or that the fast itself will not count without Taraweeh. This is not correct. Ta…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/64ed27b3-8e44-4e2a-bce6-9ab7c30184e9.webp",
+                "alt": "A prayer mat in a softly lit room with a lantern beside it.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-11T11:39:00+00:00",
+            "updatedAt": "2026-12-23T05:17:14+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "efb5eed2ba03b640cee23286a2c3d9405c9c23a066b9e6b86c5a8c936b07c42e",
+            "url": "https://muslimsday.com/blog/taraweeh-and-fasting-acceptance",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/taraweeh-and-fasting-acceptance.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/taraweeh-and-fasting-acceptance.html"
+        },
+        {
+            "id": 419,
+            "translationId": 419,
+            "language": "en",
+            "slug": "shab-e-miraj-historical-night-not-a-sharii-night",
+            "title": "Shab-e-Miraj: A Historical Night, Not a Shari Night",
+            "excerpt": "Shab-e-Miraj, also called Laylat al-Isra, was an unforgettable historical night in the life of our beloved Prophet, peace be upon him. On that night he travelle…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/33dbc006-fb1a-4367-b82d-4de8432e09c9.webp",
+                "alt": "A mosque silhouette under a quiet night sky with a crescent moon.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-10T13:54:00+00:00",
+            "updatedAt": "2026-12-23T05:17:13+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "17f8ba812806b3328ee224afbbec08ea652ebfaeff4324538ab04f082ae606e4",
+            "url": "https://muslimsday.com/blog/shab-e-miraj-historical-night-not-a-sharii-night",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-historical-night-not-a-sharii-night.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-historical-night-not-a-sharii-night.html"
+        },
+        {
+            "id": 418,
+            "translationId": 418,
+            "language": "en",
+            "slug": "fabricated-hadith-about-knowledge-and-scholars",
+            "title": "Fabricated Hadith About Knowledge and Scholars: Seven Popular Sayings",
+            "excerpt": "Seeking religious knowledge is obligatory on all of us. The Quran and hadith contain a great many clear statements about the status of knowledge and of scholars…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/9210cb50-bd19-4cf0-aa1f-c2f29f4d02aa.webp",
+                "alt": "Closed books with an inkwell and pen on a wooden desk.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-08T02:09:00+00:00",
+            "updatedAt": "2026-12-23T05:17:11+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "1ff37a45b9e49a7dbfff4de1ca9624f354925b673d7b86c21d1afc3941c44477",
+            "url": "https://muslimsday.com/blog/fabricated-hadith-about-knowledge-and-scholars",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fabricated-hadith-about-knowledge-and-scholars.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fabricated-hadith-about-knowledge-and-scholars.html"
         },
         {
             "id": 417,
@@ -421,186 +601,6 @@
             "url": "https://muslimsday.com/blog/aqiqah-meat-can-parents-eat-it",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/aqiqah-meat-can-parents-eat-it.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/aqiqah-meat-can-parents-eat-it.html"
-        },
-        {
-            "id": 407,
-            "translationId": 407,
-            "language": "en",
-            "slug": "groom-father-seeing-bride-before-marriage",
-            "title": "Should the Groom's Father Also See the Bride Before the Wedding?",
-            "excerpt": "In many families, when the groom's side goes to see a prospective bride, the groom's father looks at her too. The thinking is that there is no harm in a father…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5ee6f59a-ea5f-4eec-8c2b-e842d69ee5be.webp",
-                "alt": "Closed wooden door beside a lantern in soft light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-20T15:36:00+00:00",
-            "updatedAt": "2026-12-23T05:16:53+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "00ccbc49a7269bb0f7bf5722a4d4d6babd9b3842e0d10eb2529680f2b89043b5",
-            "url": "https://muslimsday.com/blog/groom-father-seeing-bride-before-marriage",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/groom-father-seeing-bride-before-marriage.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/groom-father-seeing-bride-before-marriage.html"
-        },
-        {
-            "id": 406,
-            "translationId": 406,
-            "language": "en",
-            "slug": "does-exposing-knee-break-wudu",
-            "title": "Does Wudu Break if Your Knee Is Exposed?",
-            "excerpt": "Some people say that if the knee shows after wudu, or the clothing rises above the knee, then wudu is broken. The same is said if the knee shows while washing t…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/61c3e030-a3e7-43d3-b7a6-bb3c247fac19.webp",
-                "alt": "Water jug and basin prepared for wudu",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-19T03:02:00+00:00",
-            "updatedAt": "2026-12-23T05:16:52+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "b093db9642a5989b497a92beb3921f295163dd7dff90a18315e815215b6774ee",
-            "url": "https://muslimsday.com/blog/does-exposing-knee-break-wudu",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/does-exposing-knee-break-wudu.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/does-exposing-knee-break-wudu.html"
-        },
-        {
-            "id": 405,
-            "translationId": 405,
-            "language": "en",
-            "slug": "wearing-gold-on-feet-permissible",
-            "title": "Is Wearing Gold Jewellery on the Feet Permissible in Islam?",
-            "excerpt": "Some Muslims say it is not permissible to wear a gold anklet or other gold jewellery on the feet, and some even believe it is haram. Is that true? No. The Islam…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/b6cfa976-8fc6-455f-83cd-51cba1f9369c.webp",
-                "alt": "A simple gold anklet on a folded cloth",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-18T12:16:00+00:00",
-            "updatedAt": "2026-12-23T05:16:50+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "22bd93af814b318d0cbc59e94b62ff2860aba07464c4f920f1facb19b6426389",
-            "url": "https://muslimsday.com/blog/wearing-gold-on-feet-permissible",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/wearing-gold-on-feet-permissible.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/wearing-gold-on-feet-permissible.html"
-        },
-        {
-            "id": 404,
-            "translationId": 404,
-            "language": "en",
-            "slug": "henna-on-feet-permissible",
-            "title": "Is Applying Henna on the Feet Permissible?",
-            "excerpt": "Some people say that applying henna on the feet is not permissible, or is against etiquette. For women, this is a mistaken idea. Henna on the hands or feet is p…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/3a2c4be2-0dac-4ced-9c29-2bd85695c4c7.webp",
-                "alt": "Henna cone and small bowl on a cloth",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-16T04:46:00+00:00",
-            "updatedAt": "2026-12-23T05:16:49+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "1ae786b512a7ef4a6cbc0d946ef8a4a1c4e7f78c7dadd90adc93d627c6c84056",
-            "url": "https://muslimsday.com/blog/henna-on-feet-permissible",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/henna-on-feet-permissible.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/henna-on-feet-permissible.html"
-        },
-        {
-            "id": 284,
-            "translationId": 284,
-            "language": "en",
-            "slug": "ramadan-guide-for-beginners",
-            "title": "The Complete Ramadan Guide for Beginners",
-            "excerpt": "Ramadan is the ninth month of the Islamic calendar and one of the holiest times of the year for Muslims. During this month, Muslims fast from dawn until sunset,…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/40aed1cc-2e28-4cb5-bd06-cf5fd7b51b27.jpg",
-                "alt": "",
-                "width": 1075,
-                "height": 716
-            },
-            "categories": [
-                {
-                    "id": 69,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-14T06:35:35+00:00",
-            "updatedAt": "2026-11-18T10:36:02+00:00",
-            "readingTimeMinutes": 13,
-            "contentHash": "a5bf2d7330408310aa9aaa90ad67d854f04f877144531fea456a3bb5ddb09a41",
-            "url": "https://muslimsday.com/blog/ramadan-guide-for-beginners",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-guide-for-beginners.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-guide-for-beginners.html"
-        },
-        {
-            "id": 403,
-            "translationId": 403,
-            "language": "en",
-            "slug": "is-cutting-nails-on-friday-sunnah",
-            "title": "Is Cutting Nails on Friday a Sunnah? What Is and Is Not Proven",
-            "excerpt": "Many Muslims treat cutting nails on Friday as a sunnah, and many follow a set order for the fingers and toes. Cutting nails on Friday is not established as a su…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/fd219bf1-8b4f-4a39-8c96-89e90cea91da.webp",
-                "alt": "Small scissors and a folded towel on a clean surface",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-14T02:58:00+00:00",
-            "updatedAt": "2026-12-23T05:16:47+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "38c028f8d292d55458f18058283874e74cfbd8b87b4e31f3fdf9350ef56ea960",
-            "url": "https://muslimsday.com/blog/is-cutting-nails-on-friday-sunnah",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/is-cutting-nails-on-friday-sunnah.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/is-cutting-nails-on-friday-sunnah.html"
         }
     ]
 }
