@@ -3,6 +3,66 @@
     "totalPages": 4,
     "items": [
         {
+            "id": 322,
+            "translationId": 322,
+            "language": "en",
+            "slug": "what-is-shukr-gratitude-in-islam",
+            "title": "What Is Shukr? A Practical Guide to Gratitude in Islam",
+            "excerpt": "Ask a Muslim how they are and the answer is often \"Alhamdulillah.\" It is a lovely reflex. But what is shukr, the gratitude behind the word, and what does it ask…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/caf98e9a-9e7a-4a30-a001-467f6c9ef065.jpg",
+                "alt": "Dates, a cup and a journal on a sunlit table, a quiet moment of shukr.",
+                "width": 1200,
+                "height": 675
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-01T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:42:45+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "e25e003a43f938c20611b98017cd4807270d46f6c33bacc6efc13b3a3c716e5a",
+            "url": "https://muslimsday.com/blog/what-is-shukr-gratitude-in-islam",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shukr-gratitude-in-islam.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shukr-gratitude-in-islam.html"
+        },
+        {
+            "id": 432,
+            "translationId": 432,
+            "language": "en",
+            "slug": "jaynamaz-dua-before-salah",
+            "title": "The Jaynamaz Dua Before Salah: Is It Part of the Sunnah?",
+            "excerpt": "Many people recite a dua before starting prayer, beginning \"Inni wajjahtu, wajhiya lilladhi...\". It is commonly called the jaynamaz dua, the dua of the prayer m…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/9559cd39-7dda-4911-99bc-a36309581ba3.webp",
+                "alt": "Folded prayer mat on the floor in soft window light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-01T01:11:00+00:00",
+            "updatedAt": "2026-12-23T05:17:33+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "e6020475e13ef0a1790e306d2e2d83cbb30bf47fcd06eecdc0b1cfa184dda17f",
+            "url": "https://muslimsday.com/blog/jaynamaz-dua-before-salah",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/jaynamaz-dua-before-salah.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/jaynamaz-dua-before-salah.html"
+        },
+        {
             "id": 321,
             "translationId": 321,
             "language": "en",
@@ -31,6 +91,96 @@
             "url": "https://muslimsday.com/blog/what-is-dhikr",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dhikr.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dhikr.html"
+        },
+        {
+            "id": 431,
+            "translationId": 431,
+            "language": "en",
+            "slug": "salah-miraj-of-the-believer-not-a-hadith",
+            "title": "\"Salah Is the Miraj of the Believer\": Is It a Hadith?",
+            "excerpt": "\"Salah is the miraj of the believer\" is a well-known saying. Many people take it to be a hadith. It is not found in the well-known hadith books. This article ex…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/b7808d68-a27c-47f3-b44a-5c9c7b01705f.webp",
+                "alt": "Closed mushaf on a rehal beside a folded prayer mat",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-30T02:43:00+00:00",
+            "updatedAt": "2026-12-23T05:17:32+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "b0b645d61ab2d6607c3bb6e6d494813b4c05a068327090ad66384a282e93c7a7",
+            "url": "https://muslimsday.com/blog/salah-miraj-of-the-believer-not-a-hadith",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/salah-miraj-of-the-believer-not-a-hadith.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/salah-miraj-of-the-believer-not-a-hadith.html"
+        },
+        {
+            "id": 430,
+            "translationId": 430,
+            "language": "en",
+            "slug": "masbuq-imam-sahw-sajdah-salam",
+            "title": "Should a Masbuq Give Salam With the Imam for the Sahw Sajdah?",
+            "excerpt": "A masbuq is a person who did not catch the whole prayer with the imam and missed some rakahs. What should a masbuq do when the imam gives salam in order to perf…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/7c0b882b-8ed7-48b3-8b7a-766949422a38.webp",
+                "alt": "Empty mosque prayer rows in soft light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-29T04:09:00+00:00",
+            "updatedAt": "2026-12-23T05:17:30+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "c57122d141042f074f181567443b20464e70abb2ab5ae444cda0b94a83f8b23d",
+            "url": "https://muslimsday.com/blog/masbuq-imam-sahw-sajdah-salam",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/masbuq-imam-sahw-sajdah-salam.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/masbuq-imam-sahw-sajdah-salam.html"
+        },
+        {
+            "id": 429,
+            "translationId": 429,
+            "language": "en",
+            "slug": "fajr-sunnah-after-jamaah-starts",
+            "title": "Starting the Sunnah Before the Fard Prayer Without Checking the Time",
+            "excerpt": "You walk into the mosque and the congregation for Fajr has already begun. Do you stand up for the two rakahs of sunnah, or join the row? The answer depends on o…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/f28be055-8f7e-4769-8d4f-407656f79e48.webp",
+                "alt": "Quiet mosque veranda at dawn with a pillar and an empty prayer mat",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-28T02:50:00+00:00",
+            "updatedAt": "2026-12-23T05:17:28+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "4dc48c8540ab3252bfd5ba680b70f7208845b851bf088f7101d8c570ff0adc6d",
+            "url": "https://muslimsday.com/blog/fajr-sunnah-after-jamaah-starts",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fajr-sunnah-after-jamaah-starts.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fajr-sunnah-after-jamaah-starts.html"
         },
         {
             "id": 428,
@@ -451,156 +601,6 @@
             "url": "https://muslimsday.com/blog/shab-e-miraj-shoes-throne-fabricated-saying",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-shoes-throne-fabricated-saying.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-shoes-throne-fabricated-saying.html"
-        },
-        {
-            "id": 415,
-            "translationId": 415,
-            "language": "en",
-            "slug": "washing-plate-and-drinking-water-sunnah",
-            "title": "Is Washing the Plate and Drinking the Water a Sunnah?",
-            "excerpt": "Some people finish a meal, rinse their hand in the plate and drink that water, believing it is a sunnah and a source of reward. The books of hadith and sunnah d…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/ebf9a4df-5adf-4af6-b1ee-739b1051a73f.webp",
-                "alt": "An empty plate and a glass of water on a wooden table in soft light.",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-03T04:28:00+00:00",
-            "updatedAt": "2026-12-23T05:17:05+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "8e77bf3f87f24ba01d9e3c615b0d720f532fa5458193abb9b66bec2b034a9030",
-            "url": "https://muslimsday.com/blog/washing-plate-and-drinking-water-sunnah",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/washing-plate-and-drinking-water-sunnah.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/washing-plate-and-drinking-water-sunnah.html"
-        },
-        {
-            "id": 414,
-            "translationId": 414,
-            "language": "en",
-            "slug": "reciting-kalima-aloud-carrying-bier",
-            "title": "Reciting the Kalima Aloud While Carrying the Bier",
-            "excerpt": "In most areas, people recite the kalima aloud while carrying the bier of a deceased person. This is a mistaken practice. The Prophet, peace be upon him, and his…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/70b95139-5717-4a83-ae38-e8b0e1fbf360.webp",
-                "alt": "Quiet graveyard path with plain headstones under a lone tree at sunset",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-01T02:48:00+00:00",
-            "updatedAt": "2026-12-23T05:17:03+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "deb5c6a42b26ba17e0b781e9898eac6ac13e54d0fa81dbc22e2f2dcc80af0900",
-            "url": "https://muslimsday.com/blog/reciting-kalima-aloud-carrying-bier",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/reciting-kalima-aloud-carrying-bier.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/reciting-kalima-aloud-carrying-bier.html"
-        },
-        {
-            "id": 413,
-            "translationId": 413,
-            "language": "en",
-            "slug": "beard-sunnah-or-wajib",
-            "title": "Is Keeping a Beard Sunnah or Wajib?",
-            "excerpt": "Many people treat keeping a beard as an optional sunnah. The position set out here is that this is a mistake: keeping the beard is wajib, and a man has no leewa…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5ed0559d-916a-4e63-b172-b99f2adbbe47.webp",
-                "alt": "Wooden comb and folded towel on a shelf",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-30T05:06:00+00:00",
-            "updatedAt": "2026-12-23T05:17:02+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "c0deb9d62100cfadbe81ba1a51f2bd71a593962ac33ac33c54951ad1cfccee66",
-            "url": "https://muslimsday.com/blog/beard-sunnah-or-wajib",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/beard-sunnah-or-wajib.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/beard-sunnah-or-wajib.html"
-        },
-        {
-            "id": 412,
-            "translationId": 412,
-            "language": "en",
-            "slug": "choosing-auspicious-wedding-day-islam",
-            "title": "Choosing an Auspicious Wedding Day: What Islam Teaches",
-            "excerpt": "Someone was seen searching for an almanac. When asked why, he said a wedding date had to be fixed, and he would pick an auspicious day and date from the almanac…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/a2ab9c8e-7b80-4e22-a569-f246826f8dc4.webp",
-                "alt": "Empty open notebook and a pen beside a small lantern",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-29T06:09:00+00:00",
-            "updatedAt": "2026-12-23T05:17:00+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "ce117498d6eb553bed19167d90c2a649008389c74f35ec5d3085954d2db34748",
-            "url": "https://muslimsday.com/blog/choosing-auspicious-wedding-day-islam",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/choosing-auspicious-wedding-day-islam.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/choosing-auspicious-wedding-day-islam.html"
-        },
-        {
-            "id": 411,
-            "translationId": 411,
-            "language": "en",
-            "slug": "dog-touching-clothes-najis",
-            "title": "Does a Dog Touching Your Clothes Make Them Impure?",
-            "excerpt": "Many people think a dog's body is impure, so if their body or clothes touch a dog, they become impure. This is a mistaken idea. A dog's saliva is impure, but a…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/fdf90792-2e60-41e3-8e9a-cf912180d336.webp",
-                "alt": "Folded clothes on a garden bench in soft light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-26T15:58:00+00:00",
-            "updatedAt": "2026-12-23T05:16:59+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "a4fdfb93a902e28c800a41c203a4cf91fae72d86ba0831cd64cc0a50ada1b907",
-            "url": "https://muslimsday.com/blog/dog-touching-clothes-najis",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/dog-touching-clothes-najis.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/dog-touching-clothes-najis.html"
         }
     ]
 }

@@ -543,6 +543,36 @@
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-ramadan-meaning-and-significance.html"
         },
         {
+            "id": 433,
+            "translationId": 433,
+            "language": "en",
+            "slug": "niyyah-for-salah-say-it-aloud",
+            "title": "Niyyah for Salah: Do You Have to Say the Words Aloud?",
+            "excerpt": "Making the niyyah is obligatory. Reciting a niyyah is not. The niyyah is a matter of the heart: you make it, you do not recite it. This article walks through th…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/a5e93850-ec7c-445b-8d8c-d49903dd3397.webp",
+                "alt": "Open empty notebook and pen beside a folded prayer mat",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-02T15:26:00+00:00",
+            "updatedAt": "2026-12-23T05:17:35+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "6746bde7e9e657e27ac7d9ab70b7a25213bd4f04f4287870869b0a3311325a40",
+            "url": "https://muslimsday.com/blog/niyyah-for-salah-say-it-aloud",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/niyyah-for-salah-say-it-aloud.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/niyyah-for-salah-say-it-aloud.html"
+        },
+        {
             "id": 323,
             "translationId": 323,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/what-is-dua-meaning-and-etiquette",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dua-meaning-and-etiquette.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dua-meaning-and-etiquette.html"
-        },
-        {
-            "id": 322,
-            "translationId": 322,
-            "language": "en",
-            "slug": "what-is-shukr-gratitude-in-islam",
-            "title": "What Is Shukr? A Practical Guide to Gratitude in Islam",
-            "excerpt": "Ask a Muslim how they are and the answer is often \"Alhamdulillah.\" It is a lovely reflex. But what is shukr, the gratitude behind the word, and what does it ask…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/caf98e9a-9e7a-4a30-a001-467f6c9ef065.jpg",
-                "alt": "Dates, a cup and a journal on a sunlit table, a quiet moment of shukr.",
-                "width": 1200,
-                "height": 675
-            },
-            "categories": [
-                {
-                    "id": 2,
-                    "slug": "education",
-                    "name": "Education",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-01T03:00:00+00:00",
-            "updatedAt": "2026-12-22T11:42:45+00:00",
-            "readingTimeMinutes": 6,
-            "contentHash": "e25e003a43f938c20611b98017cd4807270d46f6c33bacc6efc13b3a3c716e5a",
-            "url": "https://muslimsday.com/blog/what-is-shukr-gratitude-in-islam",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shukr-gratitude-in-islam.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shukr-gratitude-in-islam.html"
         }
     ]
 }
