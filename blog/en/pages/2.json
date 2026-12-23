@@ -153,6 +153,66 @@
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-guide-for-beginners.html"
         },
         {
+            "id": 395,
+            "translationId": 395,
+            "language": "en",
+            "slug": "donation-box-during-jumuah-khutbah",
+            "title": "Passing a Donation Box During the Jumuah Khutbah: Why It Should Be Avoided",
+            "excerpt": "In many mosques, the donation box keeps moving along the rows while the imam is delivering the Friday khutbah. It is a familiar sight, and the intention behind…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/524976c5-a644-4310-bd30-b14df09d3851.webp",
+                "alt": "Empty rows of prayer mats in a quiet mosque with soft light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-09-27T13:49:00+00:00",
+            "updatedAt": "2026-12-23T05:16:35+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "0c861453a29850384b690706a3d7b7e1eb7e93d2c00187f83dc88e4c6eec176e",
+            "url": "https://muslimsday.com/blog/donation-box-during-jumuah-khutbah",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/donation-box-during-jumuah-khutbah.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/donation-box-during-jumuah-khutbah.html"
+        },
+        {
+            "id": 394,
+            "translationId": 394,
+            "language": "en",
+            "slug": "durood-listening-fish-story-fabricated",
+            "title": "The Fish That Listened to Durood: A Fabricated Story",
+            "excerpt": "A book published from a library in Dhaka, called Baro Chander Fazilat, tells a story to explain the virtue of durood (salawat on the Prophet, peace be upon him)…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/013b5959-d4d7-41d9-babc-f7fac9baa769.webp",
+                "alt": "A wooden boat silhouette on a calm river at dusk",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-09-24T02:52:00+00:00",
+            "updatedAt": "2026-12-23T05:16:33+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "f44456f271b60dc14656b4b4e5cb09c9b8e03f7ae0c1595b4acd502e078aed34",
+            "url": "https://muslimsday.com/blog/durood-listening-fish-story-fabricated",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/durood-listening-fish-story-fabricated.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/durood-listening-fish-story-fabricated.html"
+        },
+        {
             "id": 1,
             "translationId": 1,
             "language": "en",
