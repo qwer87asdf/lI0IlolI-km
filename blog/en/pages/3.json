@@ -3,6 +3,186 @@
     "totalPages": 4,
     "items": [
         {
+            "id": 420,
+            "translationId": 420,
+            "language": "en",
+            "slug": "taraweeh-and-fasting-acceptance",
+            "title": "If You Miss Taraweeh, Is Your Fast Not Accepted?",
+            "excerpt": "A common idea says that if you cannot pray Taraweeh , there is no need to fast, or that the fast itself will not count without Taraweeh. This is not correct. Ta…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/64ed27b3-8e44-4e2a-bce6-9ab7c30184e9.webp",
+                "alt": "A prayer mat in a softly lit room with a lantern beside it.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-11T11:39:00+00:00",
+            "updatedAt": "2026-12-23T05:17:14+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "efb5eed2ba03b640cee23286a2c3d9405c9c23a066b9e6b86c5a8c936b07c42e",
+            "url": "https://muslimsday.com/blog/taraweeh-and-fasting-acceptance",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/taraweeh-and-fasting-acceptance.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/taraweeh-and-fasting-acceptance.html"
+        },
+        {
+            "id": 419,
+            "translationId": 419,
+            "language": "en",
+            "slug": "shab-e-miraj-historical-night-not-a-sharii-night",
+            "title": "Shab-e-Miraj: A Historical Night, Not a Shari Night",
+            "excerpt": "Shab-e-Miraj, also called Laylat al-Isra, was an unforgettable historical night in the life of our beloved Prophet, peace be upon him. On that night he travelle…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/33dbc006-fb1a-4367-b82d-4de8432e09c9.webp",
+                "alt": "A mosque silhouette under a quiet night sky with a crescent moon.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-10T13:54:00+00:00",
+            "updatedAt": "2026-12-23T05:17:13+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "17f8ba812806b3328ee224afbbec08ea652ebfaeff4324538ab04f082ae606e4",
+            "url": "https://muslimsday.com/blog/shab-e-miraj-historical-night-not-a-sharii-night",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-historical-night-not-a-sharii-night.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-historical-night-not-a-sharii-night.html"
+        },
+        {
+            "id": 418,
+            "translationId": 418,
+            "language": "en",
+            "slug": "fabricated-hadith-about-knowledge-and-scholars",
+            "title": "Fabricated Hadith About Knowledge and Scholars: Seven Popular Sayings",
+            "excerpt": "Seeking religious knowledge is obligatory on all of us. The Quran and hadith contain a great many clear statements about the status of knowledge and of scholars…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/9210cb50-bd19-4cf0-aa1f-c2f29f4d02aa.webp",
+                "alt": "Closed books with an inkwell and pen on a wooden desk.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-08T02:09:00+00:00",
+            "updatedAt": "2026-12-23T05:17:11+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "1ff37a45b9e49a7dbfff4de1ca9624f354925b673d7b86c21d1afc3941c44477",
+            "url": "https://muslimsday.com/blog/fabricated-hadith-about-knowledge-and-scholars",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fabricated-hadith-about-knowledge-and-scholars.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fabricated-hadith-about-knowledge-and-scholars.html"
+        },
+        {
+            "id": 417,
+            "translationId": 417,
+            "language": "en",
+            "slug": "wifes-paradise-under-husbands-feet-not-a-hadith",
+            "title": "\"A Wife's Paradise Lies Under Her Husband's Feet\": Is It a Hadith?",
+            "excerpt": "A saying common in our society holds that a wife's paradise is under her husband's feet. Neither the Quran nor the hadith contains this sentence. Presenting it…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/61a74090-8d20-41d6-b65e-3f3e6de6dbde.webp",
+                "alt": "Two cups of tea beside a closed mushaf on a wooden stand.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-07T02:57:00+00:00",
+            "updatedAt": "2026-12-23T05:17:09+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "dd85e27f6adb3e14f355939c5f97601c8eb97a87aa6da4cc7692cb4124bd3eb8",
+            "url": "https://muslimsday.com/blog/wifes-paradise-under-husbands-feet-not-a-hadith",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/wifes-paradise-under-husbands-feet-not-a-hadith.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/wifes-paradise-under-husbands-feet-not-a-hadith.html"
+        },
+        {
+            "id": 287,
+            "translationId": 287,
+            "language": "en",
+            "slug": "laylat-al-qadr-2027",
+            "title": "Laylat al-Qadr 2027: Expected Dates, Dua and How to Prepare",
+            "excerpt": "Laylat al-Qadr 2027 is expected to fall on one of the odd nights in the last ten nights of Ramadan 1448. Ramadan is expected to begin on about 8 February 2027,…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/fe9d9136-b865-43a9-bf1a-bfb008cc0324.webp",
+                "alt": "",
+                "width": 1200,
+                "height": 628
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-05T10:26:00+00:00",
+            "updatedAt": "2026-11-19T08:09:13+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "11534183131c69321b1da1cea06e4863b757a0a624a0ccf6ac559f81a2bde8e4",
+            "url": "https://muslimsday.com/blog/laylat-al-qadr-2027",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/laylat-al-qadr-2027.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/laylat-al-qadr-2027.html"
+        },
+        {
+            "id": 416,
+            "translationId": 416,
+            "language": "en",
+            "slug": "shab-e-miraj-shoes-throne-fabricated-saying",
+            "title": "Shab-e-Miraj: The Story of the Prophet's Shoes and the Throne Is Fabricated",
+            "excerpt": "Many wrong things are said about the night of Miraj. One popular story claims that the Prophet, peace be upon him, wanted to take off his shoes before entering…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5621540c-0a21-4832-b10d-47d0d483bdd6.webp",
+                "alt": "A closed mushaf on a wooden stand by an arched window at night.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-05T08:58:00+00:00",
+            "updatedAt": "2026-12-23T05:17:07+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "9ecd22db9c5770a6bf8e5d7458088cf991548dc064eae8377ad273dc0cbb3d96",
+            "url": "https://muslimsday.com/blog/shab-e-miraj-shoes-throne-fabricated-saying",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-shoes-throne-fabricated-saying.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-shoes-throne-fabricated-saying.html"
+        },
+        {
             "id": 415,
             "translationId": 415,
             "language": "en",
@@ -421,186 +601,6 @@
             "url": "https://muslimsday.com/blog/henna-on-feet-permissible",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/henna-on-feet-permissible.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/henna-on-feet-permissible.html"
-        },
-        {
-            "id": 284,
-            "translationId": 284,
-            "language": "en",
-            "slug": "ramadan-guide-for-beginners",
-            "title": "The Complete Ramadan Guide for Beginners",
-            "excerpt": "Ramadan is the ninth month of the Islamic calendar and one of the holiest times of the year for Muslims. During this month, Muslims fast from dawn until sunset,…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/40aed1cc-2e28-4cb5-bd06-cf5fd7b51b27.jpg",
-                "alt": "",
-                "width": 1075,
-                "height": 716
-            },
-            "categories": [
-                {
-                    "id": 69,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-14T06:35:35+00:00",
-            "updatedAt": "2026-11-18T10:36:02+00:00",
-            "readingTimeMinutes": 13,
-            "contentHash": "a5bf2d7330408310aa9aaa90ad67d854f04f877144531fea456a3bb5ddb09a41",
-            "url": "https://muslimsday.com/blog/ramadan-guide-for-beginners",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-guide-for-beginners.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-guide-for-beginners.html"
-        },
-        {
-            "id": 403,
-            "translationId": 403,
-            "language": "en",
-            "slug": "is-cutting-nails-on-friday-sunnah",
-            "title": "Is Cutting Nails on Friday a Sunnah? What Is and Is Not Proven",
-            "excerpt": "Many Muslims treat cutting nails on Friday as a sunnah, and many follow a set order for the fingers and toes. Cutting nails on Friday is not established as a su…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/fd219bf1-8b4f-4a39-8c96-89e90cea91da.webp",
-                "alt": "Small scissors and a folded towel on a clean surface",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-14T02:58:00+00:00",
-            "updatedAt": "2026-12-23T05:16:47+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "38c028f8d292d55458f18058283874e74cfbd8b87b4e31f3fdf9350ef56ea960",
-            "url": "https://muslimsday.com/blog/is-cutting-nails-on-friday-sunnah",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/is-cutting-nails-on-friday-sunnah.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/is-cutting-nails-on-friday-sunnah.html"
-        },
-        {
-            "id": 402,
-            "translationId": 402,
-            "language": "en",
-            "slug": "jibril-age-story-fabricated",
-            "title": "The Story About Jibril's Age and the Star: Fabricated and Baseless",
-            "excerpt": "A story about the age of Jibril, peace be upon him, is sometimes heard in sermons and unreliable books. The Jibril age story is fabricated and baseless, and no…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/f31edaef-feb0-49ea-b172-e9a93b6302e7.webp",
-                "alt": "Night sky with one star above a mosque silhouette",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-11T14:06:00+00:00",
-            "updatedAt": "2026-12-23T05:16:46+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "0ca6b7b00ebaa78e72c5ad5eebac6b5f1efabcffe388de5e7a35425ac2157b90",
-            "url": "https://muslimsday.com/blog/jibril-age-story-fabricated",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/jibril-age-story-fabricated.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/jibril-age-story-fabricated.html"
-        },
-        {
-            "id": 401,
-            "translationId": 401,
-            "language": "en",
-            "slug": "prophet-sweets-story-fabricated",
-            "title": "The Story of the Prophet and the Child Who Ate Too Many Sweets: Is It Authentic?",
-            "excerpt": "Many people have heard a story about the Prophet, peace be upon him, telling a child to stop eating sweets. It is often used to teach a good lesson, but the sto…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/a22c39e9-ebf5-4d3d-b97e-a3e1400d540e.webp",
-                "alt": "Plate of sweets and dates beside an empty notebook in soft light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-10T08:39:00+00:00",
-            "updatedAt": "2026-12-23T05:16:44+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "80c92b7e2af0748812735fc4b36436ec8f3941b39d72637cc0e19e71c6d92973",
-            "url": "https://muslimsday.com/blog/prophet-sweets-story-fabricated",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/prophet-sweets-story-fabricated.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/prophet-sweets-story-fabricated.html"
-        },
-        {
-            "id": 400,
-            "translationId": 400,
-            "language": "en",
-            "slug": "uways-al-qarani-teeth-story-false",
-            "title": "Did Uways al-Qarani Break His Teeth for the Prophet? A False Story Explained",
-            "excerpt": "It is widely said that when Uways al-Qarani, may Allah have mercy on him, heard that a tooth of the Prophet, peace be upon him, was broken at Uhud, he broke all…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/cb2f9737-6c03-4baa-9976-6f464bf27c7e.webp",
-                "alt": "A closed book with a blank cover on a wooden stand beside a lantern",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-09T01:30:00+00:00",
-            "updatedAt": "2026-12-23T05:16:43+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "36c1cf299f7ade5a2e84f8e261df8e31f102b8e72d9057c492f561aa764eb76e",
-            "url": "https://muslimsday.com/blog/uways-al-qarani-teeth-story-false",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/uways-al-qarani-teeth-story-false.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/uways-al-qarani-teeth-story-false.html"
-        },
-        {
-            "id": 399,
-            "translationId": 399,
-            "language": "en",
-            "slug": "ali-six-dirhams-charity-story-false",
-            "title": "Ali's Six Dirhams and the Camel Sold by Angels: A False Story",
-            "excerpt": "A story is well known by word of mouth about Ali, may Allah be pleased with him, giving six dirhams in charity, and about Jibril and Mikail, peace be upon them,…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/c19eba12-d33d-40f4-85cc-833dcb012125.webp",
-                "alt": "A few silver coins held in cupped hands over a cloth",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-08T15:36:00+00:00",
-            "updatedAt": "2026-12-23T05:16:42+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "eaa2adde4347dd4724d10d60c8029aa9b241bb9f7305b8b8f56bdb6952a4bb0f",
-            "url": "https://muslimsday.com/blog/ali-six-dirhams-charity-story-false",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ali-six-dirhams-charity-story-false.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ali-six-dirhams-charity-story-false.html"
         }
     ]
 }

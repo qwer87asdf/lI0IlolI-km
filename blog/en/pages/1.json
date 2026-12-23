@@ -273,6 +273,36 @@
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/why-ramadan-start-dates-differ.html"
         },
         {
+            "id": 439,
+            "translationId": 439,
+            "language": "en",
+            "slug": "no-payment-for-itikaf",
+            "title": "Paying Someone to Do Itikaf: Why Itikaf Is Not for Hire",
+            "excerpt": "In some places, the people of a neighbourhood give money to the person who sits in itikaf for them. Sometimes they even bring someone from another neighbourhood…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/a589d42d-99d2-4d7e-9eda-7115bf487677.webp",
+                "alt": "Quiet mosque corner with a closed mushaf on a rehal.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-13T06:52:00+00:00",
+            "updatedAt": "2026-12-23T05:17:44+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "d60b65d3edeea3acc57e2df1d677b9c7a54a5653151e456dddf68c062169ab72",
+            "url": "https://muslimsday.com/blog/no-payment-for-itikaf",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/no-payment-for-itikaf.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/no-payment-for-itikaf.html"
+        },
+        {
             "id": 349,
             "translationId": 349,
             "language": "en",
@@ -303,6 +333,36 @@
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-intentions-and-goals.html"
         },
         {
+            "id": 438,
+            "translationId": 438,
+            "language": "en",
+            "slug": "common-mistakes-in-eid-prayer",
+            "title": "Common Mistakes in Eid Prayer: Takbirs, Counting and Hugging",
+            "excerpt": "Many of us make a few small mistakes in the Eid prayer without realising it. Some are about the extra takbirs: forgetting them, or losing count. Another is a ha…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/87bf2aaa-160e-4eec-883e-a68f62dc2b11.webp",
+                "alt": "Rows of prayer mats on an open ground in soft morning light.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-12T09:18:00+00:00",
+            "updatedAt": "2026-12-23T05:17:42+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "1ecc701c9372910c756b7d83c92c301831e03676503261a16da7d07f0ecd7245",
+            "url": "https://muslimsday.com/blog/common-mistakes-in-eid-prayer",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-mistakes-in-eid-prayer.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-mistakes-in-eid-prayer.html"
+        },
+        {
             "id": 348,
             "translationId": 348,
             "language": "en",
@@ -331,6 +391,66 @@
             "url": "https://muslimsday.com/blog/what-is-shaban",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shaban.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shaban.html"
+        },
+        {
+            "id": 437,
+            "translationId": 437,
+            "language": "en",
+            "slug": "common-hajj-mistakes-and-how-to-avoid-them",
+            "title": "Common Hajj Mistakes and How to Avoid Them",
+            "excerpt": "Many mistakes happen during Hajj and Umrah simply because pilgrims do not know the rule. Some are small and some require a dam. This article goes through 28 com…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/4cb6a127-b359-45f5-93fb-634cd6ebcdf3.webp",
+                "alt": "Prayer mat and a dish of small pebbles on a stone floor",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-11T10:34:00+00:00",
+            "updatedAt": "2026-12-23T05:17:41+00:00",
+            "readingTimeMinutes": 14,
+            "contentHash": "24015f9de3611bc4a4fbb9df1b39847a43fb3a82fa2f2361ce49d60cb31bd66a",
+            "url": "https://muslimsday.com/blog/common-hajj-mistakes-and-how-to-avoid-them",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-hajj-mistakes-and-how-to-avoid-them.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-hajj-mistakes-and-how-to-avoid-them.html"
+        },
+        {
+            "id": 436,
+            "translationId": 436,
+            "language": "en",
+            "slug": "modern-hajj-rulings-ihram-flights-mina-arafah",
+            "title": "Modern Hajj Rulings: Ihram at the Airport, Prayers on the Way, Mina, Arafah and Qurbani",
+            "excerpt": "Hajj is one of the pillars of Islam, and it is the only obligatory act of worship that joins the physical and the financial. From anywhere in the world, it must…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/cf167f9c-b477-48ec-a892-41ba922febba.webp",
+                "alt": "Folded white ihram cloths beside a travel bag near a window",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-10T05:21:00+00:00",
+            "updatedAt": "2026-12-23T05:17:39+00:00",
+            "readingTimeMinutes": 12,
+            "contentHash": "f3b8cba1f2f8febcfac23dca533c230bcdfbd5226c5022eaf764790dbdbc3ad8",
+            "url": "https://muslimsday.com/blog/modern-hajj-rulings-ihram-flights-mina-arafah",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/modern-hajj-rulings-ihram-flights-mina-arafah.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/modern-hajj-rulings-ihram-flights-mina-arafah.html"
         },
         {
             "id": 347,
@@ -393,6 +513,36 @@
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-guide-for-non-muslim-colleagues.html"
         },
         {
+            "id": 435,
+            "translationId": 435,
+            "language": "en",
+            "slug": "akheri-chahar-shomba-safar-month-misconceptions",
+            "title": "Akheri Chahar Shomba and Other Misconceptions About the Month of Safar",
+            "excerpt": "Safar is the second month of the Hijri calendar. In many Muslim communities, a number of superstitions, customs and innovations (bidah) have grown up around it.…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5d1069b1-ec11-4efd-80bc-aa57d9bf8a6e.webp",
+                "alt": "Mosque silhouette under a crescent moon with a lantern at night",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-08T04:21:00+00:00",
+            "updatedAt": "2026-12-23T05:17:38+00:00",
+            "readingTimeMinutes": 10,
+            "contentHash": "66300b23faedaff558dfb7deef76190e3cbc19d27e2bb5129c5336945fe1a19b",
+            "url": "https://muslimsday.com/blog/akheri-chahar-shomba-safar-month-misconceptions",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/akheri-chahar-shomba-safar-month-misconceptions.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/akheri-chahar-shomba-safar-month-misconceptions.html"
+        },
+        {
             "id": 345,
             "translationId": 345,
             "language": "en",
@@ -451,156 +601,6 @@
             "url": "https://muslimsday.com/blog/what-is-suhoor-sehri",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-suhoor-sehri.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-suhoor-sehri.html"
-        },
-        {
-            "id": 343,
-            "translationId": 343,
-            "language": "en",
-            "slug": "ramadan-terms-glossary",
-            "title": "Ramadan Terms: An A to Z Glossary of Ramadan Vocabulary",
-            "excerpt": "Ramadan comes with its own vocabulary, and the words show up everywhere: in your mosque's announcements, in family group chats and in the Muslims Day app. This…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/c6e1cbbf-440e-45dd-a12c-75158df19d54.webp",
-                "alt": "A closed Quran on a wooden stand beside a lantern and dates",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 70,
-                    "slug": "ramadan",
-                    "name": "Ramadan",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-06T03:00:00+00:00",
-            "updatedAt": "2026-12-22T11:36:02+00:00",
-            "readingTimeMinutes": 9,
-            "contentHash": "c8e0a1253cfb9a6014bbd5dbbfdecd3e7f7759724678ac196232e36c22014510",
-            "url": "https://muslimsday.com/blog/ramadan-terms-glossary",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-terms-glossary.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-terms-glossary.html"
-        },
-        {
-            "id": 342,
-            "translationId": 342,
-            "language": "en",
-            "slug": "why-do-muslims-fast",
-            "title": "Why Do Muslims Fast? The Purpose of Fasting in Islam",
-            "excerpt": "Muslims fast because Allah prescribed it. That is the first and simplest answer to why do Muslims fast. In Surah Al-Baqarah 2:183 , the Quran tells the believer…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/10aa1e82-7fe6-46fb-9ecf-8ca4160d778e.webp",
-                "alt": "Three dates, a glass of water and a lantern on a table at sunset",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 70,
-                    "slug": "ramadan",
-                    "name": "Ramadan",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-05T03:00:00+00:00",
-            "updatedAt": "2026-12-22T11:36:01+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "5b40d8a205bf7ac0851507f4dc2139a287fc4d8a1146e350351d2f0a41af2c08",
-            "url": "https://muslimsday.com/blog/why-do-muslims-fast",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/why-do-muslims-fast.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/why-do-muslims-fast.html"
-        },
-        {
-            "id": 341,
-            "translationId": 341,
-            "language": "en",
-            "slug": "what-is-ramadan-meaning-and-significance",
-            "title": "What Is Ramadan? Its Meaning and Significance",
-            "excerpt": "Ramadan is the ninth month of the Islamic calendar, the month in which Muslims around the world fast from dawn until sunset, pray more, read the Quran and give…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/6b49ed25-d591-4c97-91cf-c40d7c5b6f26.webp",
-                "alt": "Crescent moon above a mosque silhouette and hanging lanterns at dusk",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 70,
-                    "slug": "ramadan",
-                    "name": "Ramadan",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-04T03:00:00+00:00",
-            "updatedAt": "2026-12-22T11:36:00+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "743e0df7a00fc10239770ef0f2e3b68109b1b3a5f59c193ba7f89aafa6280427",
-            "url": "https://muslimsday.com/blog/what-is-ramadan-meaning-and-significance",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-ramadan-meaning-and-significance.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-ramadan-meaning-and-significance.html"
-        },
-        {
-            "id": 433,
-            "translationId": 433,
-            "language": "en",
-            "slug": "niyyah-for-salah-say-it-aloud",
-            "title": "Niyyah for Salah: Do You Have to Say the Words Aloud?",
-            "excerpt": "Making the niyyah is obligatory. Reciting a niyyah is not. The niyyah is a matter of the heart: you make it, you do not recite it. This article walks through th…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/a5e93850-ec7c-445b-8d8c-d49903dd3397.webp",
-                "alt": "Open empty notebook and pen beside a folded prayer mat",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-02T15:26:00+00:00",
-            "updatedAt": "2026-12-23T05:17:35+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "6746bde7e9e657e27ac7d9ab70b7a25213bd4f04f4287870869b0a3311325a40",
-            "url": "https://muslimsday.com/blog/niyyah-for-salah-say-it-aloud",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/niyyah-for-salah-say-it-aloud.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/niyyah-for-salah-say-it-aloud.html"
-        },
-        {
-            "id": 323,
-            "translationId": 323,
-            "language": "en",
-            "slug": "what-is-dua-meaning-and-etiquette",
-            "title": "What Is Dua? Meaning, Etiquette and How to Make It",
-            "excerpt": "Dua (دعاء) means calling out to Allah and asking Him. It can be a single sentence said on a train platform, a long quiet request after prayer, or a word from th…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/69f6e42b-1003-4377-9fc9-0f005af5b56d.jpg",
-                "alt": "Cupped hands raised in dua beside a notebook at dawn.",
-                "width": 1200,
-                "height": 675
-            },
-            "categories": [
-                {
-                    "id": 2,
-                    "slug": "education",
-                    "name": "Education",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-02T03:00:00+00:00",
-            "updatedAt": "2026-12-22T11:42:47+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "666e75659786d42083579a1ff60172a82d868137a1d967e25d3557fa5110a374",
-            "url": "https://muslimsday.com/blog/what-is-dua-meaning-and-etiquette",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dua-meaning-and-etiquette.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dua-meaning-and-etiquette.html"
         }
     ]
 }

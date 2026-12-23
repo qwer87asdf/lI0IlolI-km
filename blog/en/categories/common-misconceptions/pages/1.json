@@ -1,8 +1,188 @@
 {
     "category": "common-misconceptions",
     "page": 1,
-    "totalPages": 2,
+    "totalPages": 3,
     "items": [
+        {
+            "id": 439,
+            "translationId": 439,
+            "language": "en",
+            "slug": "no-payment-for-itikaf",
+            "title": "Paying Someone to Do Itikaf: Why Itikaf Is Not for Hire",
+            "excerpt": "In some places, the people of a neighbourhood give money to the person who sits in itikaf for them. Sometimes they even bring someone from another neighbourhood…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/a589d42d-99d2-4d7e-9eda-7115bf487677.webp",
+                "alt": "Quiet mosque corner with a closed mushaf on a rehal.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-13T06:52:00+00:00",
+            "updatedAt": "2026-12-23T05:17:44+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "d60b65d3edeea3acc57e2df1d677b9c7a54a5653151e456dddf68c062169ab72",
+            "url": "https://muslimsday.com/blog/no-payment-for-itikaf",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/no-payment-for-itikaf.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/no-payment-for-itikaf.html"
+        },
+        {
+            "id": 438,
+            "translationId": 438,
+            "language": "en",
+            "slug": "common-mistakes-in-eid-prayer",
+            "title": "Common Mistakes in Eid Prayer: Takbirs, Counting and Hugging",
+            "excerpt": "Many of us make a few small mistakes in the Eid prayer without realising it. Some are about the extra takbirs: forgetting them, or losing count. Another is a ha…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/87bf2aaa-160e-4eec-883e-a68f62dc2b11.webp",
+                "alt": "Rows of prayer mats on an open ground in soft morning light.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-12T09:18:00+00:00",
+            "updatedAt": "2026-12-23T05:17:42+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "1ecc701c9372910c756b7d83c92c301831e03676503261a16da7d07f0ecd7245",
+            "url": "https://muslimsday.com/blog/common-mistakes-in-eid-prayer",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-mistakes-in-eid-prayer.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-mistakes-in-eid-prayer.html"
+        },
+        {
+            "id": 437,
+            "translationId": 437,
+            "language": "en",
+            "slug": "common-hajj-mistakes-and-how-to-avoid-them",
+            "title": "Common Hajj Mistakes and How to Avoid Them",
+            "excerpt": "Many mistakes happen during Hajj and Umrah simply because pilgrims do not know the rule. Some are small and some require a dam. This article goes through 28 com…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/4cb6a127-b359-45f5-93fb-634cd6ebcdf3.webp",
+                "alt": "Prayer mat and a dish of small pebbles on a stone floor",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-11T10:34:00+00:00",
+            "updatedAt": "2026-12-23T05:17:41+00:00",
+            "readingTimeMinutes": 14,
+            "contentHash": "24015f9de3611bc4a4fbb9df1b39847a43fb3a82fa2f2361ce49d60cb31bd66a",
+            "url": "https://muslimsday.com/blog/common-hajj-mistakes-and-how-to-avoid-them",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-hajj-mistakes-and-how-to-avoid-them.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-hajj-mistakes-and-how-to-avoid-them.html"
+        },
+        {
+            "id": 436,
+            "translationId": 436,
+            "language": "en",
+            "slug": "modern-hajj-rulings-ihram-flights-mina-arafah",
+            "title": "Modern Hajj Rulings: Ihram at the Airport, Prayers on the Way, Mina, Arafah and Qurbani",
+            "excerpt": "Hajj is one of the pillars of Islam, and it is the only obligatory act of worship that joins the physical and the financial. From anywhere in the world, it must…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/cf167f9c-b477-48ec-a892-41ba922febba.webp",
+                "alt": "Folded white ihram cloths beside a travel bag near a window",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-10T05:21:00+00:00",
+            "updatedAt": "2026-12-23T05:17:39+00:00",
+            "readingTimeMinutes": 12,
+            "contentHash": "f3b8cba1f2f8febcfac23dca533c230bcdfbd5226c5022eaf764790dbdbc3ad8",
+            "url": "https://muslimsday.com/blog/modern-hajj-rulings-ihram-flights-mina-arafah",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/modern-hajj-rulings-ihram-flights-mina-arafah.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/modern-hajj-rulings-ihram-flights-mina-arafah.html"
+        },
+        {
+            "id": 435,
+            "translationId": 435,
+            "language": "en",
+            "slug": "akheri-chahar-shomba-safar-month-misconceptions",
+            "title": "Akheri Chahar Shomba and Other Misconceptions About the Month of Safar",
+            "excerpt": "Safar is the second month of the Hijri calendar. In many Muslim communities, a number of superstitions, customs and innovations (bidah) have grown up around it.…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5d1069b1-ec11-4efd-80bc-aa57d9bf8a6e.webp",
+                "alt": "Mosque silhouette under a crescent moon with a lantern at night",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-08T04:21:00+00:00",
+            "updatedAt": "2026-12-23T05:17:38+00:00",
+            "readingTimeMinutes": 10,
+            "contentHash": "66300b23faedaff558dfb7deef76190e3cbc19d27e2bb5129c5336945fe1a19b",
+            "url": "https://muslimsday.com/blog/akheri-chahar-shomba-safar-month-misconceptions",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/akheri-chahar-shomba-safar-month-misconceptions.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/akheri-chahar-shomba-safar-month-misconceptions.html"
+        },
+        {
+            "id": 434,
+            "translationId": 434,
+            "language": "en",
+            "slug": "niyyah-for-wudu-special-words",
+            "title": "Niyyah for Wudu: Do You Need to Recite Special Words?",
+            "excerpt": "Reciting a set phrase to make the niyyah for wudu is not necessary. The hadith does not give any particular words for it. This article explains what the niyyah…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/8179433e-45f8-485d-94a7-a484e1d78cee.webp",
+                "alt": "Water jug and towel beside a folded prayer mat",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-03T11:00:00+00:00",
+            "updatedAt": "2026-12-23T05:17:36+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "18a3512e3fef320280c3959237296a2d73c81b792f044a15546aa5d67be63d7d",
+            "url": "https://muslimsday.com/blog/niyyah-for-wudu-special-words",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/niyyah-for-wudu-special-words.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/niyyah-for-wudu-special-words.html"
+        },
         {
             "id": 433,
             "translationId": 433,
@@ -422,186 +602,6 @@
             "url": "https://muslimsday.com/blog/taraweeh-and-fasting-acceptance",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/taraweeh-and-fasting-acceptance.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/taraweeh-and-fasting-acceptance.html"
-        },
-        {
-            "id": 419,
-            "translationId": 419,
-            "language": "en",
-            "slug": "shab-e-miraj-historical-night-not-a-sharii-night",
-            "title": "Shab-e-Miraj: A Historical Night, Not a Shari Night",
-            "excerpt": "Shab-e-Miraj, also called Laylat al-Isra, was an unforgettable historical night in the life of our beloved Prophet, peace be upon him. On that night he travelle…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/33dbc006-fb1a-4367-b82d-4de8432e09c9.webp",
-                "alt": "A mosque silhouette under a quiet night sky with a crescent moon.",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-10T13:54:00+00:00",
-            "updatedAt": "2026-12-23T05:17:13+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "17f8ba812806b3328ee224afbbec08ea652ebfaeff4324538ab04f082ae606e4",
-            "url": "https://muslimsday.com/blog/shab-e-miraj-historical-night-not-a-sharii-night",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-historical-night-not-a-sharii-night.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-historical-night-not-a-sharii-night.html"
-        },
-        {
-            "id": 418,
-            "translationId": 418,
-            "language": "en",
-            "slug": "fabricated-hadith-about-knowledge-and-scholars",
-            "title": "Fabricated Hadith About Knowledge and Scholars: Seven Popular Sayings",
-            "excerpt": "Seeking religious knowledge is obligatory on all of us. The Quran and hadith contain a great many clear statements about the status of knowledge and of scholars…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/9210cb50-bd19-4cf0-aa1f-c2f29f4d02aa.webp",
-                "alt": "Closed books with an inkwell and pen on a wooden desk.",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-08T02:09:00+00:00",
-            "updatedAt": "2026-12-23T05:17:11+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "1ff37a45b9e49a7dbfff4de1ca9624f354925b673d7b86c21d1afc3941c44477",
-            "url": "https://muslimsday.com/blog/fabricated-hadith-about-knowledge-and-scholars",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fabricated-hadith-about-knowledge-and-scholars.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fabricated-hadith-about-knowledge-and-scholars.html"
-        },
-        {
-            "id": 417,
-            "translationId": 417,
-            "language": "en",
-            "slug": "wifes-paradise-under-husbands-feet-not-a-hadith",
-            "title": "\"A Wife's Paradise Lies Under Her Husband's Feet\": Is It a Hadith?",
-            "excerpt": "A saying common in our society holds that a wife's paradise is under her husband's feet. Neither the Quran nor the hadith contains this sentence. Presenting it…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/61a74090-8d20-41d6-b65e-3f3e6de6dbde.webp",
-                "alt": "Two cups of tea beside a closed mushaf on a wooden stand.",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-07T02:57:00+00:00",
-            "updatedAt": "2026-12-23T05:17:09+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "dd85e27f6adb3e14f355939c5f97601c8eb97a87aa6da4cc7692cb4124bd3eb8",
-            "url": "https://muslimsday.com/blog/wifes-paradise-under-husbands-feet-not-a-hadith",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/wifes-paradise-under-husbands-feet-not-a-hadith.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/wifes-paradise-under-husbands-feet-not-a-hadith.html"
-        },
-        {
-            "id": 416,
-            "translationId": 416,
-            "language": "en",
-            "slug": "shab-e-miraj-shoes-throne-fabricated-saying",
-            "title": "Shab-e-Miraj: The Story of the Prophet's Shoes and the Throne Is Fabricated",
-            "excerpt": "Many wrong things are said about the night of Miraj. One popular story claims that the Prophet, peace be upon him, wanted to take off his shoes before entering…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5621540c-0a21-4832-b10d-47d0d483bdd6.webp",
-                "alt": "A closed mushaf on a wooden stand by an arched window at night.",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-05T08:58:00+00:00",
-            "updatedAt": "2026-12-23T05:17:07+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "9ecd22db9c5770a6bf8e5d7458088cf991548dc064eae8377ad273dc0cbb3d96",
-            "url": "https://muslimsday.com/blog/shab-e-miraj-shoes-throne-fabricated-saying",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-shoes-throne-fabricated-saying.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-shoes-throne-fabricated-saying.html"
-        },
-        {
-            "id": 415,
-            "translationId": 415,
-            "language": "en",
-            "slug": "washing-plate-and-drinking-water-sunnah",
-            "title": "Is Washing the Plate and Drinking the Water a Sunnah?",
-            "excerpt": "Some people finish a meal, rinse their hand in the plate and drink that water, believing it is a sunnah and a source of reward. The books of hadith and sunnah d…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/ebf9a4df-5adf-4af6-b1ee-739b1051a73f.webp",
-                "alt": "An empty plate and a glass of water on a wooden table in soft light.",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-03T04:28:00+00:00",
-            "updatedAt": "2026-12-23T05:17:05+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "8e77bf3f87f24ba01d9e3c615b0d720f532fa5458193abb9b66bec2b034a9030",
-            "url": "https://muslimsday.com/blog/washing-plate-and-drinking-water-sunnah",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/washing-plate-and-drinking-water-sunnah.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/washing-plate-and-drinking-water-sunnah.html"
-        },
-        {
-            "id": 414,
-            "translationId": 414,
-            "language": "en",
-            "slug": "reciting-kalima-aloud-carrying-bier",
-            "title": "Reciting the Kalima Aloud While Carrying the Bier",
-            "excerpt": "In most areas, people recite the kalima aloud while carrying the bier of a deceased person. This is a mistaken practice. The Prophet, peace be upon him, and his…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/70b95139-5717-4a83-ae38-e8b0e1fbf360.webp",
-                "alt": "Quiet graveyard path with plain headstones under a lone tree at sunset",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-01T02:48:00+00:00",
-            "updatedAt": "2026-12-23T05:17:03+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "deb5c6a42b26ba17e0b781e9898eac6ac13e54d0fa81dbc22e2f2dcc80af0900",
-            "url": "https://muslimsday.com/blog/reciting-kalima-aloud-carrying-bier",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/reciting-kalima-aloud-carrying-bier.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/reciting-kalima-aloud-carrying-bier.html"
         }
     ]
 }

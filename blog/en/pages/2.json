@@ -3,6 +3,186 @@
     "totalPages": 4,
     "items": [
         {
+            "id": 343,
+            "translationId": 343,
+            "language": "en",
+            "slug": "ramadan-terms-glossary",
+            "title": "Ramadan Terms: An A to Z Glossary of Ramadan Vocabulary",
+            "excerpt": "Ramadan comes with its own vocabulary, and the words show up everywhere: in your mosque's announcements, in family group chats and in the Muslims Day app. This…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/c6e1cbbf-440e-45dd-a12c-75158df19d54.webp",
+                "alt": "A closed Quran on a wooden stand beside a lantern and dates",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-06T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:36:02+00:00",
+            "readingTimeMinutes": 9,
+            "contentHash": "c8e0a1253cfb9a6014bbd5dbbfdecd3e7f7759724678ac196232e36c22014510",
+            "url": "https://muslimsday.com/blog/ramadan-terms-glossary",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-terms-glossary.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-terms-glossary.html"
+        },
+        {
+            "id": 342,
+            "translationId": 342,
+            "language": "en",
+            "slug": "why-do-muslims-fast",
+            "title": "Why Do Muslims Fast? The Purpose of Fasting in Islam",
+            "excerpt": "Muslims fast because Allah prescribed it. That is the first and simplest answer to why do Muslims fast. In Surah Al-Baqarah 2:183 , the Quran tells the believer…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/10aa1e82-7fe6-46fb-9ecf-8ca4160d778e.webp",
+                "alt": "Three dates, a glass of water and a lantern on a table at sunset",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-05T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:36:01+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "5b40d8a205bf7ac0851507f4dc2139a287fc4d8a1146e350351d2f0a41af2c08",
+            "url": "https://muslimsday.com/blog/why-do-muslims-fast",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/why-do-muslims-fast.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/why-do-muslims-fast.html"
+        },
+        {
+            "id": 341,
+            "translationId": 341,
+            "language": "en",
+            "slug": "what-is-ramadan-meaning-and-significance",
+            "title": "What Is Ramadan? Its Meaning and Significance",
+            "excerpt": "Ramadan is the ninth month of the Islamic calendar, the month in which Muslims around the world fast from dawn until sunset, pray more, read the Quran and give…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/6b49ed25-d591-4c97-91cf-c40d7c5b6f26.webp",
+                "alt": "Crescent moon above a mosque silhouette and hanging lanterns at dusk",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-04T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:36:00+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "743e0df7a00fc10239770ef0f2e3b68109b1b3a5f59c193ba7f89aafa6280427",
+            "url": "https://muslimsday.com/blog/what-is-ramadan-meaning-and-significance",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-ramadan-meaning-and-significance.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-ramadan-meaning-and-significance.html"
+        },
+        {
+            "id": 434,
+            "translationId": 434,
+            "language": "en",
+            "slug": "niyyah-for-wudu-special-words",
+            "title": "Niyyah for Wudu: Do You Need to Recite Special Words?",
+            "excerpt": "Reciting a set phrase to make the niyyah for wudu is not necessary. The hadith does not give any particular words for it. This article explains what the niyyah…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/8179433e-45f8-485d-94a7-a484e1d78cee.webp",
+                "alt": "Water jug and towel beside a folded prayer mat",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-03T11:00:00+00:00",
+            "updatedAt": "2026-12-23T05:17:36+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "18a3512e3fef320280c3959237296a2d73c81b792f044a15546aa5d67be63d7d",
+            "url": "https://muslimsday.com/blog/niyyah-for-wudu-special-words",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/niyyah-for-wudu-special-words.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/niyyah-for-wudu-special-words.html"
+        },
+        {
+            "id": 433,
+            "translationId": 433,
+            "language": "en",
+            "slug": "niyyah-for-salah-say-it-aloud",
+            "title": "Niyyah for Salah: Do You Have to Say the Words Aloud?",
+            "excerpt": "Making the niyyah is obligatory. Reciting a niyyah is not. The niyyah is a matter of the heart: you make it, you do not recite it. This article walks through th…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/a5e93850-ec7c-445b-8d8c-d49903dd3397.webp",
+                "alt": "Open empty notebook and pen beside a folded prayer mat",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-02T15:26:00+00:00",
+            "updatedAt": "2026-12-23T05:17:35+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "6746bde7e9e657e27ac7d9ab70b7a25213bd4f04f4287870869b0a3311325a40",
+            "url": "https://muslimsday.com/blog/niyyah-for-salah-say-it-aloud",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/niyyah-for-salah-say-it-aloud.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/niyyah-for-salah-say-it-aloud.html"
+        },
+        {
+            "id": 323,
+            "translationId": 323,
+            "language": "en",
+            "slug": "what-is-dua-meaning-and-etiquette",
+            "title": "What Is Dua? Meaning, Etiquette and How to Make It",
+            "excerpt": "Dua (دعاء) means calling out to Allah and asking Him. It can be a single sentence said on a train platform, a long quiet request after prayer, or a word from th…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/69f6e42b-1003-4377-9fc9-0f005af5b56d.jpg",
+                "alt": "Cupped hands raised in dua beside a notebook at dawn.",
+                "width": 1200,
+                "height": 675
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-02T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:42:47+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "666e75659786d42083579a1ff60172a82d868137a1d967e25d3557fa5110a374",
+            "url": "https://muslimsday.com/blog/what-is-dua-meaning-and-etiquette",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dua-meaning-and-etiquette.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dua-meaning-and-etiquette.html"
+        },
+        {
             "id": 322,
             "translationId": 322,
             "language": "en",
@@ -421,186 +601,6 @@
             "url": "https://muslimsday.com/blog/brushing-teeth-with-toothpaste-while-fasting",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/brushing-teeth-with-toothpaste-while-fasting.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/brushing-teeth-with-toothpaste-while-fasting.html"
-        },
-        {
-            "id": 420,
-            "translationId": 420,
-            "language": "en",
-            "slug": "taraweeh-and-fasting-acceptance",
-            "title": "If You Miss Taraweeh, Is Your Fast Not Accepted?",
-            "excerpt": "A common idea says that if you cannot pray Taraweeh , there is no need to fast, or that the fast itself will not count without Taraweeh. This is not correct. Ta…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/64ed27b3-8e44-4e2a-bce6-9ab7c30184e9.webp",
-                "alt": "A prayer mat in a softly lit room with a lantern beside it.",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-11T11:39:00+00:00",
-            "updatedAt": "2026-12-23T05:17:14+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "efb5eed2ba03b640cee23286a2c3d9405c9c23a066b9e6b86c5a8c936b07c42e",
-            "url": "https://muslimsday.com/blog/taraweeh-and-fasting-acceptance",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/taraweeh-and-fasting-acceptance.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/taraweeh-and-fasting-acceptance.html"
-        },
-        {
-            "id": 419,
-            "translationId": 419,
-            "language": "en",
-            "slug": "shab-e-miraj-historical-night-not-a-sharii-night",
-            "title": "Shab-e-Miraj: A Historical Night, Not a Shari Night",
-            "excerpt": "Shab-e-Miraj, also called Laylat al-Isra, was an unforgettable historical night in the life of our beloved Prophet, peace be upon him. On that night he travelle…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/33dbc006-fb1a-4367-b82d-4de8432e09c9.webp",
-                "alt": "A mosque silhouette under a quiet night sky with a crescent moon.",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-10T13:54:00+00:00",
-            "updatedAt": "2026-12-23T05:17:13+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "17f8ba812806b3328ee224afbbec08ea652ebfaeff4324538ab04f082ae606e4",
-            "url": "https://muslimsday.com/blog/shab-e-miraj-historical-night-not-a-sharii-night",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-historical-night-not-a-sharii-night.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-historical-night-not-a-sharii-night.html"
-        },
-        {
-            "id": 418,
-            "translationId": 418,
-            "language": "en",
-            "slug": "fabricated-hadith-about-knowledge-and-scholars",
-            "title": "Fabricated Hadith About Knowledge and Scholars: Seven Popular Sayings",
-            "excerpt": "Seeking religious knowledge is obligatory on all of us. The Quran and hadith contain a great many clear statements about the status of knowledge and of scholars…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/9210cb50-bd19-4cf0-aa1f-c2f29f4d02aa.webp",
-                "alt": "Closed books with an inkwell and pen on a wooden desk.",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-08T02:09:00+00:00",
-            "updatedAt": "2026-12-23T05:17:11+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "1ff37a45b9e49a7dbfff4de1ca9624f354925b673d7b86c21d1afc3941c44477",
-            "url": "https://muslimsday.com/blog/fabricated-hadith-about-knowledge-and-scholars",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fabricated-hadith-about-knowledge-and-scholars.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fabricated-hadith-about-knowledge-and-scholars.html"
-        },
-        {
-            "id": 417,
-            "translationId": 417,
-            "language": "en",
-            "slug": "wifes-paradise-under-husbands-feet-not-a-hadith",
-            "title": "\"A Wife's Paradise Lies Under Her Husband's Feet\": Is It a Hadith?",
-            "excerpt": "A saying common in our society holds that a wife's paradise is under her husband's feet. Neither the Quran nor the hadith contains this sentence. Presenting it…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/61a74090-8d20-41d6-b65e-3f3e6de6dbde.webp",
-                "alt": "Two cups of tea beside a closed mushaf on a wooden stand.",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-07T02:57:00+00:00",
-            "updatedAt": "2026-12-23T05:17:09+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "dd85e27f6adb3e14f355939c5f97601c8eb97a87aa6da4cc7692cb4124bd3eb8",
-            "url": "https://muslimsday.com/blog/wifes-paradise-under-husbands-feet-not-a-hadith",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/wifes-paradise-under-husbands-feet-not-a-hadith.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/wifes-paradise-under-husbands-feet-not-a-hadith.html"
-        },
-        {
-            "id": 287,
-            "translationId": 287,
-            "language": "en",
-            "slug": "laylat-al-qadr-2027",
-            "title": "Laylat al-Qadr 2027: Expected Dates, Dua and How to Prepare",
-            "excerpt": "Laylat al-Qadr 2027 is expected to fall on one of the odd nights in the last ten nights of Ramadan 1448. Ramadan is expected to begin on about 8 February 2027,…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/fe9d9136-b865-43a9-bf1a-bfb008cc0324.webp",
-                "alt": "",
-                "width": 1200,
-                "height": 628
-            },
-            "categories": [
-                {
-                    "id": 70,
-                    "slug": "ramadan",
-                    "name": "Ramadan",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-05T10:26:00+00:00",
-            "updatedAt": "2026-11-19T08:09:13+00:00",
-            "readingTimeMinutes": 7,
-            "contentHash": "11534183131c69321b1da1cea06e4863b757a0a624a0ccf6ac559f81a2bde8e4",
-            "url": "https://muslimsday.com/blog/laylat-al-qadr-2027",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/laylat-al-qadr-2027.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/laylat-al-qadr-2027.html"
-        },
-        {
-            "id": 416,
-            "translationId": 416,
-            "language": "en",
-            "slug": "shab-e-miraj-shoes-throne-fabricated-saying",
-            "title": "Shab-e-Miraj: The Story of the Prophet's Shoes and the Throne Is Fabricated",
-            "excerpt": "Many wrong things are said about the night of Miraj. One popular story claims that the Prophet, peace be upon him, wanted to take off his shoes before entering…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5621540c-0a21-4832-b10d-47d0d483bdd6.webp",
-                "alt": "A closed mushaf on a wooden stand by an arched window at night.",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-05T08:58:00+00:00",
-            "updatedAt": "2026-12-23T05:17:07+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "9ecd22db9c5770a6bf8e5d7458088cf991548dc064eae8377ad273dc0cbb3d96",
-            "url": "https://muslimsday.com/blog/shab-e-miraj-shoes-throne-fabricated-saying",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-shoes-throne-fabricated-saying.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-shoes-throne-fabricated-saying.html"
         }
     ]
 }
