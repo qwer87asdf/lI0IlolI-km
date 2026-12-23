@@ -4,6 +4,216 @@
     "totalPages": 3,
     "items": [
         {
+            "id": 446,
+            "translationId": 446,
+            "language": "en",
+            "slug": "niyyah-for-fasting-spoken-or-heart",
+            "title": "Niyyah for Fasting: Is It Necessary to Say It Aloud?",
+            "excerpt": "No. Saying the niyyah (intention) for fasting aloud is not necessary. Resolving in the heart to fast is enough.",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/f2c8cfc4-ae07-4aab-b82e-d0074b00c2ac.webp",
+                "alt": "Closed Qur'an on a rehal with a small lantern",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-22T13:56:00+00:00",
+            "updatedAt": "2026-12-23T05:17:54+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "c20d2ee74e5e2e045191bc20cde755c95286e505e663b481dd4fca9a4c7f3a92",
+            "url": "https://muslimsday.com/blog/niyyah-for-fasting-spoken-or-heart",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/niyyah-for-fasting-spoken-or-heart.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/niyyah-for-fasting-spoken-or-heart.html"
+        },
+        {
+            "id": 445,
+            "translationId": 445,
+            "language": "en",
+            "slug": "suhoor-end-time-fajr-adhan",
+            "title": "Suhoor End Time: Does Eating Until the Fajr Adhan Break the Fast?",
+            "excerpt": "Yes. Eating or drinking up to the Fajr adhan breaks the fast. The suhoor end time is Subh Sadiq (true dawn), not the adhan. When Subh Sadiq begins, the time of…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/d6d0aeb7-efb2-4de9-b183-17d7f5324bbc.webp",
+                "alt": "Mosque silhouette in pale dawn sky with a lantern",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-21T03:59:00+00:00",
+            "updatedAt": "2026-12-23T05:17:53+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "7a78808ac6a27a28a9046d60975d53cc995b490e73153b65e9027db6332a93ff",
+            "url": "https://muslimsday.com/blog/suhoor-end-time-fajr-adhan",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/suhoor-end-time-fajr-adhan.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/suhoor-end-time-fajr-adhan.html"
+        },
+        {
+            "id": 444,
+            "translationId": 444,
+            "language": "en",
+            "slug": "breaking-fast-at-sunset-not-adhan",
+            "title": "Iftar Time: Do You Need to Wait for the Maghrib Adhan?",
+            "excerpt": "Iftar is for when sunset is confirmed. The Maghrib adhan may be given right when sunset is confirmed, or a little later, so hearing the adhan is not necessary i…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/48cf8e53-9dc5-4f5d-b78a-85d287069622.webp",
+                "alt": "Dates and water on a table at sunset, with a closed Quran on its wooden rehal across the room",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-20T01:58:00+00:00",
+            "updatedAt": "2026-12-23T05:17:51+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "0c36c58df5d214573d439bd5040d98a8c79d104fe93034c1748574ca330d3e6b",
+            "url": "https://muslimsday.com/blog/breaking-fast-at-sunset-not-adhan",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/breaking-fast-at-sunset-not-adhan.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/breaking-fast-at-sunset-not-adhan.html"
+        },
+        {
+            "id": 443,
+            "translationId": 443,
+            "language": "en",
+            "slug": "fasting-without-suhoor",
+            "title": "Is Your Fast Valid If You Miss Suhoor?",
+            "excerpt": "Some people believe that a fast is not valid unless suhoor is eaten. This is completely mistaken. If you could not eat suhoor, your fast is not harmed, and fast…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5bb789c7-14dc-416f-9f8a-4254529bb49e.webp",
+                "alt": "Glass of water and dates on a table in early morning light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-19T07:22:00+00:00",
+            "updatedAt": "2026-12-23T05:17:50+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "80f5b43d58b92d6fe5b1ade7141d8fbe4fc670143f8a34e4b86b7f6054491cd3",
+            "url": "https://muslimsday.com/blog/fasting-without-suhoor",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fasting-without-suhoor.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fasting-without-suhoor.html"
+        },
+        {
+            "id": 442,
+            "translationId": 442,
+            "language": "en",
+            "slug": "eating-by-mistake-while-fasting",
+            "title": "Eating by Mistake While Fasting: Do Not Give Up the Fast",
+            "excerpt": "Eating by mistake while fasting does not harm the fast. Some people give up their fast after forgetting and eating something. Others keep eating even after they…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/7ce6d89e-98dd-4fae-afb9-d8b6ea668066.webp",
+                "alt": "A glass of water and a single date on a small plate",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-17T12:47:00+00:00",
+            "updatedAt": "2026-12-23T05:17:48+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "15c547601a9257a1a210fd67d8e4120abc13458726cbfb14232984719b5c6031",
+            "url": "https://muslimsday.com/blog/eating-by-mistake-while-fasting",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/eating-by-mistake-while-fasting.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/eating-by-mistake-while-fasting.html"
+        },
+        {
+            "id": 441,
+            "translationId": 441,
+            "language": "en",
+            "slug": "ramadan-food-overeating-myth",
+            "title": "Is There Really No Limit on Ramadan Food? A Common Misconception",
+            "excerpt": "Some people say that nothing is asked about what is eaten at suhoor and iftar, so anything goes. It is a saying that has been used to excuse indulgence, and it…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/88217940-61e5-40a9-b7e8-f6ae663150ca.webp",
+                "alt": "Simple plate of rice, curry, bread, dates and water on a table",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-16T12:34:00+00:00",
+            "updatedAt": "2026-12-23T05:17:47+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "f3705bb3aceda06f24853a8656a2b6c89df7b796cc665af7d3db0f4eedbb1996",
+            "url": "https://muslimsday.com/blog/ramadan-food-overeating-myth",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-food-overeating-myth.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-food-overeating-myth.html"
+        },
+        {
+            "id": 440,
+            "translationId": 440,
+            "language": "en",
+            "slug": "common-ramadan-fasting-mistakes",
+            "title": "Common Ramadan Fasting Mistakes and How to Correct Them",
+            "excerpt": "The fast of Ramadan is one of the pillars of Islam, so its importance needs little explanation. The Prophet, peace be upon him, said that Islam is built on five…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/b0258bad-c20e-49b4-b45a-79ba21dccdb9.webp",
+                "alt": "Bowl of dates, glass of water and a lantern on a table.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-14T02:57:00+00:00",
+            "updatedAt": "2026-12-23T05:17:45+00:00",
+            "readingTimeMinutes": 10,
+            "contentHash": "0bceeedd8c9cdf8736d8d7d1022e1f6fd4b218b08d11ec120793562934e5e8d8",
+            "url": "https://muslimsday.com/blog/common-ramadan-fasting-mistakes",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-ramadan-fasting-mistakes.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-ramadan-fasting-mistakes.html"
+        },
+        {
             "id": 439,
             "translationId": 439,
             "language": "en",
@@ -392,216 +602,6 @@
             "url": "https://muslimsday.com/blog/joining-jamaah-at-final-sitting",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/joining-jamaah-at-final-sitting.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/joining-jamaah-at-final-sitting.html"
-        },
-        {
-            "id": 426,
-            "translationId": 426,
-            "language": "en",
-            "slug": "praying-sunnah-in-the-row-during-jamaah",
-            "title": "Praying Sunnah in the Row While the Congregation Is Praying",
-            "excerpt": "Some worshippers stand in or beside the rows of the congregation and pray sunnah while the imam is leading the prayer. This article explains why that is a mista…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/20b64283-f7f7-4613-a783-4e9fc41d2cd1.webp",
-                "alt": "A mosque veranda with pillars in early light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-24T06:44:00+00:00",
-            "updatedAt": "2026-12-23T05:17:23+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "17ce4fb5b0fac15d912ce4d4cb93fc67f203a95598bdf403f855ba98e4a25420",
-            "url": "https://muslimsday.com/blog/praying-sunnah-in-the-row-during-jamaah",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/praying-sunnah-in-the-row-during-jamaah.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/praying-sunnah-in-the-row-during-jamaah.html"
-        },
-        {
-            "id": 425,
-            "translationId": 425,
-            "language": "en",
-            "slug": "masbuq-salam-with-imam-by-mistake",
-            "title": "Is the Prayer Void if a Masbuq Gives Salam to Both Sides by Mistake?",
-            "excerpt": "A masbuq is someone who joined the congregation after it had begun and still has rak'ahs to complete. Some people think that if a masbuq turns the salam to both…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/159479b7-995a-4b91-a9df-8758180f1cb6.webp",
-                "alt": "A row of empty prayer mats in soft light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-22T15:33:00+00:00",
-            "updatedAt": "2026-12-23T05:17:22+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "1af9b92cfab07f3e8327be6a6db367246aba77000649bf61f3684b40f293faed",
-            "url": "https://muslimsday.com/blog/masbuq-salam-with-imam-by-mistake",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/masbuq-salam-with-imam-by-mistake.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/masbuq-salam-with-imam-by-mistake.html"
-        },
-        {
-            "id": 424,
-            "translationId": 424,
-            "language": "en",
-            "slug": "pray-two-rakah-before-sitting-in-mosque",
-            "title": "Pray Before You Sit: The Sunnah of Entering the Mosque",
-            "excerpt": "Many people enter the mosque, sit for a moment, and only then stand to pray. The hadith guidance is the other way round: pray first, then sit. This article expl…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/4aee0bc7-68f5-403f-9292-1d02b4f7c73c.webp",
-                "alt": "Soft light through a mosque doorway onto a prayer mat",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-17T03:34:00+00:00",
-            "updatedAt": "2026-12-23T05:17:20+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "afdaa5fff975d3bb99088c109492da7732dcc4222e78ddec1f124eaf7ca30467",
-            "url": "https://muslimsday.com/blog/pray-two-rakah-before-sitting-in-mosque",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/pray-two-rakah-before-sitting-in-mosque.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/pray-two-rakah-before-sitting-in-mosque.html"
-        },
-        {
-            "id": 423,
-            "translationId": 423,
-            "language": "en",
-            "slug": "praying-sunnah-before-adhan",
-            "title": "Can You Pray Sunnah Before the Adhan Is Called?",
-            "excerpt": "Some people arrive at the mosque after the prayer time has begun, then sit and wait because the adhan has not been called yet. They ask themselves how they can…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/698046f8-d87d-40bb-a2a9-898426dff7f1.webp",
-                "alt": "Silhouette of a mosque minaret at dawn",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-16T02:42:00+00:00",
-            "updatedAt": "2026-12-23T05:17:19+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "332970ccd4f55e27b5da87e927fdbdc00a18c8ed16142177411df07b91a99d82",
-            "url": "https://muslimsday.com/blog/praying-sunnah-before-adhan",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/praying-sunnah-before-adhan.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/praying-sunnah-before-adhan.html"
-        },
-        {
-            "id": 422,
-            "translationId": 422,
-            "language": "en",
-            "slug": "thana-when-imam-is-in-ruku",
-            "title": "Should You Recite Thana When the Imam Is Already in Ruku?",
-            "excerpt": "You walk into the mosque, the congregation has started, and the imam is already bowing in ruku. What do you do first? Many people recite thana, the opening supp…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/19899fce-fa5f-4159-9cc0-05e2cff0e817.webp",
-                "alt": "Empty rows of prayer mats in a calm mosque in soft light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-13T05:00:00+00:00",
-            "updatedAt": "2026-12-23T05:17:18+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "3945a69d2c7007a83205bfdcdf482e90ce557331a840164f09b6fc8b5a84ccd3",
-            "url": "https://muslimsday.com/blog/thana-when-imam-is-in-ruku",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/thana-when-imam-is-in-ruku.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/thana-when-imam-is-in-ruku.html"
-        },
-        {
-            "id": 421,
-            "translationId": 421,
-            "language": "en",
-            "slug": "brushing-teeth-with-toothpaste-while-fasting",
-            "title": "Brushing Teeth With Toothpaste While Fasting",
-            "excerpt": "Many people think that brushing with toothpaste during a fast breaks it. That is not correct. This article explains what the ruling is and what to do instead.",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/47558441-b296-430a-a7d8-533643248c54.webp",
-                "alt": "A miswak stick on a clean wooden surface.",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-12T02:58:00+00:00",
-            "updatedAt": "2026-12-23T05:17:16+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "6671a1ded0545bfdecd8d6121cb30e2129d612ef45a1d74e2f36af42ddc46d23",
-            "url": "https://muslimsday.com/blog/brushing-teeth-with-toothpaste-while-fasting",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/brushing-teeth-with-toothpaste-while-fasting.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/brushing-teeth-with-toothpaste-while-fasting.html"
-        },
-        {
-            "id": 420,
-            "translationId": 420,
-            "language": "en",
-            "slug": "taraweeh-and-fasting-acceptance",
-            "title": "If You Miss Taraweeh, Is Your Fast Not Accepted?",
-            "excerpt": "A common idea says that if you cannot pray Taraweeh , there is no need to fast, or that the fast itself will not count without Taraweeh. This is not correct. Ta…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/64ed27b3-8e44-4e2a-bce6-9ab7c30184e9.webp",
-                "alt": "A prayer mat in a softly lit room with a lantern beside it.",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-11T11:39:00+00:00",
-            "updatedAt": "2026-12-23T05:17:14+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "efb5eed2ba03b640cee23286a2c3d9405c9c23a066b9e6b86c5a8c936b07c42e",
-            "url": "https://muslimsday.com/blog/taraweeh-and-fasting-acceptance",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/taraweeh-and-fasting-acceptance.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/taraweeh-and-fasting-acceptance.html"
         }
     ]
 }

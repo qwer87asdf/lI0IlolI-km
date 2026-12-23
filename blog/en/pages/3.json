@@ -1,7 +1,217 @@
 {
     "page": 3,
-    "totalPages": 4,
+    "totalPages": 5,
     "items": [
+        {
+            "id": 427,
+            "translationId": 427,
+            "language": "en",
+            "slug": "joining-jamaah-at-final-sitting",
+            "title": "Arrived During the Final Sitting? Still Join the Congregation",
+            "excerpt": "You reach the mosque and the congregation is already in the last sitting, reciting the tashahhud. Should you join, or start your own prayer? This article answer…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/378d443b-4cc1-497b-9b1f-2f16312bbc35.webp",
+                "alt": "A mosque door slightly open with warm light inside",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-25T12:04:00+00:00",
+            "updatedAt": "2026-12-23T05:17:25+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "5df4255f52ea6bc6e6f90909e3b043c7a8f33b8f16b1539077f80299aee56cbc",
+            "url": "https://muslimsday.com/blog/joining-jamaah-at-final-sitting",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/joining-jamaah-at-final-sitting.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/joining-jamaah-at-final-sitting.html"
+        },
+        {
+            "id": 426,
+            "translationId": 426,
+            "language": "en",
+            "slug": "praying-sunnah-in-the-row-during-jamaah",
+            "title": "Praying Sunnah in the Row While the Congregation Is Praying",
+            "excerpt": "Some worshippers stand in or beside the rows of the congregation and pray sunnah while the imam is leading the prayer. This article explains why that is a mista…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/20b64283-f7f7-4613-a783-4e9fc41d2cd1.webp",
+                "alt": "A mosque veranda with pillars in early light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-24T06:44:00+00:00",
+            "updatedAt": "2026-12-23T05:17:23+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "17ce4fb5b0fac15d912ce4d4cb93fc67f203a95598bdf403f855ba98e4a25420",
+            "url": "https://muslimsday.com/blog/praying-sunnah-in-the-row-during-jamaah",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/praying-sunnah-in-the-row-during-jamaah.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/praying-sunnah-in-the-row-during-jamaah.html"
+        },
+        {
+            "id": 425,
+            "translationId": 425,
+            "language": "en",
+            "slug": "masbuq-salam-with-imam-by-mistake",
+            "title": "Is the Prayer Void if a Masbuq Gives Salam to Both Sides by Mistake?",
+            "excerpt": "A masbuq is someone who joined the congregation after it had begun and still has rak'ahs to complete. Some people think that if a masbuq turns the salam to both…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/159479b7-995a-4b91-a9df-8758180f1cb6.webp",
+                "alt": "A row of empty prayer mats in soft light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-22T15:33:00+00:00",
+            "updatedAt": "2026-12-23T05:17:22+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "1af9b92cfab07f3e8327be6a6db367246aba77000649bf61f3684b40f293faed",
+            "url": "https://muslimsday.com/blog/masbuq-salam-with-imam-by-mistake",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/masbuq-salam-with-imam-by-mistake.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/masbuq-salam-with-imam-by-mistake.html"
+        },
+        {
+            "id": 424,
+            "translationId": 424,
+            "language": "en",
+            "slug": "pray-two-rakah-before-sitting-in-mosque",
+            "title": "Pray Before You Sit: The Sunnah of Entering the Mosque",
+            "excerpt": "Many people enter the mosque, sit for a moment, and only then stand to pray. The hadith guidance is the other way round: pray first, then sit. This article expl…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/4aee0bc7-68f5-403f-9292-1d02b4f7c73c.webp",
+                "alt": "Soft light through a mosque doorway onto a prayer mat",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-17T03:34:00+00:00",
+            "updatedAt": "2026-12-23T05:17:20+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "afdaa5fff975d3bb99088c109492da7732dcc4222e78ddec1f124eaf7ca30467",
+            "url": "https://muslimsday.com/blog/pray-two-rakah-before-sitting-in-mosque",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/pray-two-rakah-before-sitting-in-mosque.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/pray-two-rakah-before-sitting-in-mosque.html"
+        },
+        {
+            "id": 423,
+            "translationId": 423,
+            "language": "en",
+            "slug": "praying-sunnah-before-adhan",
+            "title": "Can You Pray Sunnah Before the Adhan Is Called?",
+            "excerpt": "Some people arrive at the mosque after the prayer time has begun, then sit and wait because the adhan has not been called yet. They ask themselves how they can…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/698046f8-d87d-40bb-a2a9-898426dff7f1.webp",
+                "alt": "Silhouette of a mosque minaret at dawn",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-16T02:42:00+00:00",
+            "updatedAt": "2026-12-23T05:17:19+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "332970ccd4f55e27b5da87e927fdbdc00a18c8ed16142177411df07b91a99d82",
+            "url": "https://muslimsday.com/blog/praying-sunnah-before-adhan",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/praying-sunnah-before-adhan.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/praying-sunnah-before-adhan.html"
+        },
+        {
+            "id": 422,
+            "translationId": 422,
+            "language": "en",
+            "slug": "thana-when-imam-is-in-ruku",
+            "title": "Should You Recite Thana When the Imam Is Already in Ruku?",
+            "excerpt": "You walk into the mosque, the congregation has started, and the imam is already bowing in ruku. What do you do first? Many people recite thana, the opening supp…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/19899fce-fa5f-4159-9cc0-05e2cff0e817.webp",
+                "alt": "Empty rows of prayer mats in a calm mosque in soft light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-13T05:00:00+00:00",
+            "updatedAt": "2026-12-23T05:17:18+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "3945a69d2c7007a83205bfdcdf482e90ce557331a840164f09b6fc8b5a84ccd3",
+            "url": "https://muslimsday.com/blog/thana-when-imam-is-in-ruku",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/thana-when-imam-is-in-ruku.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/thana-when-imam-is-in-ruku.html"
+        },
+        {
+            "id": 421,
+            "translationId": 421,
+            "language": "en",
+            "slug": "brushing-teeth-with-toothpaste-while-fasting",
+            "title": "Brushing Teeth With Toothpaste While Fasting",
+            "excerpt": "Many people think that brushing with toothpaste during a fast breaks it. That is not correct. This article explains what the ruling is and what to do instead.",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/47558441-b296-430a-a7d8-533643248c54.webp",
+                "alt": "A miswak stick on a clean wooden surface.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-12T02:58:00+00:00",
+            "updatedAt": "2026-12-23T05:17:16+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "6671a1ded0545bfdecd8d6121cb30e2129d612ef45a1d74e2f36af42ddc46d23",
+            "url": "https://muslimsday.com/blog/brushing-teeth-with-toothpaste-while-fasting",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/brushing-teeth-with-toothpaste-while-fasting.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/brushing-teeth-with-toothpaste-while-fasting.html"
+        },
         {
             "id": 420,
             "translationId": 420,
@@ -391,216 +601,6 @@
             "url": "https://muslimsday.com/blog/when-is-ramadan-2027",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-is-ramadan-2027.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-is-ramadan-2027.html"
-        },
-        {
-            "id": 410,
-            "translationId": 410,
-            "language": "en",
-            "slug": "impurity-on-clothes-wash-only-corner",
-            "title": "Impurity on Clothes: Is It Enough to Wash Just One Corner?",
-            "excerpt": "Some people think that when impurity or a splash of impurity lands on a piece of clothing, washing one corner of the cloth makes the whole garment clean. That i…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/afe66eda-0fa7-4268-b46a-b9de97a621e0.webp",
-                "alt": "Folded white shirt beside a basin of clean water",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-24T14:45:00+00:00",
-            "updatedAt": "2026-12-23T05:16:57+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "aae3a231cfdcb08c8376ac6babeb86b7e125bbc33b76a5a7d0e5f07cd9bffc72",
-            "url": "https://muslimsday.com/blog/impurity-on-clothes-wash-only-corner",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/impurity-on-clothes-wash-only-corner.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/impurity-on-clothes-wash-only-corner.html"
-        },
-        {
-            "id": 409,
-            "translationId": 409,
-            "language": "en",
-            "slug": "is-animal-slaughtered-by-a-woman-halal",
-            "title": "Is an Animal Slaughtered by a Woman Halal?",
-            "excerpt": "Some people think that if a woman slaughters a chicken or another animal, it is not halal to eat. This is a misconception. An animal slaughtered by a woman in t…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/d391c916-cebf-4cbe-a069-449374b1b7fd.webp",
-                "alt": "Kitchen counter with a basket of eggs and herbs in morning light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-23T15:20:00+00:00",
-            "updatedAt": "2026-12-23T05:16:56+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "58d9119c9520cc1afce501980d286a69fea75457c49806e8c582ce343af3e45e",
-            "url": "https://muslimsday.com/blog/is-animal-slaughtered-by-a-woman-halal",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/is-animal-slaughtered-by-a-woman-halal.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/is-animal-slaughtered-by-a-woman-halal.html"
-        },
-        {
-            "id": 408,
-            "translationId": 408,
-            "language": "en",
-            "slug": "aqiqah-meat-can-parents-eat-it",
-            "title": "Can Parents Eat the Aqiqah Meat of Their Own Child?",
-            "excerpt": "Some people believe that the parents of a newborn cannot eat the aqiqah meat. According to this idea, all of it must be given away to the neighbours and to poor…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/850b9d81-e1da-46cb-aca6-372377b12f0e.webp",
-                "alt": "Plates of shared food on a wooden table in warm light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-22T11:09:00+00:00",
-            "updatedAt": "2026-12-23T05:16:55+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "25157169e3e5f232b7d751c844cc505ea0e159e5c3e3e18675296be27949ada8",
-            "url": "https://muslimsday.com/blog/aqiqah-meat-can-parents-eat-it",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/aqiqah-meat-can-parents-eat-it.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/aqiqah-meat-can-parents-eat-it.html"
-        },
-        {
-            "id": 407,
-            "translationId": 407,
-            "language": "en",
-            "slug": "groom-father-seeing-bride-before-marriage",
-            "title": "Should the Groom's Father Also See the Bride Before the Wedding?",
-            "excerpt": "In many families, when the groom's side goes to see a prospective bride, the groom's father looks at her too. The thinking is that there is no harm in a father…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5ee6f59a-ea5f-4eec-8c2b-e842d69ee5be.webp",
-                "alt": "Closed wooden door beside a lantern in soft light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-20T15:36:00+00:00",
-            "updatedAt": "2026-12-23T05:16:53+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "00ccbc49a7269bb0f7bf5722a4d4d6babd9b3842e0d10eb2529680f2b89043b5",
-            "url": "https://muslimsday.com/blog/groom-father-seeing-bride-before-marriage",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/groom-father-seeing-bride-before-marriage.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/groom-father-seeing-bride-before-marriage.html"
-        },
-        {
-            "id": 406,
-            "translationId": 406,
-            "language": "en",
-            "slug": "does-exposing-knee-break-wudu",
-            "title": "Does Wudu Break if Your Knee Is Exposed?",
-            "excerpt": "Some people say that if the knee shows after wudu, or the clothing rises above the knee, then wudu is broken. The same is said if the knee shows while washing t…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/61c3e030-a3e7-43d3-b7a6-bb3c247fac19.webp",
-                "alt": "Water jug and basin prepared for wudu",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-19T03:02:00+00:00",
-            "updatedAt": "2026-12-23T05:16:52+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "b093db9642a5989b497a92beb3921f295163dd7dff90a18315e815215b6774ee",
-            "url": "https://muslimsday.com/blog/does-exposing-knee-break-wudu",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/does-exposing-knee-break-wudu.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/does-exposing-knee-break-wudu.html"
-        },
-        {
-            "id": 405,
-            "translationId": 405,
-            "language": "en",
-            "slug": "wearing-gold-on-feet-permissible",
-            "title": "Is Wearing Gold Jewellery on the Feet Permissible in Islam?",
-            "excerpt": "Some Muslims say it is not permissible to wear a gold anklet or other gold jewellery on the feet, and some even believe it is haram. Is that true? No. The Islam…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/b6cfa976-8fc6-455f-83cd-51cba1f9369c.webp",
-                "alt": "A simple gold anklet on a folded cloth",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-18T12:16:00+00:00",
-            "updatedAt": "2026-12-23T05:16:50+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "22bd93af814b318d0cbc59e94b62ff2860aba07464c4f920f1facb19b6426389",
-            "url": "https://muslimsday.com/blog/wearing-gold-on-feet-permissible",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/wearing-gold-on-feet-permissible.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/wearing-gold-on-feet-permissible.html"
-        },
-        {
-            "id": 404,
-            "translationId": 404,
-            "language": "en",
-            "slug": "henna-on-feet-permissible",
-            "title": "Is Applying Henna on the Feet Permissible?",
-            "excerpt": "Some people say that applying henna on the feet is not permissible, or is against etiquette. For women, this is a mistaken idea. Henna on the hands or feet is p…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/3a2c4be2-0dac-4ced-9c29-2bd85695c4c7.webp",
-                "alt": "Henna cone and small bowl on a cloth",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-16T04:46:00+00:00",
-            "updatedAt": "2026-12-23T05:16:49+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "1ae786b512a7ef4a6cbc0d946ef8a4a1c4e7f78c7dadd90adc93d627c6c84056",
-            "url": "https://muslimsday.com/blog/henna-on-feet-permissible",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/henna-on-feet-permissible.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/henna-on-feet-permissible.html"
         }
     ]
 }

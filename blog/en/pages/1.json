@@ -1,6 +1,6 @@
 {
     "page": 1,
-    "totalPages": 4,
+    "totalPages": 5,
     "items": [
         {
             "id": 324,
@@ -33,6 +33,36 @@
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-barakah-meaning.html"
         },
         {
+            "id": 446,
+            "translationId": 446,
+            "language": "en",
+            "slug": "niyyah-for-fasting-spoken-or-heart",
+            "title": "Niyyah for Fasting: Is It Necessary to Say It Aloud?",
+            "excerpt": "No. Saying the niyyah (intention) for fasting aloud is not necessary. Resolving in the heart to fast is enough.",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/f2c8cfc4-ae07-4aab-b82e-d0074b00c2ac.webp",
+                "alt": "Closed Qur'an on a rehal with a small lantern",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-22T13:56:00+00:00",
+            "updatedAt": "2026-12-23T05:17:54+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "c20d2ee74e5e2e045191bc20cde755c95286e505e663b481dd4fca9a4c7f3a92",
+            "url": "https://muslimsday.com/blog/niyyah-for-fasting-spoken-or-heart",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/niyyah-for-fasting-spoken-or-heart.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/niyyah-for-fasting-spoken-or-heart.html"
+        },
+        {
             "id": 360,
             "translationId": 360,
             "language": "en",
@@ -61,6 +91,36 @@
             "url": "https://muslimsday.com/blog/sadaqah-and-charity-in-ramadan",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/sadaqah-and-charity-in-ramadan.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/sadaqah-and-charity-in-ramadan.html"
+        },
+        {
+            "id": 445,
+            "translationId": 445,
+            "language": "en",
+            "slug": "suhoor-end-time-fajr-adhan",
+            "title": "Suhoor End Time: Does Eating Until the Fajr Adhan Break the Fast?",
+            "excerpt": "Yes. Eating or drinking up to the Fajr adhan breaks the fast. The suhoor end time is Subh Sadiq (true dawn), not the adhan. When Subh Sadiq begins, the time of…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/d6d0aeb7-efb2-4de9-b183-17d7f5324bbc.webp",
+                "alt": "Mosque silhouette in pale dawn sky with a lantern",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-21T03:59:00+00:00",
+            "updatedAt": "2026-12-23T05:17:53+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "7a78808ac6a27a28a9046d60975d53cc995b490e73153b65e9027db6332a93ff",
+            "url": "https://muslimsday.com/blog/suhoor-end-time-fajr-adhan",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/suhoor-end-time-fajr-adhan.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/suhoor-end-time-fajr-adhan.html"
         },
         {
             "id": 359,
@@ -123,6 +183,66 @@
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/balancing-work-study-and-worship-in-ramadan.html"
         },
         {
+            "id": 444,
+            "translationId": 444,
+            "language": "en",
+            "slug": "breaking-fast-at-sunset-not-adhan",
+            "title": "Iftar Time: Do You Need to Wait for the Maghrib Adhan?",
+            "excerpt": "Iftar is for when sunset is confirmed. The Maghrib adhan may be given right when sunset is confirmed, or a little later, so hearing the adhan is not necessary i…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/48cf8e53-9dc5-4f5d-b78a-85d287069622.webp",
+                "alt": "Dates and water on a table at sunset, with a closed Quran on its wooden rehal across the room",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-20T01:58:00+00:00",
+            "updatedAt": "2026-12-23T05:17:51+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "0c36c58df5d214573d439bd5040d98a8c79d104fe93034c1748574ca330d3e6b",
+            "url": "https://muslimsday.com/blog/breaking-fast-at-sunset-not-adhan",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/breaking-fast-at-sunset-not-adhan.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/breaking-fast-at-sunset-not-adhan.html"
+        },
+        {
+            "id": 443,
+            "translationId": 443,
+            "language": "en",
+            "slug": "fasting-without-suhoor",
+            "title": "Is Your Fast Valid If You Miss Suhoor?",
+            "excerpt": "Some people believe that a fast is not valid unless suhoor is eaten. This is completely mistaken. If you could not eat suhoor, your fast is not harmed, and fast…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5bb789c7-14dc-416f-9f8a-4254529bb49e.webp",
+                "alt": "Glass of water and dates on a table in early morning light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-19T07:22:00+00:00",
+            "updatedAt": "2026-12-23T05:17:50+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "80f5b43d58b92d6fe5b1ade7141d8fbe4fc670143f8a34e4b86b7f6054491cd3",
+            "url": "https://muslimsday.com/blog/fasting-without-suhoor",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fasting-without-suhoor.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fasting-without-suhoor.html"
+        },
+        {
             "id": 357,
             "translationId": 357,
             "language": "en",
@@ -153,6 +273,36 @@
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/tahajjud-and-qiyam-in-ramadan.html"
         },
         {
+            "id": 442,
+            "translationId": 442,
+            "language": "en",
+            "slug": "eating-by-mistake-while-fasting",
+            "title": "Eating by Mistake While Fasting: Do Not Give Up the Fast",
+            "excerpt": "Eating by mistake while fasting does not harm the fast. Some people give up their fast after forgetting and eating something. Others keep eating even after they…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/7ce6d89e-98dd-4fae-afb9-d8b6ea668066.webp",
+                "alt": "A glass of water and a single date on a small plate",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-17T12:47:00+00:00",
+            "updatedAt": "2026-12-23T05:17:48+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "15c547601a9257a1a210fd67d8e4120abc13458726cbfb14232984719b5c6031",
+            "url": "https://muslimsday.com/blog/eating-by-mistake-while-fasting",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/eating-by-mistake-while-fasting.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/eating-by-mistake-while-fasting.html"
+        },
+        {
             "id": 355,
             "translationId": 355,
             "language": "en",
@@ -181,6 +331,36 @@
             "url": "https://muslimsday.com/blog/best-duas-to-make-in-ramadan",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/best-duas-to-make-in-ramadan.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/best-duas-to-make-in-ramadan.html"
+        },
+        {
+            "id": 441,
+            "translationId": 441,
+            "language": "en",
+            "slug": "ramadan-food-overeating-myth",
+            "title": "Is There Really No Limit on Ramadan Food? A Common Misconception",
+            "excerpt": "Some people say that nothing is asked about what is eaten at suhoor and iftar, so anything goes. It is a saying that has been used to excuse indulgence, and it…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/88217940-61e5-40a9-b7e8-f6ae663150ca.webp",
+                "alt": "Simple plate of rice, curry, bread, dates and water on a table",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-16T12:34:00+00:00",
+            "updatedAt": "2026-12-23T05:17:47+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "f3705bb3aceda06f24853a8656a2b6c89df7b796cc665af7d3db0f4eedbb1996",
+            "url": "https://muslimsday.com/blog/ramadan-food-overeating-myth",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-food-overeating-myth.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-food-overeating-myth.html"
         },
         {
             "id": 354,
@@ -271,6 +451,36 @@
             "url": "https://muslimsday.com/blog/why-ramadan-start-dates-differ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/why-ramadan-start-dates-differ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/why-ramadan-start-dates-differ.html"
+        },
+        {
+            "id": 440,
+            "translationId": 440,
+            "language": "en",
+            "slug": "common-ramadan-fasting-mistakes",
+            "title": "Common Ramadan Fasting Mistakes and How to Correct Them",
+            "excerpt": "The fast of Ramadan is one of the pillars of Islam, so its importance needs little explanation. The Prophet, peace be upon him, said that Islam is built on five…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/b0258bad-c20e-49b4-b45a-79ba21dccdb9.webp",
+                "alt": "Bowl of dates, glass of water and a lantern on a table.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-14T02:57:00+00:00",
+            "updatedAt": "2026-12-23T05:17:45+00:00",
+            "readingTimeMinutes": 10,
+            "contentHash": "0bceeedd8c9cdf8736d8d7d1022e1f6fd4b218b08d11ec120793562934e5e8d8",
+            "url": "https://muslimsday.com/blog/common-ramadan-fasting-mistakes",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-ramadan-fasting-mistakes.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-ramadan-fasting-mistakes.html"
         },
         {
             "id": 439,
@@ -391,216 +601,6 @@
             "url": "https://muslimsday.com/blog/what-is-shaban",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shaban.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shaban.html"
-        },
-        {
-            "id": 437,
-            "translationId": 437,
-            "language": "en",
-            "slug": "common-hajj-mistakes-and-how-to-avoid-them",
-            "title": "Common Hajj Mistakes and How to Avoid Them",
-            "excerpt": "Many mistakes happen during Hajj and Umrah simply because pilgrims do not know the rule. Some are small and some require a dam. This article goes through 28 com…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/4cb6a127-b359-45f5-93fb-634cd6ebcdf3.webp",
-                "alt": "Prayer mat and a dish of small pebbles on a stone floor",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-11T10:34:00+00:00",
-            "updatedAt": "2026-12-23T05:17:41+00:00",
-            "readingTimeMinutes": 14,
-            "contentHash": "24015f9de3611bc4a4fbb9df1b39847a43fb3a82fa2f2361ce49d60cb31bd66a",
-            "url": "https://muslimsday.com/blog/common-hajj-mistakes-and-how-to-avoid-them",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-hajj-mistakes-and-how-to-avoid-them.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-hajj-mistakes-and-how-to-avoid-them.html"
-        },
-        {
-            "id": 436,
-            "translationId": 436,
-            "language": "en",
-            "slug": "modern-hajj-rulings-ihram-flights-mina-arafah",
-            "title": "Modern Hajj Rulings: Ihram at the Airport, Prayers on the Way, Mina, Arafah and Qurbani",
-            "excerpt": "Hajj is one of the pillars of Islam, and it is the only obligatory act of worship that joins the physical and the financial. From anywhere in the world, it must…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/cf167f9c-b477-48ec-a892-41ba922febba.webp",
-                "alt": "Folded white ihram cloths beside a travel bag near a window",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-10T05:21:00+00:00",
-            "updatedAt": "2026-12-23T05:17:39+00:00",
-            "readingTimeMinutes": 12,
-            "contentHash": "f3b8cba1f2f8febcfac23dca533c230bcdfbd5226c5022eaf764790dbdbc3ad8",
-            "url": "https://muslimsday.com/blog/modern-hajj-rulings-ihram-flights-mina-arafah",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/modern-hajj-rulings-ihram-flights-mina-arafah.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/modern-hajj-rulings-ihram-flights-mina-arafah.html"
-        },
-        {
-            "id": 347,
-            "translationId": 347,
-            "language": "en",
-            "slug": "first-ramadan-new-muslim-guide",
-            "title": "Your First Ramadan as a New Muslim: A Gentle, Step-by-Step Guide",
-            "excerpt": "If you are approaching your first Ramadan as a new Muslim, here is the short version: you do not have to get everything right, and you do not have to do it all…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/c39cac76-76b9-4277-9b0a-c1f40b4c50e8.webp",
-                "alt": "Dates, a glass of water and a lantern on a table at dusk",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 70,
-                    "slug": "ramadan",
-                    "name": "Ramadan",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-10T03:00:00+00:00",
-            "updatedAt": "2026-12-22T11:36:08+00:00",
-            "readingTimeMinutes": 7,
-            "contentHash": "7c7b27659d135b7a4defdf6a434f6fe532462bf6f3b4c23a41534753e7d42f14",
-            "url": "https://muslimsday.com/blog/first-ramadan-new-muslim-guide",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/first-ramadan-new-muslim-guide.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/first-ramadan-new-muslim-guide.html"
-        },
-        {
-            "id": 346,
-            "translationId": 346,
-            "language": "en",
-            "slug": "ramadan-guide-for-non-muslim-colleagues",
-            "title": "A Ramadan Guide for Colleagues: How to Support Muslim Coworkers and Friends",
-            "excerpt": "If a Muslim colleague or friend mentions that Ramadan is coming, you may be wondering what to say and what to avoid. This Ramadan guide for colleagues covers th…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/e923fa85-d5f9-417b-b870-e62585135cae.webp",
-                "alt": "Office desk with a mug, a bowl of dates and a calendar",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 70,
-                    "slug": "ramadan",
-                    "name": "Ramadan",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-09T03:00:00+00:00",
-            "updatedAt": "2026-12-22T11:36:07+00:00",
-            "readingTimeMinutes": 7,
-            "contentHash": "ceb7e8b55fa26ad51f801e8cdb88354c6ce93f42ae89ba11dd8096e6cdc24a0c",
-            "url": "https://muslimsday.com/blog/ramadan-guide-for-non-muslim-colleagues",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-guide-for-non-muslim-colleagues.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-guide-for-non-muslim-colleagues.html"
-        },
-        {
-            "id": 435,
-            "translationId": 435,
-            "language": "en",
-            "slug": "akheri-chahar-shomba-safar-month-misconceptions",
-            "title": "Akheri Chahar Shomba and Other Misconceptions About the Month of Safar",
-            "excerpt": "Safar is the second month of the Hijri calendar. In many Muslim communities, a number of superstitions, customs and innovations (bidah) have grown up around it.…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5d1069b1-ec11-4efd-80bc-aa57d9bf8a6e.webp",
-                "alt": "Mosque silhouette under a crescent moon with a lantern at night",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-08T04:21:00+00:00",
-            "updatedAt": "2026-12-23T05:17:38+00:00",
-            "readingTimeMinutes": 10,
-            "contentHash": "66300b23faedaff558dfb7deef76190e3cbc19d27e2bb5129c5336945fe1a19b",
-            "url": "https://muslimsday.com/blog/akheri-chahar-shomba-safar-month-misconceptions",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/akheri-chahar-shomba-safar-month-misconceptions.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/akheri-chahar-shomba-safar-month-misconceptions.html"
-        },
-        {
-            "id": 345,
-            "translationId": 345,
-            "language": "en",
-            "slug": "what-is-iftar",
-            "title": "What Is Iftar? Meaning, Sunnah and How to Break Your Fast",
-            "excerpt": "Iftar is the meal that ends the fast at sunset. If you are wondering what is iftar, picture the moment the day's fast is complete: the table is set, the call to…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/ca01fd0b-3c47-4ddf-ad58-9f1f8665775c.webp",
-                "alt": "Three dates, a glass of water and a lantern on an iftar table",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 70,
-                    "slug": "ramadan",
-                    "name": "Ramadan",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-08T03:00:00+00:00",
-            "updatedAt": "2026-12-22T11:36:05+00:00",
-            "readingTimeMinutes": 7,
-            "contentHash": "298befd570ceb833df785f541212c38313f64a7785021c1fe3217978a7f0d92c",
-            "url": "https://muslimsday.com/blog/what-is-iftar",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-iftar.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-iftar.html"
-        },
-        {
-            "id": 344,
-            "translationId": 344,
-            "language": "en",
-            "slug": "what-is-suhoor-sehri",
-            "title": "What Is Suhoor (Sehri)? Meaning, Sunnah and Timing",
-            "excerpt": "Suhoor is the meal Muslims eat before dawn, just before the fast begins. In many parts of South Asia the same meal is called sehri. If you are asking what is su…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/fb5344c2-0f8a-49ea-9a8d-d510a0186676.webp",
-                "alt": "Plate of dates and a glass of water on a table before dawn",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 70,
-                    "slug": "ramadan",
-                    "name": "Ramadan",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-07T03:00:00+00:00",
-            "updatedAt": "2026-12-22T11:36:04+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "c76c595879139141b0d29f964d31517761c36f279a32b912959f85ea467c1af0",
-            "url": "https://muslimsday.com/blog/what-is-suhoor-sehri",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-suhoor-sehri.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-suhoor-sehri.html"
         }
     ]
 }

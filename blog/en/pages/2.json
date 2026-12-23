@@ -1,7 +1,217 @@
 {
     "page": 2,
-    "totalPages": 4,
+    "totalPages": 5,
     "items": [
+        {
+            "id": 437,
+            "translationId": 437,
+            "language": "en",
+            "slug": "common-hajj-mistakes-and-how-to-avoid-them",
+            "title": "Common Hajj Mistakes and How to Avoid Them",
+            "excerpt": "Many mistakes happen during Hajj and Umrah simply because pilgrims do not know the rule. Some are small and some require a dam. This article goes through 28 com…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/4cb6a127-b359-45f5-93fb-634cd6ebcdf3.webp",
+                "alt": "Prayer mat and a dish of small pebbles on a stone floor",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-11T10:34:00+00:00",
+            "updatedAt": "2026-12-23T05:17:41+00:00",
+            "readingTimeMinutes": 14,
+            "contentHash": "24015f9de3611bc4a4fbb9df1b39847a43fb3a82fa2f2361ce49d60cb31bd66a",
+            "url": "https://muslimsday.com/blog/common-hajj-mistakes-and-how-to-avoid-them",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-hajj-mistakes-and-how-to-avoid-them.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-hajj-mistakes-and-how-to-avoid-them.html"
+        },
+        {
+            "id": 436,
+            "translationId": 436,
+            "language": "en",
+            "slug": "modern-hajj-rulings-ihram-flights-mina-arafah",
+            "title": "Modern Hajj Rulings: Ihram at the Airport, Prayers on the Way, Mina, Arafah and Qurbani",
+            "excerpt": "Hajj is one of the pillars of Islam, and it is the only obligatory act of worship that joins the physical and the financial. From anywhere in the world, it must…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/cf167f9c-b477-48ec-a892-41ba922febba.webp",
+                "alt": "Folded white ihram cloths beside a travel bag near a window",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-10T05:21:00+00:00",
+            "updatedAt": "2026-12-23T05:17:39+00:00",
+            "readingTimeMinutes": 12,
+            "contentHash": "f3b8cba1f2f8febcfac23dca533c230bcdfbd5226c5022eaf764790dbdbc3ad8",
+            "url": "https://muslimsday.com/blog/modern-hajj-rulings-ihram-flights-mina-arafah",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/modern-hajj-rulings-ihram-flights-mina-arafah.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/modern-hajj-rulings-ihram-flights-mina-arafah.html"
+        },
+        {
+            "id": 347,
+            "translationId": 347,
+            "language": "en",
+            "slug": "first-ramadan-new-muslim-guide",
+            "title": "Your First Ramadan as a New Muslim: A Gentle, Step-by-Step Guide",
+            "excerpt": "If you are approaching your first Ramadan as a new Muslim, here is the short version: you do not have to get everything right, and you do not have to do it all…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/c39cac76-76b9-4277-9b0a-c1f40b4c50e8.webp",
+                "alt": "Dates, a glass of water and a lantern on a table at dusk",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-10T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:36:08+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "7c7b27659d135b7a4defdf6a434f6fe532462bf6f3b4c23a41534753e7d42f14",
+            "url": "https://muslimsday.com/blog/first-ramadan-new-muslim-guide",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/first-ramadan-new-muslim-guide.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/first-ramadan-new-muslim-guide.html"
+        },
+        {
+            "id": 346,
+            "translationId": 346,
+            "language": "en",
+            "slug": "ramadan-guide-for-non-muslim-colleagues",
+            "title": "A Ramadan Guide for Colleagues: How to Support Muslim Coworkers and Friends",
+            "excerpt": "If a Muslim colleague or friend mentions that Ramadan is coming, you may be wondering what to say and what to avoid. This Ramadan guide for colleagues covers th…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/e923fa85-d5f9-417b-b870-e62585135cae.webp",
+                "alt": "Office desk with a mug, a bowl of dates and a calendar",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-09T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:36:07+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "ceb7e8b55fa26ad51f801e8cdb88354c6ce93f42ae89ba11dd8096e6cdc24a0c",
+            "url": "https://muslimsday.com/blog/ramadan-guide-for-non-muslim-colleagues",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-guide-for-non-muslim-colleagues.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-guide-for-non-muslim-colleagues.html"
+        },
+        {
+            "id": 435,
+            "translationId": 435,
+            "language": "en",
+            "slug": "akheri-chahar-shomba-safar-month-misconceptions",
+            "title": "Akheri Chahar Shomba and Other Misconceptions About the Month of Safar",
+            "excerpt": "Safar is the second month of the Hijri calendar. In many Muslim communities, a number of superstitions, customs and innovations (bidah) have grown up around it.…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5d1069b1-ec11-4efd-80bc-aa57d9bf8a6e.webp",
+                "alt": "Mosque silhouette under a crescent moon with a lantern at night",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-08T04:21:00+00:00",
+            "updatedAt": "2026-12-23T05:17:38+00:00",
+            "readingTimeMinutes": 10,
+            "contentHash": "66300b23faedaff558dfb7deef76190e3cbc19d27e2bb5129c5336945fe1a19b",
+            "url": "https://muslimsday.com/blog/akheri-chahar-shomba-safar-month-misconceptions",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/akheri-chahar-shomba-safar-month-misconceptions.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/akheri-chahar-shomba-safar-month-misconceptions.html"
+        },
+        {
+            "id": 345,
+            "translationId": 345,
+            "language": "en",
+            "slug": "what-is-iftar",
+            "title": "What Is Iftar? Meaning, Sunnah and How to Break Your Fast",
+            "excerpt": "Iftar is the meal that ends the fast at sunset. If you are wondering what is iftar, picture the moment the day's fast is complete: the table is set, the call to…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/ca01fd0b-3c47-4ddf-ad58-9f1f8665775c.webp",
+                "alt": "Three dates, a glass of water and a lantern on an iftar table",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-08T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:36:05+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "298befd570ceb833df785f541212c38313f64a7785021c1fe3217978a7f0d92c",
+            "url": "https://muslimsday.com/blog/what-is-iftar",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-iftar.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-iftar.html"
+        },
+        {
+            "id": 344,
+            "translationId": 344,
+            "language": "en",
+            "slug": "what-is-suhoor-sehri",
+            "title": "What Is Suhoor (Sehri)? Meaning, Sunnah and Timing",
+            "excerpt": "Suhoor is the meal Muslims eat before dawn, just before the fast begins. In many parts of South Asia the same meal is called sehri. If you are asking what is su…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/fb5344c2-0f8a-49ea-9a8d-d510a0186676.webp",
+                "alt": "Plate of dates and a glass of water on a table before dawn",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-07T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:36:04+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "c76c595879139141b0d29f964d31517761c36f279a32b912959f85ea467c1af0",
+            "url": "https://muslimsday.com/blog/what-is-suhoor-sehri",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-suhoor-sehri.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-suhoor-sehri.html"
+        },
         {
             "id": 343,
             "translationId": 343,
@@ -391,216 +601,6 @@
             "url": "https://muslimsday.com/blog/turban-prayer-seventy-times-reward",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/turban-prayer-seventy-times-reward.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/turban-prayer-seventy-times-reward.html"
-        },
-        {
-            "id": 427,
-            "translationId": 427,
-            "language": "en",
-            "slug": "joining-jamaah-at-final-sitting",
-            "title": "Arrived During the Final Sitting? Still Join the Congregation",
-            "excerpt": "You reach the mosque and the congregation is already in the last sitting, reciting the tashahhud. Should you join, or start your own prayer? This article answer…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/378d443b-4cc1-497b-9b1f-2f16312bbc35.webp",
-                "alt": "A mosque door slightly open with warm light inside",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-25T12:04:00+00:00",
-            "updatedAt": "2026-12-23T05:17:25+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "5df4255f52ea6bc6e6f90909e3b043c7a8f33b8f16b1539077f80299aee56cbc",
-            "url": "https://muslimsday.com/blog/joining-jamaah-at-final-sitting",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/joining-jamaah-at-final-sitting.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/joining-jamaah-at-final-sitting.html"
-        },
-        {
-            "id": 426,
-            "translationId": 426,
-            "language": "en",
-            "slug": "praying-sunnah-in-the-row-during-jamaah",
-            "title": "Praying Sunnah in the Row While the Congregation Is Praying",
-            "excerpt": "Some worshippers stand in or beside the rows of the congregation and pray sunnah while the imam is leading the prayer. This article explains why that is a mista…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/20b64283-f7f7-4613-a783-4e9fc41d2cd1.webp",
-                "alt": "A mosque veranda with pillars in early light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-24T06:44:00+00:00",
-            "updatedAt": "2026-12-23T05:17:23+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "17ce4fb5b0fac15d912ce4d4cb93fc67f203a95598bdf403f855ba98e4a25420",
-            "url": "https://muslimsday.com/blog/praying-sunnah-in-the-row-during-jamaah",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/praying-sunnah-in-the-row-during-jamaah.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/praying-sunnah-in-the-row-during-jamaah.html"
-        },
-        {
-            "id": 425,
-            "translationId": 425,
-            "language": "en",
-            "slug": "masbuq-salam-with-imam-by-mistake",
-            "title": "Is the Prayer Void if a Masbuq Gives Salam to Both Sides by Mistake?",
-            "excerpt": "A masbuq is someone who joined the congregation after it had begun and still has rak'ahs to complete. Some people think that if a masbuq turns the salam to both…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/159479b7-995a-4b91-a9df-8758180f1cb6.webp",
-                "alt": "A row of empty prayer mats in soft light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-22T15:33:00+00:00",
-            "updatedAt": "2026-12-23T05:17:22+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "1af9b92cfab07f3e8327be6a6db367246aba77000649bf61f3684b40f293faed",
-            "url": "https://muslimsday.com/blog/masbuq-salam-with-imam-by-mistake",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/masbuq-salam-with-imam-by-mistake.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/masbuq-salam-with-imam-by-mistake.html"
-        },
-        {
-            "id": 424,
-            "translationId": 424,
-            "language": "en",
-            "slug": "pray-two-rakah-before-sitting-in-mosque",
-            "title": "Pray Before You Sit: The Sunnah of Entering the Mosque",
-            "excerpt": "Many people enter the mosque, sit for a moment, and only then stand to pray. The hadith guidance is the other way round: pray first, then sit. This article expl…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/4aee0bc7-68f5-403f-9292-1d02b4f7c73c.webp",
-                "alt": "Soft light through a mosque doorway onto a prayer mat",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-17T03:34:00+00:00",
-            "updatedAt": "2026-12-23T05:17:20+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "afdaa5fff975d3bb99088c109492da7732dcc4222e78ddec1f124eaf7ca30467",
-            "url": "https://muslimsday.com/blog/pray-two-rakah-before-sitting-in-mosque",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/pray-two-rakah-before-sitting-in-mosque.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/pray-two-rakah-before-sitting-in-mosque.html"
-        },
-        {
-            "id": 423,
-            "translationId": 423,
-            "language": "en",
-            "slug": "praying-sunnah-before-adhan",
-            "title": "Can You Pray Sunnah Before the Adhan Is Called?",
-            "excerpt": "Some people arrive at the mosque after the prayer time has begun, then sit and wait because the adhan has not been called yet. They ask themselves how they can…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/698046f8-d87d-40bb-a2a9-898426dff7f1.webp",
-                "alt": "Silhouette of a mosque minaret at dawn",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-16T02:42:00+00:00",
-            "updatedAt": "2026-12-23T05:17:19+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "332970ccd4f55e27b5da87e927fdbdc00a18c8ed16142177411df07b91a99d82",
-            "url": "https://muslimsday.com/blog/praying-sunnah-before-adhan",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/praying-sunnah-before-adhan.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/praying-sunnah-before-adhan.html"
-        },
-        {
-            "id": 422,
-            "translationId": 422,
-            "language": "en",
-            "slug": "thana-when-imam-is-in-ruku",
-            "title": "Should You Recite Thana When the Imam Is Already in Ruku?",
-            "excerpt": "You walk into the mosque, the congregation has started, and the imam is already bowing in ruku. What do you do first? Many people recite thana, the opening supp…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/19899fce-fa5f-4159-9cc0-05e2cff0e817.webp",
-                "alt": "Empty rows of prayer mats in a calm mosque in soft light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-13T05:00:00+00:00",
-            "updatedAt": "2026-12-23T05:17:18+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "3945a69d2c7007a83205bfdcdf482e90ce557331a840164f09b6fc8b5a84ccd3",
-            "url": "https://muslimsday.com/blog/thana-when-imam-is-in-ruku",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/thana-when-imam-is-in-ruku.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/thana-when-imam-is-in-ruku.html"
-        },
-        {
-            "id": 421,
-            "translationId": 421,
-            "language": "en",
-            "slug": "brushing-teeth-with-toothpaste-while-fasting",
-            "title": "Brushing Teeth With Toothpaste While Fasting",
-            "excerpt": "Many people think that brushing with toothpaste during a fast breaks it. That is not correct. This article explains what the ruling is and what to do instead.",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/47558441-b296-430a-a7d8-533643248c54.webp",
-                "alt": "A miswak stick on a clean wooden surface.",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-12T02:58:00+00:00",
-            "updatedAt": "2026-12-23T05:17:16+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "6671a1ded0545bfdecd8d6121cb30e2129d612ef45a1d74e2f36af42ddc46d23",
-            "url": "https://muslimsday.com/blog/brushing-teeth-with-toothpaste-while-fasting",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/brushing-teeth-with-toothpaste-while-fasting.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/brushing-teeth-with-toothpaste-while-fasting.html"
         }
     ]
 }
