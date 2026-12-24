@@ -41,77 +41,77 @@
             "url": "https://muslimsday.com/bn/blog/আইয়ামে-বীজ-রোজার-ফজিলত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আইয়ামে-বীজ-রোজার-ফজিলত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আইয়ামে-বীজ-রোজার-ফজিলত.html",
-            "reads": 635269
+            "reads": 635280
         },
         {
-            "id": 193,
-            "translationId": 193,
+            "id": 66,
+            "translationId": 66,
             "language": "bn",
-            "slug": "ঘুমের-দুআ-ও-রাতের-আমল",
-            "title": "ঘুমাতে যাওয়ার আগের মাসনূন আমল ও দুআসমূহ",
-            "excerpt": "Post Updated at 4 Sep, 2023 – 5:41 AM",
+            "slug": "পায়ে-মেহেদী-জায়েজ",
+            "title": "পায়ে মেহেদী লাগানো কি জায়েজ?",
+            "excerpt": "Post Updated at 7 Aug, 2025 – 1:24 PM",
             "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/63eddc5f-0754-4e6c-b65c-eea0c6403378.jpg",
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/5250d5f7-6155-41e1-8a94-9136df0dd417.jpg",
                 "alt": "",
-                "width": 1500,
-                "height": 1000
+                "width": 1000,
+                "height": 667
             },
             "categories": [
                 {
-                    "id": 26,
-                    "slug": "মাসনূন-আমল",
-                    "name": "মাসনূন আমল",
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
                     "primary": true
                 }
             ],
             "isSticky": false,
-            "publishedAt": "2023-08-04T10:57:45+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 10,
-            "contentHash": "91e6d94315ec3862c10d0b5facbe35d2ae78eb51fec3d6341c2651586c29afcb",
-            "url": "https://muslimsday.com/bn/blog/ঘুমের-দুআ-ও-রাতের-আমল",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঘুমের-দুআ-ও-রাতের-আমল.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঘুমের-দুআ-ও-রাতের-আমল.html",
-            "reads": 373379
-        },
-        {
-            "id": 234,
-            "translationId": 234,
-            "language": "bn",
-            "slug": "ফিতরা-কত-টাকা-মাসআলা",
-            "title": "২০২৬ সালের ফিতরার পরিমাণ ও মাসআলা",
-            "excerpt": "Post Updated at 24 Mar, 2026 – 6:57 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e7bbe678-99ad-40c8-90b0-b6f184418d7a.jpg",
-                "alt": "",
-                "width": 1500,
-                "height": 1000
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-04-05T03:26:00+00:00",
+            "publishedAt": "2025-08-06T16:18:28+00:00",
             "updatedAt": "2026-11-19T08:09:19+00:00",
-            "readingTimeMinutes": 7,
-            "contentHash": "1f9cf07eef3d17bd48e407c45215abcacbb940e86ff8a87c93590f34862634ac",
-            "url": "https://muslimsday.com/bn/blog/ফিতরা-কত-টাকা-মাসআলা",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ফিতরা-কত-টাকা-মাসআলা.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ফিতরা-কত-টাকা-মাসআলা.html",
-            "reads": 330712
+            "readingTimeMinutes": 2,
+            "contentHash": "927a7e75a189ba79ba4eaa316e677a55e650e4667bc1fd3f80421cd2d015bcba",
+            "url": "https://muslimsday.com/bn/blog/পায়ে-মেহেদী-জায়েজ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-মেহেদী-জায়েজ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-মেহেদী-জায়েজ.html",
+            "reads": 4808
         },
         {
-            "id": 156,
-            "translationId": 156,
+            "id": 68,
+            "translationId": 68,
             "language": "bn",
-            "slug": "নবজাতকের-উপহার",
-            "title": "নবজাতকের জন্যে ইসলামের উপহার",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
+            "slug": "হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ",
+            "title": "হাঁটুর উপর কাপড় উঠে গেলে অযু ভেঙে যাওয়া",
+            "excerpt": "Post Updated at 6 Aug, 2025 – 10:11 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-06T16:11:25+00:00",
+            "updatedAt": "2026-11-19T08:09:17+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "ef98b857fa0bf6640aeb9de402b8394463fb2b7eacaabded0b2b3b9395fa3ce6",
+            "url": "https://muslimsday.com/bn/blog/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ.html",
+            "reads": 30086
+        },
+        {
+            "id": 70,
+            "translationId": 70,
+            "language": "bn",
+            "slug": "আক্বিকার-গোশত-মা-বাবা-খেত",
+            "title": "সন্তানের আক্বিকার গোশত কি মা-বাবা খেতে পারবেন?",
+            "excerpt": "Post Updated at 6 Aug, 2025 – 10:05 PM",
             "featuredImage": {
                 "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/52d4a977-068c-48ca-b8b8-f9e04e3b8c63.jpg",
                 "alt": "",
@@ -120,52 +120,52 @@
             },
             "categories": [
                 {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
                     "primary": true
                 }
             ],
             "isSticky": false,
-            "publishedAt": "2024-04-24T06:27:09+00:00",
-            "updatedAt": "2026-11-19T08:09:14+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "46264613a0e28445a8e99ad8cea821a3a3eb11334f406f10b465b74f4dc1742f",
-            "url": "https://muslimsday.com/bn/blog/নবজাতকের-উপহার",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নবজাতকের-উপহার.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নবজাতকের-উপহার.html",
-            "reads": 244407
+            "publishedAt": "2025-08-06T16:05:13+00:00",
+            "updatedAt": "2026-11-17T04:02:08+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "1b8a4dd784ea9f9d3fb3e6d7e68d83b8b0c06c0d8fa733a9909fedf5afb16c34",
+            "url": "https://muslimsday.com/bn/blog/আক্বিকার-গোশত-মা-বাবা-খেত",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আক্বিকার-গোশত-মা-বাবা-খেত.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আক্বিকার-গোশত-মা-বাবা-খেত.html",
+            "reads": 2290
         },
         {
-            "id": 173,
-            "translationId": 173,
+            "id": 75,
+            "translationId": 75,
             "language": "bn",
-            "slug": "ট্রান্সজেন্ডার-মতবাদ",
-            "title": "ট্রান্সজেন্ডারবাদ: জাতীয় অধঃপতনের এক অশনি সংকেত",
-            "excerpt": "Post Updated at 31 Oct, 2024 – 9:50 AM",
+            "slug": "দাড়ি-রাখা-ওয়াজিব",
+            "title": "দাড়ি রাখা সুন্নত নাকি ওয়াজিব?",
+            "excerpt": "Post Updated at 6 Aug, 2025 – 8:02 PM",
             "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/20d0641f-99f1-42d7-9336-23c6e3f14990.jpg",
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/68376d80-fb48-4ef3-bb08-13753a85ea02.jpg",
                 "alt": "",
                 "width": 1000,
-                "height": 667
+                "height": 563
             },
             "categories": [
                 {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
                     "primary": true
                 }
             ],
             "isSticky": false,
-            "publishedAt": "2023-12-29T14:45:16+00:00",
-            "updatedAt": "2026-11-19T08:09:21+00:00",
-            "readingTimeMinutes": 11,
-            "contentHash": "fa9f462648ccc95d27d4c5958fe78df6c9abd2778634958888378f6c58c67f06",
-            "url": "https://muslimsday.com/bn/blog/ট্রান্সজেন্ডার-মতবাদ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ট্রান্সজেন্ডার-মতবাদ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ট্রান্সজেন্ডার-মতবাদ.html",
-            "reads": 242929
+            "publishedAt": "2025-08-06T14:02:19+00:00",
+            "updatedAt": "2026-11-17T04:02:08+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "0c5e31fb34f56196aafa18f24161113b1c6ca5682ec5b987eb86996cd169709e",
+            "url": "https://muslimsday.com/bn/blog/দাড়ি-রাখা-ওয়াজিব",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দাড়ি-রাখা-ওয়াজিব.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দাড়ি-রাখা-ওয়াজিব.html",
+            "reads": 36844
         }
     ]
 }
