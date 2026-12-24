@@ -118,6 +118,49 @@
             "reads": 11
         },
         {
+            "id": 7,
+            "translationId": 7,
+            "language": "en",
+            "slug": "short-vs-long-dua-qunoot",
+            "title": "Short vs Long Dua Qunoot: Different Versions Explained",
+            "excerpt": "Learn the explanation of short vs long dua qunoot. Learn the benefits of dua qunoot and when to perform it.",
+            "featuredImage": {
+                "url": "https://dev.data.muslimsday.com/appdata/blog/media/2026/11/15a2d732-89a8-4585-bf03-a6f924dd46e3.png",
+                "alt": "",
+                "width": 1536,
+                "height": 1024
+            },
+            "categories": [
+                {
+                    "id": 3,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                },
+                {
+                    "id": 4,
+                    "slug": "masnun-dua",
+                    "name": "Masnun Dua",
+                    "primary": false
+                },
+                {
+                    "id": 5,
+                    "slug": "quranic-education",
+                    "name": "Quranic Education",
+                    "primary": false
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-07-26T09:07:01+00:00",
+            "updatedAt": "2026-11-16T13:22:00+00:00",
+            "readingTimeMinutes": 9,
+            "contentHash": "6cf8cdc4dab2822f92a0ddc1436f13d0f836ce67aebc4b252020dfb05493dc79",
+            "url": "https://dev.muslimsday.com/blog/short-vs-long-dua-qunoot",
+            "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/short-vs-long-dua-qunoot.json",
+            "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/short-vs-long-dua-qunoot.html",
+            "reads": 9
+        },
+        {
             "id": 4,
             "translationId": 4,
             "language": "en",
@@ -164,49 +207,6 @@
             "url": "https://dev.muslimsday.com/blog/sahabi-tree",
             "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/sahabi-tree.json",
             "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/sahabi-tree.html",
-            "reads": 8
-        },
-        {
-            "id": 5,
-            "translationId": 5,
-            "language": "en",
-            "slug": "surah-yaseen-heart-of-quran",
-            "title": "Why Is Surah Yaseen Called the ‘Heart of the Quran?",
-            "excerpt": "Learn the explanation of Surah Yaseen being called the heart of The Quran. Benefits of Yaseen and how to and when recite it. Learn the hadith and other reference behind claim.",
-            "featuredImage": {
-                "url": "https://dev.data.muslimsday.com/appdata/blog/media/2026/11/98c91e95-9933-4064-b1cc-ae3ba6f1b151.jpg",
-                "alt": "",
-                "width": 1075,
-                "height": 716
-            },
-            "categories": [
-                {
-                    "id": 3,
-                    "slug": "education",
-                    "name": "Education",
-                    "primary": true
-                },
-                {
-                    "id": 4,
-                    "slug": "masnun-dua",
-                    "name": "Masnun Dua",
-                    "primary": false
-                },
-                {
-                    "id": 5,
-                    "slug": "quranic-education",
-                    "name": "Quranic Education",
-                    "primary": false
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-07-29T06:17:22+00:00",
-            "updatedAt": "2026-11-16T13:21:07+00:00",
-            "readingTimeMinutes": 9,
-            "contentHash": "2d03c928d0b0b8cf551a9f475daf973fbb958f4331aca696224fad365f569d98",
-            "url": "https://dev.muslimsday.com/blog/surah-yaseen-heart-of-quran",
-            "jsonUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/surah-yaseen-heart-of-quran.json",
-            "htmlUrl": "https://dev.data.muslimsday.com/appdata/blog/en/posts/surah-yaseen-heart-of-quran.html",
             "reads": 8
         }
     ]
