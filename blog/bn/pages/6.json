@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 98,
+            "translationId": 98,
+            "language": "bn",
+            "slug": "নিয়ত-ছাড়া-ইহরাম-কাপড়",
+            "title": "নিয়ত ছাড়াই ইহরামের কাপড় পরা প্রসঙ্গে কিছু কথা",
+            "excerpt": "Post Updated at 21 May, 2025 – 11:10 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1d054c15-000e-477a-9737-e571d670790e.jpg",
+                "alt": "",
+                "width": 1280,
+                "height": 720
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-05-20T15:54:33+00:00",
+            "updatedAt": "2026-11-19T08:09:21+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "a72155f10697ec242443bf53db3c529f12a83f1dcda51bbe2bb90c44ca5487b8",
+            "url": "https://muslimsday.com/bn/blog/নিয়ত-ছাড়া-ইহরাম-কাপড়",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নিয়ত-ছাড়া-ইহরাম-কাপড়.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নিয়ত-ছাড়া-ইহরাম-কাপড়.html"
+        },
+        {
             "id": 99,
             "translationId": 99,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/জানাযার-নামায-শুরু-থেকে-ন",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জানাযার-নামায-শুরু-থেকে-ন.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জানাযার-নামায-শুরু-থেকে-ন.html"
-        },
-        {
-            "id": 118,
-            "translationId": 118,
-            "language": "bn",
-            "slug": "গায়েবানা-ও-একাধিক-জানায",
-            "title": "গায়েবানা ও একাধিক জানাযার বিধান",
-            "excerpt": "Post Updated at 30 Jan, 2025 – 11:17 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-01-30T05:17:05+00:00",
-            "updatedAt": "2026-11-19T08:09:14+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "6bb5da5b81c817a82e1bbd6c899072eade84478ad91f36f1cdb1a55a7be95c3b",
-            "url": "https://muslimsday.com/bn/blog/গায়েবানা-ও-একাধিক-জানায",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/গায়েবানা-ও-একাধিক-জানায.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/গায়েবানা-ও-একাধিক-জানায.html"
         }
     ]
 }

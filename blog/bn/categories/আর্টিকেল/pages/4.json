@@ -4,6 +4,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 207,
+            "translationId": 207,
+            "language": "bn",
+            "slug": "জিলহজের-১ম-দশকের-ফজিলত",
+            "title": "ফজিলতে পূর্ণ জিলহজের প্রথম দশক",
+            "excerpt": "Post Updated at 27 May, 2026 – 4:01 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-05-09T01:46:17+00:00",
+            "updatedAt": "2026-11-19T08:09:18+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "013e07071dba2019039bd730928ac38bc3dca885c49aa12bb37f71094cb25ca1",
+            "url": "https://muslimsday.com/bn/blog/জিলহজের-১ম-দশকের-ফজিলত",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জিলহজের-১ম-দশকের-ফজিলত.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জিলহজের-১ম-দশকের-ফজিলত.html"
+        },
+        {
             "id": 209,
             "translationId": 209,
             "language": "bn",
@@ -584,36 +614,6 @@
             "url": "https://muslimsday.com/bn/blog/সালাতুত-দুহার-ফজিলত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সালাতুত-দুহার-ফজিলত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সালাতুত-দুহার-ফজিলত.html"
-        },
-        {
-            "id": 273,
-            "translationId": 273,
-            "language": "bn",
-            "slug": "রুকু-সিজদা-সঠিকভাবে-আদায",
-            "title": "সালাতে রুকু সিজদা সঠিকভাবে আদায় করছি তো?",
-            "excerpt": "Post Updated at 29 Jul, 2025 – 12:58 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 667
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-02-24T09:27:09+00:00",
-            "updatedAt": "2026-11-19T08:09:16+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "726d760d138b8f4244b91ff507b9b3cddc29a0c2f85d5da0d1176d4543a0b722",
-            "url": "https://muslimsday.com/bn/blog/রুকু-সিজদা-সঠিকভাবে-আদায",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রুকু-সিজদা-সঠিকভাবে-আদায.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রুকু-সিজদা-সঠিকভাবে-আদায.html"
         }
     ]
 }

@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 380,
+            "translationId": 380,
+            "language": "bn",
+            "slug": "jelay-jelay-namajer-somoy-alada-keno",
+            "title": "জেলাভেদে নামাজের সময় আলাদা কেন",
+            "excerpt": "ঢাকার মসজিদে যখন ফজরের জামাত শুরু হয়, চট্টগ্রামে তখন কি একই মুহূর্তে জামাত হয়? উত্তর হলো, না। জেলাভেদে নামাজের সময় আলাদা হয়, আর এর কারণ খুব সহজ: সূর্য সব জা…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/e8518152-8a28-4c48-8729-0eb512fa17d3.webp",
+                "alt": "বাংলাদেশের মানচিত্র ধাঁচে পূর্বে সূর্যোদয় ও পশ্চিমে সূর্যাস্তের চিত্র.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-24T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:36:55+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "a1efa26279731709a89c937661f0b91e0e22ed30ae723f0c7412a690c232e1e8",
+            "url": "https://muslimsday.com/bn/blog/jelay-jelay-namajer-somoy-alada-keno",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/jelay-jelay-namajer-somoy-alada-keno.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/jelay-jelay-namajer-somoy-alada-keno.html"
+        },
+        {
             "id": 379,
             "translationId": 379,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/story-of-ansar-sahabi-1",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-1.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-1.html"
-        },
-        {
-            "id": 18,
-            "translationId": 18,
-            "language": "bn",
-            "slug": "durud-reminder",
-            "title": "মুসলিমস ডে অ্যাপের নতুন ফিচার: দরূদ রিমাইন্ডার",
-            "excerpt": "একবার দরূদ পড়লে ১০ টি রহমত নাযিল হয়, ১০ টি নেকি লেখা হয়, ১০টি গুনাহ মাফ হয়। নিয়মিত দরূদ পড়তে মুসলিমস ডের দরূদ রিমাইন্ডার ফিচারটি ব্যবহার করুন",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/cd867827-1b69-4e86-9abf-a4ea52619005.png",
-                "alt": "",
-                "width": 800,
-                "height": 598
-            },
-            "categories": [
-                {
-                    "id": 8,
-                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
-                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-03-12T10:04:35+00:00",
-            "updatedAt": "2026-11-17T03:51:28+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "caeefeab905e8472032ee2fb81ce377e1925962cc58b8ec37f926599f11d4f48",
-            "url": "https://muslimsday.com/bn/blog/durud-reminder",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/durud-reminder.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/durud-reminder.html"
         }
     ]
 }

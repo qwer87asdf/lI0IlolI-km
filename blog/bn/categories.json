@@ -125,8 +125,8 @@
         "name": "আর্টিকেল",
         "description": null,
         "parent": null,
-        "count": 81,
-        "totalPosts": 81,
+        "count": 82,
+        "totalPosts": 82,
         "totalPages": 5,
         "url": "https://muslimsday.com/bn/blog/category/আর্টিকেল",
         "pagesUrlPattern": "https://data.muslimsday.com/appdata/blog/bn/categories/আর্টিকেল/pages/{page}.json"

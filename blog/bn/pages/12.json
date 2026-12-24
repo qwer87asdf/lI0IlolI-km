@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 218,
+            "translationId": 218,
+            "language": "bn",
+            "slug": "কবুল-হজ-কয়েকটি-লক্ষণীয়",
+            "title": "কবুল হজ : কয়েকটি লক্ষণীয় বিষয়",
+            "excerpt": "Post Updated at 15 May, 2026 – 5:54 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1d054c15-000e-477a-9737-e571d670790e.jpg",
+                "alt": "",
+                "width": 1280,
+                "height": 720
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-05-05T16:44:11+00:00",
+            "updatedAt": "2026-11-19T08:09:16+00:00",
+            "readingTimeMinutes": 9,
+            "contentHash": "a2870b277d1424eba265ce0ca5af4b034d42470a56719ebeb2f2df3691c1d02b",
+            "url": "https://muslimsday.com/bn/blog/কবুল-হজ-কয়েকটি-লক্ষণীয়",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কবুল-হজ-কয়েকটি-লক্ষণীয়.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কবুল-হজ-কয়েকটি-লক্ষণীয়.html"
+        },
+        {
             "id": 219,
             "translationId": 219,
             "language": "bn",
@@ -589,36 +619,6 @@
             "url": "https://muslimsday.com/bn/blog/রোজার-সমসাময়িক-মাসআলা",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজার-সমসাময়িক-মাসআলা.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজার-সমসাময়িক-মাসআলা.html"
-        },
-        {
-            "id": 238,
-            "translationId": 238,
-            "language": "bn",
-            "slug": "দোয়া-স্বতন্ত্র-ইবাদত",
-            "title": "দোয়া একটি স্বতন্ত্র ইবাদত",
-            "excerpt": "Post Updated at 11 Aug, 2025 – 8:39 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/cce251ad-1b50-4c00-9d58-8616d331e9e7.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 532
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-03-19T11:58:17+00:00",
-            "updatedAt": "2026-11-19T08:09:22+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "84958e35ccb9606ec1422d3f08673ef41eeb4d458cb50e127c0c29cc06339a4d",
-            "url": "https://muslimsday.com/bn/blog/দোয়া-স্বতন্ত্র-ইবাদত",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দোয়া-স্বতন্ত্র-ইবাদত.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দোয়া-স্বতন্ত্র-ইবাদত.html"
         }
     ]
 }

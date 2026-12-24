@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 258,
+            "translationId": 258,
+            "language": "bn",
+            "slug": "islamic-foundation-calendar-time",
+            "title": "মুসলিমস ডে অ্যাপে কিভাবে ইসলামিক ফাউন্ডেশনের ক্যালেন্ডার অনুযায়ী সময় দেখব?",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:43 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 8,
+                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
+                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-03-02T13:55:12+00:00",
+            "updatedAt": "2026-11-17T04:05:37+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "a6b6ab0e6f5eaca49c98396f2a609af1bc4387b34655de2f08eae909830c6fa5",
+            "url": "https://muslimsday.com/bn/blog/islamic-foundation-calendar-time",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/islamic-foundation-calendar-time.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/islamic-foundation-calendar-time.html"
+        },
+        {
             "id": 259,
             "translationId": 259,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/সালাত-ভঙ্গের-কারণসমূহ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সালাত-ভঙ্গের-কারণসমূহ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সালাত-ভঙ্গের-কারণসমূহ.html"
-        },
-        {
-            "id": 278,
-            "translationId": 278,
-            "language": "bn",
-            "slug": "জুমআর-দিনের-আমল",
-            "title": "জুমআর দিনের সুন্নাহ ভিত্তিক কিছু আমল",
-            "excerpt": "Post Updated at 20 Jun, 2024 – 11:00 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/db49968e-8e1a-4575-9356-8cc28b107a68.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 600
-            },
-            "categories": [
-                {
-                    "id": 26,
-                    "slug": "মাসনূন-আমল",
-                    "name": "মাসনূন আমল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-02-10T08:14:41+00:00",
-            "updatedAt": "2026-11-19T08:09:14+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "ecddbb564e5a7fa14ebeae846e8a2ccbfbff9e115749218aae035aef90518a9e",
-            "url": "https://muslimsday.com/bn/blog/জুমআর-দিনের-আমল",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জুমআর-দিনের-আমল.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জুমআর-দিনের-আমল.html"
         }
     ]
 }

@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 38,
+            "translationId": 38,
+            "language": "bn",
+            "slug": "ঘুম-পানি-পাত্র-হাত-ডুবানো",
+            "title": "ঘুম থেকে উঠে দুই হাত ধোয়ার পূর্বে, পানির পাত্রে হাত ডুবানো নিষেধ",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:55 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/93ae8be3-a027-43f2-8550-64d256bbe4fd.jpg",
+                "alt": "",
+                "width": 1200,
+                "height": 800
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-09-11T15:45:18+00:00",
+            "updatedAt": "2026-11-19T08:09:16+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "df439d79123bf0ce15fb125900a13ad0985309a4c8147236560f122973338c02",
+            "url": "https://muslimsday.com/bn/blog/ঘুম-পানি-পাত্র-হাত-ডুবানো",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঘুম-পানি-পাত্র-হাত-ডুবানো.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঘুম-পানি-পাত্র-হাত-ডুবানো.html"
+        },
+        {
             "id": 39,
             "translationId": 39,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/খেজুর-বিচি-খাওয়া-হাস্যর",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/খেজুর-বিচি-খাওয়া-হাস্যর.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/খেজুর-বিচি-খাওয়া-হাস্যর.html"
-        },
-        {
-            "id": 58,
-            "translationId": 58,
-            "language": "bn",
-            "slug": "ফাতেমার-ঘরে-জান্নাতি-খাব",
-            "title": "নবীজির (সা) কন্যা ফাতেমা রা.-এর ঘরে জান্নাতের খাবার",
-            "excerpt": "Post Updated at 7 Aug, 2025 – 1:17 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/88515718-947b-4388-91f8-468eb3a8ebd6.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 533
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-07T07:16:21+00:00",
-            "updatedAt": "2026-11-19T08:09:19+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "6232ce5595083a33f56c161d7441f527bdc52f0a9c5c12955aa361a03b271db9",
-            "url": "https://muslimsday.com/bn/blog/ফাতেমার-ঘরে-জান্নাতি-খাব",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ফাতেমার-ঘরে-জান্নাতি-খাব.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ফাতেমার-ঘরে-জান্নাতি-খাব.html"
         }
     ]
 }

@@ -4,6 +4,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 380,
+            "translationId": 380,
+            "language": "bn",
+            "slug": "jelay-jelay-namajer-somoy-alada-keno",
+            "title": "জেলাভেদে নামাজের সময় আলাদা কেন",
+            "excerpt": "ঢাকার মসজিদে যখন ফজরের জামাত শুরু হয়, চট্টগ্রামে তখন কি একই মুহূর্তে জামাত হয়? উত্তর হলো, না। জেলাভেদে নামাজের সময় আলাদা হয়, আর এর কারণ খুব সহজ: সূর্য সব জা…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/e8518152-8a28-4c48-8729-0eb512fa17d3.webp",
+                "alt": "বাংলাদেশের মানচিত্র ধাঁচে পূর্বে সূর্যোদয় ও পশ্চিমে সূর্যাস্তের চিত্র.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-24T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:36:55+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "a1efa26279731709a89c937661f0b91e0e22ed30ae723f0c7412a690c232e1e8",
+            "url": "https://muslimsday.com/bn/blog/jelay-jelay-namajer-somoy-alada-keno",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/jelay-jelay-namajer-somoy-alada-keno.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/jelay-jelay-namajer-somoy-alada-keno.html"
+        },
+        {
             "id": 379,
             "translationId": 379,
             "language": "bn",
@@ -572,36 +602,6 @@
             "url": "https://muslimsday.com/bn/blog/ধূমপান-করার-বিধান",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ধূমপান-করার-বিধান.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ধূমপান-করার-বিধান.html"
-        },
-        {
-            "id": 101,
-            "translationId": 101,
-            "language": "bn",
-            "slug": "how-to-respond-to-gaza-genocide-2",
-            "title": "গাজায় গণহত্যার প্রেক্ষিতে আমাদের করণীয় (২)",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:55 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/15f22f5a-4cb5-44b6-8cf5-5e30b8c9b7b5.jpg",
-                "alt": "",
-                "width": 728,
-                "height": 455
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-04-21T14:40:49+00:00",
-            "updatedAt": "2026-11-19T08:09:17+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "8f8d65b11a2296d5f3c8b70c65901b062f8898d55176fd2494ed1c095bb366be",
-            "url": "https://muslimsday.com/bn/blog/how-to-respond-to-gaza-genocide-2",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/how-to-respond-to-gaza-genocide-2.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/how-to-respond-to-gaza-genocide-2.html"
         }
     ]
 }

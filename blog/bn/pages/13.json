@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 238,
+            "translationId": 238,
+            "language": "bn",
+            "slug": "দোয়া-স্বতন্ত্র-ইবাদত",
+            "title": "দোয়া একটি স্বতন্ত্র ইবাদত",
+            "excerpt": "Post Updated at 11 Aug, 2025 – 8:39 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/cce251ad-1b50-4c00-9d58-8616d331e9e7.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 532
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-03-19T11:58:17+00:00",
+            "updatedAt": "2026-11-19T08:09:22+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "84958e35ccb9606ec1422d3f08673ef41eeb4d458cb50e127c0c29cc06339a4d",
+            "url": "https://muslimsday.com/bn/blog/দোয়া-স্বতন্ত্র-ইবাদত",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দোয়া-স্বতন্ত্র-ইবাদত.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দোয়া-স্বতন্ত্র-ইবাদত.html"
+        },
+        {
             "id": 239,
             "translationId": 239,
             "language": "bn",
@@ -577,36 +607,6 @@
             "url": "https://muslimsday.com/bn/blog/time-difference-ifa-muslims-day",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/time-difference-ifa-muslims-day.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/time-difference-ifa-muslims-day.html"
-        },
-        {
-            "id": 258,
-            "translationId": 258,
-            "language": "bn",
-            "slug": "islamic-foundation-calendar-time",
-            "title": "মুসলিমস ডে অ্যাপে কিভাবে ইসলামিক ফাউন্ডেশনের ক্যালেন্ডার অনুযায়ী সময় দেখব?",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:43 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 8,
-                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
-                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-03-02T13:55:12+00:00",
-            "updatedAt": "2026-11-17T04:05:37+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "a6b6ab0e6f5eaca49c98396f2a609af1bc4387b34655de2f08eae909830c6fa5",
-            "url": "https://muslimsday.com/bn/blog/islamic-foundation-calendar-time",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/islamic-foundation-calendar-time.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/islamic-foundation-calendar-time.html"
         }
     ]
 }

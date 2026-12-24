@@ -4,6 +4,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 273,
+            "translationId": 273,
+            "language": "bn",
+            "slug": "রুকু-সিজদা-সঠিকভাবে-আদায",
+            "title": "সালাতে রুকু সিজদা সঠিকভাবে আদায় করছি তো?",
+            "excerpt": "Post Updated at 29 Jul, 2025 – 12:58 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-02-24T09:27:09+00:00",
+            "updatedAt": "2026-11-19T08:09:16+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "726d760d138b8f4244b91ff507b9b3cddc29a0c2f85d5da0d1176d4543a0b722",
+            "url": "https://muslimsday.com/bn/blog/রুকু-সিজদা-সঠিকভাবে-আদায",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রুকু-সিজদা-সঠিকভাবে-আদায.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রুকু-সিজদা-সঠিকভাবে-আদায.html"
+        },
+        {
             "id": 279,
             "translationId": 279,
             "language": "bn",

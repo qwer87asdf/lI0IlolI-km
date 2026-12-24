@@ -4,6 +4,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 101,
+            "translationId": 101,
+            "language": "bn",
+            "slug": "how-to-respond-to-gaza-genocide-2",
+            "title": "গাজায় গণহত্যার প্রেক্ষিতে আমাদের করণীয় (২)",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:55 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/15f22f5a-4cb5-44b6-8cf5-5e30b8c9b7b5.jpg",
+                "alt": "",
+                "width": 728,
+                "height": 455
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-04-21T14:40:49+00:00",
+            "updatedAt": "2026-11-19T08:09:17+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "8f8d65b11a2296d5f3c8b70c65901b062f8898d55176fd2494ed1c095bb366be",
+            "url": "https://muslimsday.com/bn/blog/how-to-respond-to-gaza-genocide-2",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/how-to-respond-to-gaza-genocide-2.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/how-to-respond-to-gaza-genocide-2.html"
+        },
+        {
             "id": 103,
             "translationId": 103,
             "language": "bn",
@@ -584,36 +614,6 @@
             "url": "https://muslimsday.com/bn/blog/নবজাতকের-উপহার",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নবজাতকের-উপহার.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নবজাতকের-উপহার.html"
-        },
-        {
-            "id": 158,
-            "translationId": 158,
-            "language": "bn",
-            "slug": "নতুন-টাকা-কেনা-বেচা-রিবা",
-            "title": "নতুন টাকা কেনা-বেচা করা রিবার অন্তর্ভুক্ত",
-            "excerpt": "Post Updated at 6 Apr, 2024 – 9:55 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/56ef3b92-bbb3-44e4-b010-63e63d08507d.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 667
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-04-06T03:35:25+00:00",
-            "updatedAt": "2026-11-19T08:09:14+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "cbad3eb091201425a51e773f7dc95fe5b37bc7a3fd69f44c9b6d14f9e1e1a14b",
-            "url": "https://muslimsday.com/bn/blog/নতুন-টাকা-কেনা-বেচা-রিবা",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নতুন-টাকা-কেনা-বেচা-রিবা.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নতুন-টাকা-কেনা-বেচা-রিবা.html"
         }
     ]
 }

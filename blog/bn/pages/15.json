@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 278,
+            "translationId": 278,
+            "language": "bn",
+            "slug": "জুমআর-দিনের-আমল",
+            "title": "জুমআর দিনের সুন্নাহ ভিত্তিক কিছু আমল",
+            "excerpt": "Post Updated at 20 Jun, 2024 – 11:00 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/db49968e-8e1a-4575-9356-8cc28b107a68.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 600
+            },
+            "categories": [
+                {
+                    "id": 26,
+                    "slug": "মাসনূন-আমল",
+                    "name": "মাসনূন আমল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-02-10T08:14:41+00:00",
+            "updatedAt": "2026-11-19T08:09:14+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "ecddbb564e5a7fa14ebeae846e8a2ccbfbff9e115749218aae035aef90518a9e",
+            "url": "https://muslimsday.com/bn/blog/জুমআর-দিনের-আমল",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জুমআর-দিনের-আমল.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জুমআর-দিনের-আমল.html"
+        },
+        {
             "id": 279,
             "translationId": 279,
             "language": "bn",
