@@ -1,6 +1,30 @@
 {
     "events": [
         {
+            "id": "55-victory-offer-ends-dec25-ar",
+            "icon": "https://data.muslimsday.com/appdata/image/bangladesh-dSOC2KE3.png",
+            "title": "خصم 55% على Muslims Day Premium!",
+            "description": "سارع! ينتهي العرض في 25 ديسمبر. لا تفوّت الفرصة!",
+            "startTime": 1798100340000,
+            "endTime": 1798221540000,
+            "isActive": true,
+            "priority": 200,
+            "supportedCountries": [],
+            "action": {
+                "type": "web",
+                "url": "https://id.kahf.co/pay?product_code=muslimsday_silver_monthly&coupon_code=VICTDAY55&utm_source=in-app-notice&utm_medium=app_notice&utm_campaign=victoryday2026"
+            },
+            "targeting": {
+                "payment": {
+                    "rules": [
+                        {
+                            "audience": "non_premium"
+                        }
+                    ]
+                }
+            }
+        },
+        {
             "id": "amal-day-monday-ar",
             "icon": "https://data.muslimsday.com/appdata/image/amal-day-monday-FES3B43I.png",
             "title": "اليوم الاثنين، يوم عرض أعمال العباد",
