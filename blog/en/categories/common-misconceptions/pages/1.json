@@ -4,6 +4,66 @@
     "totalPages": 3,
     "items": [
         {
+            "id": 449,
+            "translationId": 449,
+            "language": "en",
+            "slug": "new-year-reflection-learn-from-the-past",
+            "title": "A New Year Reflection: Let Us Learn From the Past",
+            "excerpt": "When a new year arrives, we exchange familiar greetings: Happy New Year, or its equivalent in our own language. We hope the year goes well and that every day of…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/451359a7-5a83-4976-a2ed-cb3a1bc93db5.webp",
+                "alt": "An open notebook with blank lines and a pen on a desk at sunrise",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-24T05:36:00+00:00",
+            "updatedAt": "2026-12-24T09:02:18+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "dba0821a6e9a1cec2a3786060428f9e2290218f47910242ce2987305f0a01e70",
+            "url": "https://muslimsday.com/blog/new-year-reflection-learn-from-the-past",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/new-year-reflection-learn-from-the-past.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/new-year-reflection-learn-from-the-past.html"
+        },
+        {
+            "id": 448,
+            "translationId": 448,
+            "language": "en",
+            "slug": "thirty-first-night-celebration-islam",
+            "title": "Thirty-First Night: A Celebration, or Harm to Others?",
+            "excerpt": "Thirty-First Night is the first hour of the English New Year, marked with fireworks, firecrackers and sky lanterns. Because the occasion is a New Year celebrati…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/c505af71-efe9-4b01-b0e9-ae1319bff148.webp",
+                "alt": "A quiet city street at night under a clear moonlit sky",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-23T14:18:00+00:00",
+            "updatedAt": "2026-12-24T09:02:16+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "cb8dc4bb4f2dd40a680b92239fecd34b35743a4771d96b91b9659e6d07833b71",
+            "url": "https://muslimsday.com/blog/thirty-first-night-celebration-islam",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/thirty-first-night-celebration-islam.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/thirty-first-night-celebration-islam.html"
+        },
+        {
             "id": 447,
             "translationId": 447,
             "language": "en",
@@ -542,66 +602,6 @@
             "url": "https://muslimsday.com/blog/masbuq-imam-sahw-sajdah-salam",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/masbuq-imam-sahw-sajdah-salam.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/masbuq-imam-sahw-sajdah-salam.html"
-        },
-        {
-            "id": 429,
-            "translationId": 429,
-            "language": "en",
-            "slug": "fajr-sunnah-after-jamaah-starts",
-            "title": "Starting the Sunnah Before the Fard Prayer Without Checking the Time",
-            "excerpt": "You walk into the mosque and the congregation for Fajr has already begun. Do you stand up for the two rakahs of sunnah, or join the row? The answer depends on o…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/f28be055-8f7e-4769-8d4f-407656f79e48.webp",
-                "alt": "Quiet mosque veranda at dawn with a pillar and an empty prayer mat",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-28T02:50:00+00:00",
-            "updatedAt": "2026-12-23T05:17:28+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "4dc48c8540ab3252bfd5ba680b70f7208845b851bf088f7101d8c570ff0adc6d",
-            "url": "https://muslimsday.com/blog/fajr-sunnah-after-jamaah-starts",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fajr-sunnah-after-jamaah-starts.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fajr-sunnah-after-jamaah-starts.html"
-        },
-        {
-            "id": 428,
-            "translationId": 428,
-            "language": "en",
-            "slug": "turban-prayer-seventy-times-reward",
-            "title": "Does Praying in a Turban Earn 70 Times More Reward?",
-            "excerpt": "A saying is common in many communities about the virtue of praying in a turban. This article looks at the claim that praying in a turban earns seventy times mor…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/ec48ed9e-010a-47ea-9b52-f3ff62e78767.webp",
-                "alt": "A folded cloth beside a prayer mat in soft light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-27T15:11:00+00:00",
-            "updatedAt": "2026-12-23T05:17:26+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "50a30ef6b19721ee7aaa9afa5b25898dacb7b5cc41216d078175bdf7b32e8b86",
-            "url": "https://muslimsday.com/blog/turban-prayer-seventy-times-reward",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/turban-prayer-seventy-times-reward.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/turban-prayer-seventy-times-reward.html"
         }
     ]
 }

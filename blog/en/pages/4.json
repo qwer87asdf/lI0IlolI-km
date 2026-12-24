@@ -3,6 +3,66 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 411,
+            "translationId": 411,
+            "language": "en",
+            "slug": "dog-touching-clothes-najis",
+            "title": "Does a Dog Touching Your Clothes Make Them Impure?",
+            "excerpt": "Many people think a dog's body is impure, so if their body or clothes touch a dog, they become impure. This is a mistaken idea. A dog's saliva is impure, but a…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/fdf90792-2e60-41e3-8e9a-cf912180d336.webp",
+                "alt": "Folded clothes on a garden bench in soft light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-26T15:58:00+00:00",
+            "updatedAt": "2026-12-23T05:16:59+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "a4fdfb93a902e28c800a41c203a4cf91fae72d86ba0831cd64cc0a50ada1b907",
+            "url": "https://muslimsday.com/blog/dog-touching-clothes-najis",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/dog-touching-clothes-najis.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/dog-touching-clothes-najis.html"
+        },
+        {
+            "id": 286,
+            "translationId": 286,
+            "language": "en",
+            "slug": "ramadan-countdown-your-100-day-preparation-plan",
+            "title": "Ramadan Countdown: Your 100-Day Preparation Plan for Spiritual, Physical and Financial Readiness",
+            "excerpt": "Ramadan has a way of arriving before we feel ready. One moment, it seems months away. Suddenly, we are planning groceries, adjusting our sleep schedules, settin…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/52c5a0ca-2353-41b1-a413-e75871655fe6.jpg",
+                "alt": "",
+                "width": 1075,
+                "height": 716
+            },
+            "categories": [
+                {
+                    "id": 69,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-25T09:08:00+00:00",
+            "updatedAt": "2026-11-19T07:09:03+00:00",
+            "readingTimeMinutes": 12,
+            "contentHash": "7eff36558eb53a733acde7f55218447a904e65b9bd2c7a5b363a22a9d34d91bd",
+            "url": "https://muslimsday.com/blog/ramadan-countdown-your-100-day-preparation-plan",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-countdown-your-100-day-preparation-plan.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-countdown-your-100-day-preparation-plan.html"
+        },
+        {
             "id": 285,
             "translationId": 285,
             "language": "en",
@@ -541,66 +601,6 @@
             "url": "https://muslimsday.com/blog/donation-box-during-jumuah-khutbah",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/donation-box-during-jumuah-khutbah.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/donation-box-during-jumuah-khutbah.html"
-        },
-        {
-            "id": 394,
-            "translationId": 394,
-            "language": "en",
-            "slug": "durood-listening-fish-story-fabricated",
-            "title": "The Fish That Listened to Durood: A Fabricated Story",
-            "excerpt": "A book published from a library in Dhaka, called Baro Chander Fazilat, tells a story to explain the virtue of durood (salawat on the Prophet, peace be upon him)…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/013b5959-d4d7-41d9-babc-f7fac9baa769.webp",
-                "alt": "A wooden boat silhouette on a calm river at dusk",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-09-24T02:52:00+00:00",
-            "updatedAt": "2026-12-23T05:16:33+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "f44456f271b60dc14656b4b4e5cb09c9b8e03f7ae0c1595b4acd502e078aed34",
-            "url": "https://muslimsday.com/blog/durood-listening-fish-story-fabricated",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/durood-listening-fish-story-fabricated.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/durood-listening-fish-story-fabricated.html"
-        },
-        {
-            "id": 1,
-            "translationId": 1,
-            "language": "en",
-            "slug": "contributors-impact-on-july-2026",
-            "title": "One Month, 61 Million Reminders: Contributors Impact Throughout the July 2026",
-            "excerpt": "Get the update of contributors impact throughout the month of july 2026. How people from all over the world helped us to reach many muslims and helping us making ummah better everyday.",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/7004bc3b-09dd-4c27-8b57-6ce1f60215c4.png",
-                "alt": "",
-                "width": 1254,
-                "height": 706
-            },
-            "categories": [
-                {
-                    "id": 1,
-                    "slug": "updates",
-                    "name": "Updates",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-08-17T07:47:14+00:00",
-            "updatedAt": "2026-11-17T03:48:11+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "044c60c20e3d10b2b2cbb242e71dbd43914359fdd8889f6353688258b0ec8c79",
-            "url": "https://muslimsday.com/blog/contributors-impact-on-july-2026",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/contributors-impact-on-july-2026.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/contributors-impact-on-july-2026.html"
         }
     ]
 }

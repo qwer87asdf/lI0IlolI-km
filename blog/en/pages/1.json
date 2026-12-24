@@ -3,6 +3,66 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 449,
+            "translationId": 449,
+            "language": "en",
+            "slug": "new-year-reflection-learn-from-the-past",
+            "title": "A New Year Reflection: Let Us Learn From the Past",
+            "excerpt": "When a new year arrives, we exchange familiar greetings: Happy New Year, or its equivalent in our own language. We hope the year goes well and that every day of…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/451359a7-5a83-4976-a2ed-cb3a1bc93db5.webp",
+                "alt": "An open notebook with blank lines and a pen on a desk at sunrise",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-24T05:36:00+00:00",
+            "updatedAt": "2026-12-24T09:02:18+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "dba0821a6e9a1cec2a3786060428f9e2290218f47910242ce2987305f0a01e70",
+            "url": "https://muslimsday.com/blog/new-year-reflection-learn-from-the-past",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/new-year-reflection-learn-from-the-past.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/new-year-reflection-learn-from-the-past.html"
+        },
+        {
+            "id": 448,
+            "translationId": 448,
+            "language": "en",
+            "slug": "thirty-first-night-celebration-islam",
+            "title": "Thirty-First Night: A Celebration, or Harm to Others?",
+            "excerpt": "Thirty-First Night is the first hour of the English New Year, marked with fireworks, firecrackers and sky lanterns. Because the occasion is a New Year celebrati…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/c505af71-efe9-4b01-b0e9-ae1319bff148.webp",
+                "alt": "A quiet city street at night under a clear moonlit sky",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-23T14:18:00+00:00",
+            "updatedAt": "2026-12-24T09:02:16+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "cb8dc4bb4f2dd40a680b92239fecd34b35743a4771d96b91b9659e6d07833b71",
+            "url": "https://muslimsday.com/blog/thirty-first-night-celebration-islam",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/thirty-first-night-celebration-islam.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/thirty-first-night-celebration-islam.html"
+        },
+        {
             "id": 447,
             "translationId": 447,
             "language": "en",
@@ -541,66 +601,6 @@
             "url": "https://muslimsday.com/blog/no-payment-for-itikaf",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/no-payment-for-itikaf.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/no-payment-for-itikaf.html"
-        },
-        {
-            "id": 349,
-            "translationId": 349,
-            "language": "en",
-            "slug": "ramadan-intentions-and-goals",
-            "title": "Ramadan Intentions and Goals: How to Set Both Sincerely",
-            "excerpt": "Setting Ramadan intentions means deciding, before the month begins, why you are fasting and what you hope to do with the time Allah gives you. Goals are the pra…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/80142076-cee1-4166-a5ec-729362a95766.webp",
-                "alt": "Open notebook with empty lines beside a pen, prayer beads and a lantern",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 70,
-                    "slug": "ramadan",
-                    "name": "Ramadan",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-13T03:00:00+00:00",
-            "updatedAt": "2026-12-23T12:22:19+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "4cb23ebd8494aef69fb6914d82824ec88b4c52b1cf06ec02d06697390b8f338d",
-            "url": "https://muslimsday.com/blog/ramadan-intentions-and-goals",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-intentions-and-goals.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-intentions-and-goals.html"
-        },
-        {
-            "id": 438,
-            "translationId": 438,
-            "language": "en",
-            "slug": "common-mistakes-in-eid-prayer",
-            "title": "Common Mistakes in Eid Prayer: Takbirs, Counting and Hugging",
-            "excerpt": "Many of us make a few small mistakes in the Eid prayer without realising it. Some are about the extra takbirs: forgetting them, or losing count. Another is a ha…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/87bf2aaa-160e-4eec-883e-a68f62dc2b11.webp",
-                "alt": "Rows of prayer mats on an open ground in soft morning light.",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-12T09:18:00+00:00",
-            "updatedAt": "2026-12-23T12:22:36+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "39539dd15fb9e6ceb2c6f204284f31035f42e44560c7345a51ada1068b061edb",
-            "url": "https://muslimsday.com/blog/common-mistakes-in-eid-prayer",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-mistakes-in-eid-prayer.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-mistakes-in-eid-prayer.html"
         }
     ]
 }

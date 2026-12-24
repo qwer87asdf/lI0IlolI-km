@@ -3,6 +3,66 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 430,
+            "translationId": 430,
+            "language": "en",
+            "slug": "masbuq-imam-sahw-sajdah-salam",
+            "title": "Should a Masbuq Give Salam With the Imam for the Sahw Sajdah?",
+            "excerpt": "A masbuq is a person who did not catch the whole prayer with the imam and missed some rakahs. What should a masbuq do when the imam gives salam in order to perf…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/7c0b882b-8ed7-48b3-8b7a-766949422a38.webp",
+                "alt": "Empty mosque prayer rows in soft light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-29T04:09:00+00:00",
+            "updatedAt": "2026-12-23T12:22:31+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "0e807573bfdd48a8c2a84554a2cad50470d7b4f61d8ce2a53a5ccd93a4dbffb1",
+            "url": "https://muslimsday.com/blog/masbuq-imam-sahw-sajdah-salam",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/masbuq-imam-sahw-sajdah-salam.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/masbuq-imam-sahw-sajdah-salam.html"
+        },
+        {
+            "id": 429,
+            "translationId": 429,
+            "language": "en",
+            "slug": "fajr-sunnah-after-jamaah-starts",
+            "title": "Starting the Sunnah Before the Fard Prayer Without Checking the Time",
+            "excerpt": "You walk into the mosque and the congregation for Fajr has already begun. Do you stand up for the two rakahs of sunnah, or join the row? The answer depends on o…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/f28be055-8f7e-4769-8d4f-407656f79e48.webp",
+                "alt": "Quiet mosque veranda at dawn with a pillar and an empty prayer mat",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-28T02:50:00+00:00",
+            "updatedAt": "2026-12-23T05:17:28+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "4dc48c8540ab3252bfd5ba680b70f7208845b851bf088f7101d8c570ff0adc6d",
+            "url": "https://muslimsday.com/blog/fajr-sunnah-after-jamaah-starts",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fajr-sunnah-after-jamaah-starts.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fajr-sunnah-after-jamaah-starts.html"
+        },
+        {
             "id": 428,
             "translationId": 428,
             "language": "en",
@@ -541,66 +601,6 @@
             "url": "https://muslimsday.com/blog/choosing-auspicious-wedding-day-islam",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/choosing-auspicious-wedding-day-islam.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/choosing-auspicious-wedding-day-islam.html"
-        },
-        {
-            "id": 411,
-            "translationId": 411,
-            "language": "en",
-            "slug": "dog-touching-clothes-najis",
-            "title": "Does a Dog Touching Your Clothes Make Them Impure?",
-            "excerpt": "Many people think a dog's body is impure, so if their body or clothes touch a dog, they become impure. This is a mistaken idea. A dog's saliva is impure, but a…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/fdf90792-2e60-41e3-8e9a-cf912180d336.webp",
-                "alt": "Folded clothes on a garden bench in soft light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-26T15:58:00+00:00",
-            "updatedAt": "2026-12-23T05:16:59+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "a4fdfb93a902e28c800a41c203a4cf91fae72d86ba0831cd64cc0a50ada1b907",
-            "url": "https://muslimsday.com/blog/dog-touching-clothes-najis",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/dog-touching-clothes-najis.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/dog-touching-clothes-najis.html"
-        },
-        {
-            "id": 286,
-            "translationId": 286,
-            "language": "en",
-            "slug": "ramadan-countdown-your-100-day-preparation-plan",
-            "title": "Ramadan Countdown: Your 100-Day Preparation Plan for Spiritual, Physical and Financial Readiness",
-            "excerpt": "Ramadan has a way of arriving before we feel ready. One moment, it seems months away. Suddenly, we are planning groceries, adjusting our sleep schedules, settin…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/52c5a0ca-2353-41b1-a413-e75871655fe6.jpg",
-                "alt": "",
-                "width": 1075,
-                "height": 716
-            },
-            "categories": [
-                {
-                    "id": 69,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-25T09:08:00+00:00",
-            "updatedAt": "2026-11-19T07:09:03+00:00",
-            "readingTimeMinutes": 12,
-            "contentHash": "7eff36558eb53a733acde7f55218447a904e65b9bd2c7a5b363a22a9d34d91bd",
-            "url": "https://muslimsday.com/blog/ramadan-countdown-your-100-day-preparation-plan",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-countdown-your-100-day-preparation-plan.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-countdown-your-100-day-preparation-plan.html"
         }
     ]
 }

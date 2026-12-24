@@ -3,6 +3,66 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 349,
+            "translationId": 349,
+            "language": "en",
+            "slug": "ramadan-intentions-and-goals",
+            "title": "Ramadan Intentions and Goals: How to Set Both Sincerely",
+            "excerpt": "Setting Ramadan intentions means deciding, before the month begins, why you are fasting and what you hope to do with the time Allah gives you. Goals are the pra…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/80142076-cee1-4166-a5ec-729362a95766.webp",
+                "alt": "Open notebook with empty lines beside a pen, prayer beads and a lantern",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-13T03:00:00+00:00",
+            "updatedAt": "2026-12-23T12:22:19+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "4cb23ebd8494aef69fb6914d82824ec88b4c52b1cf06ec02d06697390b8f338d",
+            "url": "https://muslimsday.com/blog/ramadan-intentions-and-goals",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-intentions-and-goals.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-intentions-and-goals.html"
+        },
+        {
+            "id": 438,
+            "translationId": 438,
+            "language": "en",
+            "slug": "common-mistakes-in-eid-prayer",
+            "title": "Common Mistakes in Eid Prayer: Takbirs, Counting and Hugging",
+            "excerpt": "Many of us make a few small mistakes in the Eid prayer without realising it. Some are about the extra takbirs: forgetting them, or losing count. Another is a ha…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/87bf2aaa-160e-4eec-883e-a68f62dc2b11.webp",
+                "alt": "Rows of prayer mats on an open ground in soft morning light.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-12T09:18:00+00:00",
+            "updatedAt": "2026-12-23T12:22:36+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "39539dd15fb9e6ceb2c6f204284f31035f42e44560c7345a51ada1068b061edb",
+            "url": "https://muslimsday.com/blog/common-mistakes-in-eid-prayer",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-mistakes-in-eid-prayer.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-mistakes-in-eid-prayer.html"
+        },
+        {
             "id": 348,
             "translationId": 348,
             "language": "en",
@@ -541,66 +601,6 @@
             "url": "https://muslimsday.com/blog/salah-miraj-of-the-believer-not-a-hadith",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/salah-miraj-of-the-believer-not-a-hadith.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/salah-miraj-of-the-believer-not-a-hadith.html"
-        },
-        {
-            "id": 430,
-            "translationId": 430,
-            "language": "en",
-            "slug": "masbuq-imam-sahw-sajdah-salam",
-            "title": "Should a Masbuq Give Salam With the Imam for the Sahw Sajdah?",
-            "excerpt": "A masbuq is a person who did not catch the whole prayer with the imam and missed some rakahs. What should a masbuq do when the imam gives salam in order to perf…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/7c0b882b-8ed7-48b3-8b7a-766949422a38.webp",
-                "alt": "Empty mosque prayer rows in soft light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-29T04:09:00+00:00",
-            "updatedAt": "2026-12-23T12:22:31+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "0e807573bfdd48a8c2a84554a2cad50470d7b4f61d8ce2a53a5ccd93a4dbffb1",
-            "url": "https://muslimsday.com/blog/masbuq-imam-sahw-sajdah-salam",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/masbuq-imam-sahw-sajdah-salam.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/masbuq-imam-sahw-sajdah-salam.html"
-        },
-        {
-            "id": 429,
-            "translationId": 429,
-            "language": "en",
-            "slug": "fajr-sunnah-after-jamaah-starts",
-            "title": "Starting the Sunnah Before the Fard Prayer Without Checking the Time",
-            "excerpt": "You walk into the mosque and the congregation for Fajr has already begun. Do you stand up for the two rakahs of sunnah, or join the row? The answer depends on o…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/f28be055-8f7e-4769-8d4f-407656f79e48.webp",
-                "alt": "Quiet mosque veranda at dawn with a pillar and an empty prayer mat",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-28T02:50:00+00:00",
-            "updatedAt": "2026-12-23T05:17:28+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "4dc48c8540ab3252bfd5ba680b70f7208845b851bf088f7101d8c570ff0adc6d",
-            "url": "https://muslimsday.com/blog/fajr-sunnah-after-jamaah-starts",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fajr-sunnah-after-jamaah-starts.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fajr-sunnah-after-jamaah-starts.html"
         }
     ]
 }

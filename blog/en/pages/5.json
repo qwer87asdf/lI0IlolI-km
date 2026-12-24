@@ -3,6 +3,66 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 394,
+            "translationId": 394,
+            "language": "en",
+            "slug": "durood-listening-fish-story-fabricated",
+            "title": "The Fish That Listened to Durood: A Fabricated Story",
+            "excerpt": "A book published from a library in Dhaka, called Baro Chander Fazilat, tells a story to explain the virtue of durood (salawat on the Prophet, peace be upon him)…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/013b5959-d4d7-41d9-babc-f7fac9baa769.webp",
+                "alt": "A wooden boat silhouette on a calm river at dusk",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-09-24T02:52:00+00:00",
+            "updatedAt": "2026-12-23T05:16:33+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "f44456f271b60dc14656b4b4e5cb09c9b8e03f7ae0c1595b4acd502e078aed34",
+            "url": "https://muslimsday.com/blog/durood-listening-fish-story-fabricated",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/durood-listening-fish-story-fabricated.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/durood-listening-fish-story-fabricated.html"
+        },
+        {
+            "id": 1,
+            "translationId": 1,
+            "language": "en",
+            "slug": "contributors-impact-on-july-2026",
+            "title": "One Month, 61 Million Reminders: Contributors Impact Throughout the July 2026",
+            "excerpt": "Get the update of contributors impact throughout the month of july 2026. How people from all over the world helped us to reach many muslims and helping us making ummah better everyday.",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/7004bc3b-09dd-4c27-8b57-6ce1f60215c4.png",
+                "alt": "",
+                "width": 1254,
+                "height": 706
+            },
+            "categories": [
+                {
+                    "id": 1,
+                    "slug": "updates",
+                    "name": "Updates",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-08-17T07:47:14+00:00",
+            "updatedAt": "2026-11-17T03:48:11+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "044c60c20e3d10b2b2cbb242e71dbd43914359fdd8889f6353688258b0ec8c79",
+            "url": "https://muslimsday.com/blog/contributors-impact-on-july-2026",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/contributors-impact-on-july-2026.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/contributors-impact-on-july-2026.html"
+        },
+        {
             "id": 2,
             "translationId": 2,
             "language": "en",

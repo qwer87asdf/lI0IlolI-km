@@ -4,6 +4,66 @@
     "totalPages": 3,
     "items": [
         {
+            "id": 409,
+            "translationId": 409,
+            "language": "en",
+            "slug": "is-animal-slaughtered-by-a-woman-halal",
+            "title": "Is an Animal Slaughtered by a Woman Halal?",
+            "excerpt": "Some people think that if a woman slaughters a chicken or another animal, it is not halal to eat. This is a misconception. An animal slaughtered by a woman in t…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/d391c916-cebf-4cbe-a069-449374b1b7fd.webp",
+                "alt": "Kitchen counter with a basket of eggs and herbs in morning light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-23T15:20:00+00:00",
+            "updatedAt": "2026-12-23T05:16:56+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "58d9119c9520cc1afce501980d286a69fea75457c49806e8c582ce343af3e45e",
+            "url": "https://muslimsday.com/blog/is-animal-slaughtered-by-a-woman-halal",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/is-animal-slaughtered-by-a-woman-halal.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/is-animal-slaughtered-by-a-woman-halal.html"
+        },
+        {
+            "id": 408,
+            "translationId": 408,
+            "language": "en",
+            "slug": "aqiqah-meat-can-parents-eat-it",
+            "title": "Can Parents Eat the Aqiqah Meat of Their Own Child?",
+            "excerpt": "Some people believe that the parents of a newborn cannot eat the aqiqah meat. According to this idea, all of it must be given away to the neighbours and to poor…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/850b9d81-e1da-46cb-aca6-372377b12f0e.webp",
+                "alt": "Plates of shared food on a wooden table in warm light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-22T11:09:00+00:00",
+            "updatedAt": "2026-12-23T05:16:55+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "25157169e3e5f232b7d751c844cc505ea0e159e5c3e3e18675296be27949ada8",
+            "url": "https://muslimsday.com/blog/aqiqah-meat-can-parents-eat-it",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/aqiqah-meat-can-parents-eat-it.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/aqiqah-meat-can-parents-eat-it.html"
+        },
+        {
             "id": 407,
             "translationId": 407,
             "language": "en",
