@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 428,
+            "translationId": 428,
+            "language": "en",
+            "slug": "turban-prayer-seventy-times-reward",
+            "title": "Does Praying in a Turban Earn 70 Times More Reward?",
+            "excerpt": "A saying is common in many communities about the virtue of praying in a turban. This article looks at the claim that praying in a turban earns seventy times mor…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/ec48ed9e-010a-47ea-9b52-f3ff62e78767.webp",
+                "alt": "A folded cloth beside a prayer mat in soft light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-27T15:11:00+00:00",
+            "updatedAt": "2026-12-23T05:17:26+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "50a30ef6b19721ee7aaa9afa5b25898dacb7b5cc41216d078175bdf7b32e8b86",
+            "url": "https://muslimsday.com/blog/turban-prayer-seventy-times-reward",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/turban-prayer-seventy-times-reward.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/turban-prayer-seventy-times-reward.html"
+        },
+        {
             "id": 427,
             "translationId": 427,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/ramadan-countdown-your-100-day-preparation-plan",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-countdown-your-100-day-preparation-plan.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-countdown-your-100-day-preparation-plan.html"
-        },
-        {
-            "id": 285,
-            "translationId": 285,
-            "language": "en",
-            "slug": "when-is-ramadan-2027",
-            "title": "When Is Ramadan 2027? Dates, Moon Sighting and Eid Prediction",
-            "excerpt": "Ramadan 2027 is expected to begin in February, bringing the holy month of fasting, prayer, Quran recitation, charity, and spiritual reflection to Muslims around…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/628fadd8-ed85-4f78-9a35-1db22d73b727.jpg",
-                "alt": "",
-                "width": 1169,
-                "height": 658
-            },
-            "categories": [
-                {
-                    "id": 69,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-25T08:02:36+00:00",
-            "updatedAt": "2026-11-18T10:36:18+00:00",
-            "readingTimeMinutes": 11,
-            "contentHash": "9dabf6d22f2ec118d0aedaceb1ce90d391f8f190692d440a3e3c31fe62c65102",
-            "url": "https://muslimsday.com/blog/when-is-ramadan-2027",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-is-ramadan-2027.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-is-ramadan-2027.html"
         }
     ]
 }

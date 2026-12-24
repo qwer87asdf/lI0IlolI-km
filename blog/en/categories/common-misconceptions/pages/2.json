@@ -4,6 +4,36 @@
     "totalPages": 3,
     "items": [
         {
+            "id": 427,
+            "translationId": 427,
+            "language": "en",
+            "slug": "joining-jamaah-at-final-sitting",
+            "title": "Arrived During the Final Sitting? Still Join the Congregation",
+            "excerpt": "You reach the mosque and the congregation is already in the last sitting, reciting the tashahhud. Should you join, or start your own prayer? This article answer…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/378d443b-4cc1-497b-9b1f-2f16312bbc35.webp",
+                "alt": "A mosque door slightly open with warm light inside",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-25T12:04:00+00:00",
+            "updatedAt": "2026-12-23T05:17:25+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "5df4255f52ea6bc6e6f90909e3b043c7a8f33b8f16b1539077f80299aee56cbc",
+            "url": "https://muslimsday.com/blog/joining-jamaah-at-final-sitting",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/joining-jamaah-at-final-sitting.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/joining-jamaah-at-final-sitting.html"
+        },
+        {
             "id": 426,
             "translationId": 426,
             "language": "en",
@@ -572,36 +602,6 @@
             "url": "https://muslimsday.com/blog/aqiqah-meat-can-parents-eat-it",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/aqiqah-meat-can-parents-eat-it.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/aqiqah-meat-can-parents-eat-it.html"
-        },
-        {
-            "id": 407,
-            "translationId": 407,
-            "language": "en",
-            "slug": "groom-father-seeing-bride-before-marriage",
-            "title": "Should the Groom's Father Also See the Bride Before the Wedding?",
-            "excerpt": "In many families, when the groom's side goes to see a prospective bride, the groom's father looks at her too. The thinking is that there is no harm in a father…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5ee6f59a-ea5f-4eec-8c2b-e842d69ee5be.webp",
-                "alt": "Closed wooden door beside a lantern in soft light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-20T15:36:00+00:00",
-            "updatedAt": "2026-12-23T05:16:53+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "00ccbc49a7269bb0f7bf5722a4d4d6babd9b3842e0d10eb2529680f2b89043b5",
-            "url": "https://muslimsday.com/blog/groom-father-seeing-bride-before-marriage",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/groom-father-seeing-bride-before-marriage.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/groom-father-seeing-bride-before-marriage.html"
         }
     ]
 }

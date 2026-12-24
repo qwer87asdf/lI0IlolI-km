@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 447,
+            "translationId": 447,
+            "language": "en",
+            "slug": "new-year-celebration-in-islam",
+            "title": "New Year Celebration in Islam: What Does Islam Say?",
+            "excerpt": "December passes quickly, a year ends, and a new one begins. On the night of 31 December, and especially at midnight, fireworks and sky lanterns go up for hours.…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/e8dfa1e2-ecf3-479c-94c5-6c2ceeb5a31b.webp",
+                "alt": "Closed Quran on a stand beside a bowl of dates and a plain lantern",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-23T04:47:00+00:00",
+            "updatedAt": "2026-12-24T09:02:15+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "97b1cfd376265d4cec73b83feff4ca7549694103cb286236b7e20407fa2308b0",
+            "url": "https://muslimsday.com/blog/new-year-celebration-in-islam",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/new-year-celebration-in-islam.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/new-year-celebration-in-islam.html"
+        },
+        {
             "id": 324,
             "translationId": 324,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/common-mistakes-in-eid-prayer",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-mistakes-in-eid-prayer.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-mistakes-in-eid-prayer.html"
-        },
-        {
-            "id": 348,
-            "translationId": 348,
-            "language": "en",
-            "slug": "what-is-shaban",
-            "title": "What Is Sha'ban? The Month Before Ramadan",
-            "excerpt": "Sha'ban is the eighth month of the Islamic calendar, and it comes right before Ramadan. If you are asking what is Sha'ban and why Muslims talk about it each yea…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5b2991c3-0135-40fd-8921-8c90f9f452db.webp",
-                "alt": "Crescent moon over a mosque silhouette at dusk",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 70,
-                    "slug": "ramadan",
-                    "name": "Ramadan",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-12T03:00:00+00:00",
-            "updatedAt": "2026-12-22T11:36:10+00:00",
-            "readingTimeMinutes": 7,
-            "contentHash": "a338f9507405b9d7ef08813e277e3a49edf5698b15492ae02135d4cfc8feb8f8",
-            "url": "https://muslimsday.com/blog/what-is-shaban",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shaban.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shaban.html"
         }
     ]
 }

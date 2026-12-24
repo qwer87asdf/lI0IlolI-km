@@ -4,6 +4,36 @@
     "totalPages": 3,
     "items": [
         {
+            "id": 447,
+            "translationId": 447,
+            "language": "en",
+            "slug": "new-year-celebration-in-islam",
+            "title": "New Year Celebration in Islam: What Does Islam Say?",
+            "excerpt": "December passes quickly, a year ends, and a new one begins. On the night of 31 December, and especially at midnight, fireworks and sky lanterns go up for hours.…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/e8dfa1e2-ecf3-479c-94c5-6c2ceeb5a31b.webp",
+                "alt": "Closed Quran on a stand beside a bowl of dates and a plain lantern",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-23T04:47:00+00:00",
+            "updatedAt": "2026-12-24T09:02:15+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "97b1cfd376265d4cec73b83feff4ca7549694103cb286236b7e20407fa2308b0",
+            "url": "https://muslimsday.com/blog/new-year-celebration-in-islam",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/new-year-celebration-in-islam.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/new-year-celebration-in-islam.html"
+        },
+        {
             "id": 446,
             "translationId": 446,
             "language": "en",
@@ -572,36 +602,6 @@
             "url": "https://muslimsday.com/blog/turban-prayer-seventy-times-reward",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/turban-prayer-seventy-times-reward.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/turban-prayer-seventy-times-reward.html"
-        },
-        {
-            "id": 427,
-            "translationId": 427,
-            "language": "en",
-            "slug": "joining-jamaah-at-final-sitting",
-            "title": "Arrived During the Final Sitting? Still Join the Congregation",
-            "excerpt": "You reach the mosque and the congregation is already in the last sitting, reciting the tashahhud. Should you join, or start your own prayer? This article answer…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/378d443b-4cc1-497b-9b1f-2f16312bbc35.webp",
-                "alt": "A mosque door slightly open with warm light inside",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-25T12:04:00+00:00",
-            "updatedAt": "2026-12-23T05:17:25+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "5df4255f52ea6bc6e6f90909e3b043c7a8f33b8f16b1539077f80299aee56cbc",
-            "url": "https://muslimsday.com/blog/joining-jamaah-at-final-sitting",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/joining-jamaah-at-final-sitting.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/joining-jamaah-at-final-sitting.html"
         }
     ]
 }

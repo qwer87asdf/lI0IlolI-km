@@ -4,6 +4,36 @@
     "totalPages": 3,
     "items": [
         {
+            "id": 407,
+            "translationId": 407,
+            "language": "en",
+            "slug": "groom-father-seeing-bride-before-marriage",
+            "title": "Should the Groom's Father Also See the Bride Before the Wedding?",
+            "excerpt": "In many families, when the groom's side goes to see a prospective bride, the groom's father looks at her too. The thinking is that there is no harm in a father…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5ee6f59a-ea5f-4eec-8c2b-e842d69ee5be.webp",
+                "alt": "Closed wooden door beside a lantern in soft light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-20T15:36:00+00:00",
+            "updatedAt": "2026-12-23T05:16:53+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "00ccbc49a7269bb0f7bf5722a4d4d6babd9b3842e0d10eb2529680f2b89043b5",
+            "url": "https://muslimsday.com/blog/groom-father-seeing-bride-before-marriage",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/groom-father-seeing-bride-before-marriage.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/groom-father-seeing-bride-before-marriage.html"
+        },
+        {
             "id": 406,
             "translationId": 406,
             "language": "en",

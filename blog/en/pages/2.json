@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 348,
+            "translationId": 348,
+            "language": "en",
+            "slug": "what-is-shaban",
+            "title": "What Is Sha'ban? The Month Before Ramadan",
+            "excerpt": "Sha'ban is the eighth month of the Islamic calendar, and it comes right before Ramadan. If you are asking what is Sha'ban and why Muslims talk about it each yea…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5b2991c3-0135-40fd-8921-8c90f9f452db.webp",
+                "alt": "Crescent moon over a mosque silhouette at dusk",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-12T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:36:10+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "a338f9507405b9d7ef08813e277e3a49edf5698b15492ae02135d4cfc8feb8f8",
+            "url": "https://muslimsday.com/blog/what-is-shaban",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shaban.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shaban.html"
+        },
+        {
             "id": 437,
             "translationId": 437,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/fajr-sunnah-after-jamaah-starts",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fajr-sunnah-after-jamaah-starts.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fajr-sunnah-after-jamaah-starts.html"
-        },
-        {
-            "id": 428,
-            "translationId": 428,
-            "language": "en",
-            "slug": "turban-prayer-seventy-times-reward",
-            "title": "Does Praying in a Turban Earn 70 Times More Reward?",
-            "excerpt": "A saying is common in many communities about the virtue of praying in a turban. This article looks at the claim that praying in a turban earns seventy times mor…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/ec48ed9e-010a-47ea-9b52-f3ff62e78767.webp",
-                "alt": "A folded cloth beside a prayer mat in soft light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-27T15:11:00+00:00",
-            "updatedAt": "2026-12-23T05:17:26+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "50a30ef6b19721ee7aaa9afa5b25898dacb7b5cc41216d078175bdf7b32e8b86",
-            "url": "https://muslimsday.com/blog/turban-prayer-seventy-times-reward",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/turban-prayer-seventy-times-reward.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/turban-prayer-seventy-times-reward.html"
         }
     ]
 }
