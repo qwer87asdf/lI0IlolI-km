@@ -10,6 +10,7 @@
             "isActive": true,
             "priority": 200,
             "supportedCountries": [],
+            "showAfterInstallHours": 12,
             "action": {
                 "type": "web",
                 "url": "https://id.kahf.co/pay?product_code=muslimsday_silver_monthly&coupon_code=VICTDAY55&utm_source=in-app-notice&utm_medium=app_notice&utm_campaign=victoryday2026"
