@@ -41,7 +41,7 @@
             "url": "https://muslimsday.com/bn/blog/আইয়ামে-বীজ-রোজার-ফজিলত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আইয়ামে-বীজ-রোজার-ফজিলত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আইয়ামে-বীজ-রোজার-ফজিলত.html",
-            "reads": 635391
+            "reads": 635394
         },
         {
             "id": 66,
@@ -72,38 +72,7 @@
             "url": "https://muslimsday.com/bn/blog/পায়ে-মেহেদী-জায়েজ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-মেহেদী-জায়েজ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-মেহেদী-জায়েজ.html",
-            "reads": 4888
-        },
-        {
-            "id": 68,
-            "translationId": 68,
-            "language": "bn",
-            "slug": "হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ",
-            "title": "হাঁটুর উপর কাপড় উঠে গেলে অযু ভেঙে যাওয়া",
-            "excerpt": "Post Updated at 6 Aug, 2025 – 10:11 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-06T16:11:25+00:00",
-            "updatedAt": "2026-11-19T08:09:17+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "ef98b857fa0bf6640aeb9de402b8394463fb2b7eacaabded0b2b3b9395fa3ce6",
-            "url": "https://muslimsday.com/bn/blog/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ.html",
-            "reads": 30149
+            "reads": 4892
         },
         {
             "id": 70,
@@ -134,7 +103,38 @@
             "url": "https://muslimsday.com/bn/blog/আক্বিকার-গোশত-মা-বাবা-খেত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আক্বিকার-গোশত-মা-বাবা-খেত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আক্বিকার-গোশত-মা-বাবা-খেত.html",
-            "reads": 2374
+            "reads": 2382
+        },
+        {
+            "id": 68,
+            "translationId": 68,
+            "language": "bn",
+            "slug": "হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ",
+            "title": "হাঁটুর উপর কাপড় উঠে গেলে অযু ভেঙে যাওয়া",
+            "excerpt": "Post Updated at 6 Aug, 2025 – 10:11 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-06T16:11:25+00:00",
+            "updatedAt": "2026-11-19T08:09:17+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "ef98b857fa0bf6640aeb9de402b8394463fb2b7eacaabded0b2b3b9395fa3ce6",
+            "url": "https://muslimsday.com/bn/blog/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ.html",
+            "reads": 30154
         },
         {
             "id": 75,
@@ -165,7 +165,7 @@
             "url": "https://muslimsday.com/bn/blog/দাড়ি-রাখা-ওয়াজিব",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দাড়ি-রাখা-ওয়াজিব.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দাড়ি-রাখা-ওয়াজিব.html",
-            "reads": 36890
+            "reads": 36891
         }
     ]
 }
