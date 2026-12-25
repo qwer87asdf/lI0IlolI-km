@@ -191,35 +191,35 @@
             "reads": 324
         },
         {
-            "id": 1,
-            "translationId": 1,
+            "id": 419,
+            "translationId": 419,
             "language": "en",
-            "slug": "contributors-impact-on-july-2026",
-            "title": "One Month, 61 Million Reminders: Contributors Impact Throughout the July 2026",
-            "excerpt": "Get the update of contributors impact throughout the month of july 2026. How people from all over the world helped us to reach many muslims and helping us making ummah better everyday.",
+            "slug": "shab-e-miraj-historical-night-not-a-sharii-night",
+            "title": "Shab-e-Miraj: A Historical Night, Not a Shari Night",
+            "excerpt": "Shab-e-Miraj, also called Laylat al-Isra, was an unforgettable historical night in the life of our beloved Prophet, peace be upon him. On that night he travelle…",
             "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/7004bc3b-09dd-4c27-8b57-6ce1f60215c4.png",
-                "alt": "",
-                "width": 1254,
-                "height": 706
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/33dbc006-fb1a-4367-b82d-4de8432e09c9.webp",
+                "alt": "A mosque silhouette under a quiet night sky with a crescent moon.",
+                "width": 1672,
+                "height": 941
             },
             "categories": [
                 {
-                    "id": 1,
-                    "slug": "updates",
-                    "name": "Updates",
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
                     "primary": true
                 }
             ],
             "isSticky": false,
-            "publishedAt": "2026-08-17T07:47:14+00:00",
-            "updatedAt": "2026-11-17T03:48:11+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "044c60c20e3d10b2b2cbb242e71dbd43914359fdd8889f6353688258b0ec8c79",
-            "url": "https://muslimsday.com/blog/contributors-impact-on-july-2026",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/contributors-impact-on-july-2026.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/contributors-impact-on-july-2026.html",
-            "reads": 1176
+            "publishedAt": "2026-11-10T13:54:00+00:00",
+            "updatedAt": "2026-12-23T05:17:13+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "17f8ba812806b3328ee224afbbec08ea652ebfaeff4324538ab04f082ae606e4",
+            "url": "https://muslimsday.com/blog/shab-e-miraj-historical-night-not-a-sharii-night",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-historical-night-not-a-sharii-night.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-historical-night-not-a-sharii-night.html",
+            "reads": 20
         }
     ]
 }
