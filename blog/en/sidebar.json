@@ -59,7 +59,7 @@
             "url": "https://muslimsday.com/blog/istikhara-dua",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/istikhara-dua.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/istikhara-dua.html",
-            "reads": 581
+            "reads": 582
         },
         {
             "id": 4,
@@ -108,7 +108,7 @@
             "url": "https://muslimsday.com/blog/sahabi-tree",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/sahabi-tree.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/sahabi-tree.html",
-            "reads": 1004
+            "reads": 1005
         },
         {
             "id": 419,
@@ -188,7 +188,7 @@
             "url": "https://muslimsday.com/blog/muslim-lifestyle-apps",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/muslim-lifestyle-apps.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/muslim-lifestyle-apps.html",
-            "reads": 1081
+            "reads": 1082
         },
         {
             "id": 285,
@@ -219,7 +219,7 @@
             "url": "https://muslimsday.com/blog/when-is-ramadan-2027",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-is-ramadan-2027.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/when-is-ramadan-2027.html",
-            "reads": 324
+            "reads": 325
         }
     ]
 }
