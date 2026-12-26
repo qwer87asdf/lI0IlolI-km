@@ -108,7 +108,38 @@
             "url": "https://muslimsday.com/blog/sahabi-tree",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/sahabi-tree.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/sahabi-tree.html",
-            "reads": 1003
+            "reads": 1004
+        },
+        {
+            "id": 419,
+            "translationId": 419,
+            "language": "en",
+            "slug": "shab-e-miraj-historical-night-not-a-sharii-night",
+            "title": "Shab-e-Miraj: A Historical Night, Not a Shari Night",
+            "excerpt": "Shab-e-Miraj, also called Laylat al-Isra, was an unforgettable historical night in the life of our beloved Prophet, peace be upon him. On that night he travelle…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/33dbc006-fb1a-4367-b82d-4de8432e09c9.webp",
+                "alt": "A mosque silhouette under a quiet night sky with a crescent moon.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-10T13:54:00+00:00",
+            "updatedAt": "2026-12-23T05:17:13+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "17f8ba812806b3328ee224afbbec08ea652ebfaeff4324538ab04f082ae606e4",
+            "url": "https://muslimsday.com/blog/shab-e-miraj-historical-night-not-a-sharii-night",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-historical-night-not-a-sharii-night.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-historical-night-not-a-sharii-night.html",
+            "reads": 26
         },
         {
             "id": 3,
@@ -158,37 +189,6 @@
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/muslim-lifestyle-apps.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/muslim-lifestyle-apps.html",
             "reads": 1081
-        },
-        {
-            "id": 419,
-            "translationId": 419,
-            "language": "en",
-            "slug": "shab-e-miraj-historical-night-not-a-sharii-night",
-            "title": "Shab-e-Miraj: A Historical Night, Not a Shari Night",
-            "excerpt": "Shab-e-Miraj, also called Laylat al-Isra, was an unforgettable historical night in the life of our beloved Prophet, peace be upon him. On that night he travelle…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/33dbc006-fb1a-4367-b82d-4de8432e09c9.webp",
-                "alt": "A mosque silhouette under a quiet night sky with a crescent moon.",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-10T13:54:00+00:00",
-            "updatedAt": "2026-12-23T05:17:13+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "17f8ba812806b3328ee224afbbec08ea652ebfaeff4324538ab04f082ae606e4",
-            "url": "https://muslimsday.com/blog/shab-e-miraj-historical-night-not-a-sharii-night",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-historical-night-not-a-sharii-night.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-historical-night-not-a-sharii-night.html",
-            "reads": 25
         },
         {
             "id": 285,
