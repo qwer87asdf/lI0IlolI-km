@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 439,
+            "translationId": 439,
+            "language": "en",
+            "slug": "no-payment-for-itikaf",
+            "title": "Paying Someone to Do Itikaf: Why Itikaf Is Not for Hire",
+            "excerpt": "In some places, the people of a neighbourhood give money to the person who sits in itikaf for them. Sometimes they even bring someone from another neighbourhood…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/a589d42d-99d2-4d7e-9eda-7115bf487677.webp",
+                "alt": "Quiet mosque corner with a closed mushaf on a rehal.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-13T06:52:00+00:00",
+            "updatedAt": "2026-12-23T05:17:44+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "d60b65d3edeea3acc57e2df1d677b9c7a54a5653151e456dddf68c062169ab72",
+            "url": "https://muslimsday.com/blog/no-payment-for-itikaf",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/no-payment-for-itikaf.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/no-payment-for-itikaf.html"
+        },
+        {
             "id": 349,
             "translationId": 349,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/what-is-dhikr",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dhikr.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dhikr.html"
-        },
-        {
-            "id": 431,
-            "translationId": 431,
-            "language": "en",
-            "slug": "salah-miraj-of-the-believer-not-a-hadith",
-            "title": "\"Salah Is the Miraj of the Believer\": Is It a Hadith?",
-            "excerpt": "\"Salah is the miraj of the believer\" is a well-known saying. Many people take it to be a hadith. It is not found in the well-known hadith books. This article ex…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/b7808d68-a27c-47f3-b44a-5c9c7b01705f.webp",
-                "alt": "Closed mushaf on a rehal beside a folded prayer mat",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-30T02:43:00+00:00",
-            "updatedAt": "2026-12-23T05:17:32+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "b0b645d61ab2d6607c3bb6e6d494813b4c05a068327090ad66384a282e93c7a7",
-            "url": "https://muslimsday.com/blog/salah-miraj-of-the-believer-not-a-hadith",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/salah-miraj-of-the-believer-not-a-hadith.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/salah-miraj-of-the-believer-not-a-hadith.html"
         }
     ]
 }

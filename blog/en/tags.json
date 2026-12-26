@@ -27,7 +27,7 @@
         "id": 68,
         "slug": "islamic-terms",
         "name": "Islamic terms",
-        "count": 4
+        "count": 5
     },
     {
         "id": 4,
@@ -51,6 +51,12 @@
         "id": 69,
         "slug": "shukr",
         "name": "Shukr",
+        "count": 1
+    },
+    {
+        "id": 72,
+        "slug": "taqwa",
+        "name": "Taqwa",
         "count": 1
     }
 ]

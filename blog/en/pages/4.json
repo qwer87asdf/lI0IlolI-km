@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 412,
+            "translationId": 412,
+            "language": "en",
+            "slug": "choosing-auspicious-wedding-day-islam",
+            "title": "Choosing an Auspicious Wedding Day: What Islam Teaches",
+            "excerpt": "Someone was seen searching for an almanac. When asked why, he said a wedding date had to be fixed, and he would pick an auspicious day and date from the almanac…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/a2ab9c8e-7b80-4e22-a569-f246826f8dc4.webp",
+                "alt": "Empty open notebook and a pen beside a small lantern",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-29T06:09:00+00:00",
+            "updatedAt": "2026-12-23T05:17:00+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "ce117498d6eb553bed19167d90c2a649008389c74f35ec5d3085954d2db34748",
+            "url": "https://muslimsday.com/blog/choosing-auspicious-wedding-day-islam",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/choosing-auspicious-wedding-day-islam.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/choosing-auspicious-wedding-day-islam.html"
+        },
+        {
             "id": 411,
             "translationId": 411,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/prophet-ali-date-seeds-story-not-authentic",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/prophet-ali-date-seeds-story-not-authentic.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/prophet-ali-date-seeds-story-not-authentic.html"
-        },
-        {
-            "id": 395,
-            "translationId": 395,
-            "language": "en",
-            "slug": "donation-box-during-jumuah-khutbah",
-            "title": "Passing a Donation Box During the Jumuah Khutbah: Why It Should Be Avoided",
-            "excerpt": "In many mosques, the donation box keeps moving along the rows while the imam is delivering the Friday khutbah. It is a familiar sight, and the intention behind…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/524976c5-a644-4310-bd30-b14df09d3851.webp",
-                "alt": "Empty rows of prayer mats in a quiet mosque with soft light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-09-27T13:49:00+00:00",
-            "updatedAt": "2026-12-23T05:16:35+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "0c861453a29850384b690706a3d7b7e1eb7e93d2c00187f83dc88e4c6eec176e",
-            "url": "https://muslimsday.com/blog/donation-box-during-jumuah-khutbah",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/donation-box-during-jumuah-khutbah.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/donation-box-during-jumuah-khutbah.html"
         }
     ]
 }

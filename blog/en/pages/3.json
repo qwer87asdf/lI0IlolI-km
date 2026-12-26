@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 431,
+            "translationId": 431,
+            "language": "en",
+            "slug": "salah-miraj-of-the-believer-not-a-hadith",
+            "title": "\"Salah Is the Miraj of the Believer\": Is It a Hadith?",
+            "excerpt": "\"Salah is the miraj of the believer\" is a well-known saying. Many people take it to be a hadith. It is not found in the well-known hadith books. This article ex…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/b7808d68-a27c-47f3-b44a-5c9c7b01705f.webp",
+                "alt": "Closed mushaf on a rehal beside a folded prayer mat",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-30T02:43:00+00:00",
+            "updatedAt": "2026-12-23T05:17:32+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "b0b645d61ab2d6607c3bb6e6d494813b4c05a068327090ad66384a282e93c7a7",
+            "url": "https://muslimsday.com/blog/salah-miraj-of-the-believer-not-a-hadith",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/salah-miraj-of-the-believer-not-a-hadith.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/salah-miraj-of-the-believer-not-a-hadith.html"
+        },
+        {
             "id": 430,
             "translationId": 430,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/beard-sunnah-or-wajib",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/beard-sunnah-or-wajib.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/beard-sunnah-or-wajib.html"
-        },
-        {
-            "id": 412,
-            "translationId": 412,
-            "language": "en",
-            "slug": "choosing-auspicious-wedding-day-islam",
-            "title": "Choosing an Auspicious Wedding Day: What Islam Teaches",
-            "excerpt": "Someone was seen searching for an almanac. When asked why, he said a wedding date had to be fixed, and he would pick an auspicious day and date from the almanac…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/a2ab9c8e-7b80-4e22-a569-f246826f8dc4.webp",
-                "alt": "Empty open notebook and a pen beside a small lantern",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-29T06:09:00+00:00",
-            "updatedAt": "2026-12-23T05:17:00+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "ce117498d6eb553bed19167d90c2a649008389c74f35ec5d3085954d2db34748",
-            "url": "https://muslimsday.com/blog/choosing-auspicious-wedding-day-islam",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/choosing-auspicious-wedding-day-islam.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/choosing-auspicious-wedding-day-islam.html"
         }
     ]
 }

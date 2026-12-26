@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 325,
+            "translationId": 325,
+            "language": "en",
+            "slug": "what-is-taqwa",
+            "title": "What Is Taqwa? Meaning in Islam and How to Live It",
+            "excerpt": "Taqwa is often translated as \"fear of Allah\", yet that single phrase misses a lot. Taqwa is a conscious awareness of Allah that makes a person careful about wha…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/b91c6771-eb12-4d82-aed8-6b8a2d96124c.jpg",
+                "alt": "Folded prayer mat at dawn representing taqwa and daily mindfulness.",
+                "width": 1200,
+                "height": 675
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-26T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:42:48+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "f2e9356ced692e7621bb2598a28bcb436e8237a1884881c53c8eb86a834240d2",
+            "url": "https://muslimsday.com/blog/what-is-taqwa",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-taqwa.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-taqwa.html"
+        },
+        {
             "id": 449,
             "translationId": 449,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/common-ramadan-fasting-mistakes",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-ramadan-fasting-mistakes.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-ramadan-fasting-mistakes.html"
-        },
-        {
-            "id": 439,
-            "translationId": 439,
-            "language": "en",
-            "slug": "no-payment-for-itikaf",
-            "title": "Paying Someone to Do Itikaf: Why Itikaf Is Not for Hire",
-            "excerpt": "In some places, the people of a neighbourhood give money to the person who sits in itikaf for them. Sometimes they even bring someone from another neighbourhood…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/a589d42d-99d2-4d7e-9eda-7115bf487677.webp",
-                "alt": "Quiet mosque corner with a closed mushaf on a rehal.",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-13T06:52:00+00:00",
-            "updatedAt": "2026-12-23T05:17:44+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "d60b65d3edeea3acc57e2df1d677b9c7a54a5653151e456dddf68c062169ab72",
-            "url": "https://muslimsday.com/blog/no-payment-for-itikaf",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/no-payment-for-itikaf.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/no-payment-for-itikaf.html"
         }
     ]
 }

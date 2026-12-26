@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 325,
+            "translationId": 325,
+            "language": "en",
+            "slug": "what-is-taqwa",
+            "title": "What Is Taqwa? Meaning in Islam and How to Live It",
+            "excerpt": "Taqwa is often translated as \"fear of Allah\", yet that single phrase misses a lot. Taqwa is a conscious awareness of Allah that makes a person careful about wha…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/b91c6771-eb12-4d82-aed8-6b8a2d96124c.jpg",
+                "alt": "Folded prayer mat at dawn representing taqwa and daily mindfulness.",
+                "width": 1200,
+                "height": 675
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-26T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:42:48+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "f2e9356ced692e7621bb2598a28bcb436e8237a1884881c53c8eb86a834240d2",
+            "url": "https://muslimsday.com/blog/what-is-taqwa",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-taqwa.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-taqwa.html"
+        },
+        {
             "id": 324,
             "translationId": 324,
             "language": "en",
