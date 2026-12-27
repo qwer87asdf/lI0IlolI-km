@@ -41,38 +41,7 @@
             "url": "https://muslimsday.com/bn/blog/আইয়ামে-বীজ-রোজার-ফজিলত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আইয়ামে-বীজ-রোজার-ফজিলত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আইয়ামে-বীজ-রোজার-ফজিলত.html",
-            "reads": 635484
-        },
-        {
-            "id": 66,
-            "translationId": 66,
-            "language": "bn",
-            "slug": "পায়ে-মেহেদী-জায়েজ",
-            "title": "পায়ে মেহেদী লাগানো কি জায়েজ?",
-            "excerpt": "Post Updated at 7 Aug, 2025 – 1:24 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/5250d5f7-6155-41e1-8a94-9136df0dd417.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 667
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-06T16:18:28+00:00",
-            "updatedAt": "2026-11-19T08:09:19+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "927a7e75a189ba79ba4eaa316e677a55e650e4667bc1fd3f80421cd2d015bcba",
-            "url": "https://muslimsday.com/bn/blog/পায়ে-মেহেদী-জায়েজ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-মেহেদী-জায়েজ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-মেহেদী-জায়েজ.html",
-            "reads": 4974
+            "reads": 635488
         },
         {
             "id": 70,
@@ -103,7 +72,38 @@
             "url": "https://muslimsday.com/bn/blog/আক্বিকার-গোশত-মা-বাবা-খেত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আক্বিকার-গোশত-মা-বাবা-খেত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আক্বিকার-গোশত-মা-বাবা-খেত.html",
-            "reads": 2502
+            "reads": 2505
+        },
+        {
+            "id": 66,
+            "translationId": 66,
+            "language": "bn",
+            "slug": "পায়ে-মেহেদী-জায়েজ",
+            "title": "পায়ে মেহেদী লাগানো কি জায়েজ?",
+            "excerpt": "Post Updated at 7 Aug, 2025 – 1:24 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/5250d5f7-6155-41e1-8a94-9136df0dd417.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-06T16:18:28+00:00",
+            "updatedAt": "2026-11-19T08:09:19+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "927a7e75a189ba79ba4eaa316e677a55e650e4667bc1fd3f80421cd2d015bcba",
+            "url": "https://muslimsday.com/bn/blog/পায়ে-মেহেদী-জায়েজ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-মেহেদী-জায়েজ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-মেহেদী-জায়েজ.html",
+            "reads": 4977
         },
         {
             "id": 68,
@@ -134,20 +134,20 @@
             "url": "https://muslimsday.com/bn/blog/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ.html",
-            "reads": 30234
+            "reads": 30235
         },
         {
-            "id": 75,
-            "translationId": 75,
+            "id": 81,
+            "translationId": 81,
             "language": "bn",
-            "slug": "দাড়ি-রাখা-ওয়াজিব",
-            "title": "দাড়ি রাখা সুন্নত নাকি ওয়াজিব?",
-            "excerpt": "Post Updated at 6 Aug, 2025 – 8:02 PM",
+            "slug": "শবে-মেরাজ-উদযাপন",
+            "title": "শবে মেরাজ: এক‌টি ঐ‌তিহা‌সিক রজনী,‌ শরঈ রজনী নয়",
+            "excerpt": "Post Updated at 5 Aug, 2025 – 11:55 PM",
             "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/68376d80-fb48-4ef3-bb08-13753a85ea02.jpg",
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/58430f57-df5c-4024-88da-221940a82ab0.jpg",
                 "alt": "",
-                "width": 1000,
-                "height": 563
+                "width": 800,
+                "height": 533
             },
             "categories": [
                 {
@@ -158,14 +158,14 @@
                 }
             ],
             "isSticky": false,
-            "publishedAt": "2025-08-06T14:02:19+00:00",
-            "updatedAt": "2026-11-17T04:02:08+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "0c5e31fb34f56196aafa18f24161113b1c6ca5682ec5b987eb86996cd169709e",
-            "url": "https://muslimsday.com/bn/blog/দাড়ি-রাখা-ওয়াজিব",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দাড়ি-রাখা-ওয়াজিব.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দাড়ি-রাখা-ওয়াজিব.html",
-            "reads": 36931
+            "publishedAt": "2025-08-05T17:55:04+00:00",
+            "updatedAt": "2026-11-19T08:09:18+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "cf5d6bb079eb49f9f8ef23567285340877a34db3c7db7dedc21eaa7cf7d8640b",
+            "url": "https://muslimsday.com/bn/blog/শবে-মেরাজ-উদযাপন",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শবে-মেরাজ-উদযাপন.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শবে-মেরাজ-উদযাপন.html",
+            "reads": 1082
         }
     ]
 }
