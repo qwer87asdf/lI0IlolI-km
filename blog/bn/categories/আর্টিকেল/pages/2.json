@@ -4,6 +4,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 55,
+            "translationId": 55,
+            "language": "bn",
+            "slug": "ধূমপান-করার-বিধান",
+            "title": "ধূমপান করার বিধান",
+            "excerpt": "Post Updated at 8 Aug, 2025 – 8:17 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/20d0641f-99f1-42d7-9336-23c6e3f14990.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-08T14:17:53+00:00",
+            "updatedAt": "2026-11-19T08:09:20+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "4fb34a00e3e88c1cf506b3665aa80d347c0174444dd6bb02575ae8720ebf737c",
+            "url": "https://muslimsday.com/bn/blog/ধূমপান-করার-বিধান",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ধূমপান-করার-বিধান.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ধূমপান-করার-বিধান.html"
+        },
+        {
             "id": 101,
             "translationId": 101,
             "language": "bn",
@@ -584,36 +614,6 @@
             "url": "https://muslimsday.com/bn/blog/সরকারি-বিদ্যুৎ-ব্যবহার",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সরকারি-বিদ্যুৎ-ব্যবহার.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সরকারি-বিদ্যুৎ-ব্যবহার.html"
-        },
-        {
-            "id": 156,
-            "translationId": 156,
-            "language": "bn",
-            "slug": "নবজাতকের-উপহার",
-            "title": "নবজাতকের জন্যে ইসলামের উপহার",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/52d4a977-068c-48ca-b8b8-f9e04e3b8c63.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 668
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-04-24T06:27:09+00:00",
-            "updatedAt": "2026-11-19T08:09:14+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "46264613a0e28445a8e99ad8cea821a3a3eb11334f406f10b465b74f4dc1742f",
-            "url": "https://muslimsday.com/bn/blog/নবজাতকের-উপহার",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নবজাতকের-উপহার.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নবজাতকের-উপহার.html"
         }
     ]
 }

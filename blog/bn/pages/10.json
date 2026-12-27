@@ -3,6 +3,42 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 177,
+            "translationId": 177,
+            "language": "bn",
+            "slug": "নামাজের-ধারাবাহিক-বিবরণ",
+            "title": "নামাজের ধারাবাহিক বিবরণ (নামাজ পড়ার নিয়ম)",
+            "excerpt": "Post Updated at 25 Jan, 2025 – 12:17 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": false
+                },
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-11-19T08:05:18+00:00",
+            "updatedAt": "2026-11-19T08:09:18+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "7f6986b35424e41da07f3508420eb467b44230867e9db069d062b38f6c239bd7",
+            "url": "https://muslimsday.com/bn/blog/নামাজের-ধারাবাহিক-বিবরণ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-ধারাবাহিক-বিবরণ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-ধারাবাহিক-বিবরণ.html"
+        },
+        {
             "id": 178,
             "translationId": 178,
             "language": "bn",
@@ -577,36 +613,6 @@
             "url": "https://muslimsday.com/bn/blog/মহিমান্বিত-আশুরার-ইতিহাস",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মহিমান্বিত-আশুরার-ইতিহাস.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মহিমান্বিত-আশুরার-ইতিহাস.html"
-        },
-        {
-            "id": 197,
-            "translationId": 197,
-            "language": "bn",
-            "slug": "মুহাররম-শোকের-মাস-নয়",
-            "title": "মুহাররম শোকের মাস নয়",
-            "excerpt": "Post Updated at 6 Jul, 2026 – 12:48 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/88868996-a9e5-4b07-8988-2c4591fefcb9.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 450
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-07-13T16:08:31+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "984bbef5886b6800531b492ad088b2048ad14bbfdab6161eec0ef791b06a3fa2",
-            "url": "https://muslimsday.com/bn/blog/মুহাররম-শোকের-মাস-নয়",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মুহাররম-শোকের-মাস-নয়.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মুহাররম-শোকের-মাস-নয়.html"
         }
     ]
 }

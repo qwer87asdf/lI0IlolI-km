@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 57,
+            "translationId": 57,
+            "language": "bn",
+            "slug": "খেজুর-বিচি-খাওয়া-হাস্যর",
+            "title": "নবীজির (সা) খেজুর খাওয়া বিষয়ক হাস্যরসের কিসসা",
+            "excerpt": "Post Updated at 7 Aug, 2025 – 1:22 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/88515718-947b-4388-91f8-468eb3a8ebd6.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 533
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-07T07:22:43+00:00",
+            "updatedAt": "2026-11-19T08:09:15+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "ab640335a86165ddd8f4ac49e8906e0fdc9e67999f869dd41123b4bd6a984cf3",
+            "url": "https://muslimsday.com/bn/blog/খেজুর-বিচি-খাওয়া-হাস্যর",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/খেজুর-বিচি-খাওয়া-হাস্যর.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/খেজুর-বিচি-খাওয়া-হাস্যর.html"
+        },
+        {
             "id": 58,
             "translationId": 58,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/মৃতের-খাটিয়া-কালিমা-পাঠ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মৃতের-খাটিয়া-কালিমা-পাঠ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মৃতের-খাটিয়া-কালিমা-পাঠ.html"
-        },
-        {
-            "id": 77,
-            "translationId": 77,
-            "language": "bn",
-            "slug": "প্লেট-ধুয়ে-পানি-খাওয়া-স",
-            "title": "খাওয়ার পর প্লেট ধুয়ে পানি খাওয়াকে সুন্নত মনে করা",
-            "excerpt": "Post Updated at 6 Aug, 2025 – 7:45 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/61841b1c-e724-4267-a269-5a88fb378bf3.jpg",
-                "alt": "",
-                "width": 900,
-                "height": 600
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-06T13:45:53+00:00",
-            "updatedAt": "2026-11-17T04:02:16+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "b52b55845bcafbedbb549138242f3a6589b6a21aa94a7b37e734e19585fcfd80",
-            "url": "https://muslimsday.com/bn/blog/প্লেট-ধুয়ে-পানি-খাওয়া-স",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/প্লেট-ধুয়ে-পানি-খাওয়া-স.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/প্লেট-ধুয়ে-পানি-খাওয়া-স.html"
         }
     ]
 }

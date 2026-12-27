@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 277,
+            "translationId": 277,
+            "language": "bn",
+            "slug": "সালাত-ভঙ্গের-কারণসমূহ",
+            "title": "সালাত ভঙ্গের কারণসমূহ",
+            "excerpt": "Post Updated at 1 Mar, 2023 – 3:16 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 547
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-02-10T10:24:57+00:00",
+            "updatedAt": "2026-11-19T08:09:22+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "5f84f0b4ff02a3c7e93a1b195feec68787bb5b032a7ce251c4b76ac4bfbc96d0",
+            "url": "https://muslimsday.com/bn/blog/সালাত-ভঙ্গের-কারণসমূহ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সালাত-ভঙ্গের-কারণসমূহ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সালাত-ভঙ্গের-কারণসমূহ.html"
+        },
+        {
             "id": 278,
             "translationId": 278,
             "language": "bn",

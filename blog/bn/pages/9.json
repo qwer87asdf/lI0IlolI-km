@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 157,
+            "translationId": 157,
+            "language": "bn",
+            "slug": "নামাজ-কাযা-হয়ে-যায়-কখন",
+            "title": "নামায কাযা হয়ে যায় কখন",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 547
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-04-23T07:06:10+00:00",
+            "updatedAt": "2026-11-19T08:09:21+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "9acbd8c0c46c692184a8d92111a53db752185fda328ee5359e311293a41d29f8",
+            "url": "https://muslimsday.com/bn/blog/নামাজ-কাযা-হয়ে-যায়-কখন",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজ-কাযা-হয়ে-যায়-কখন.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজ-কাযা-হয়ে-যায়-কখন.html"
+        },
+        {
             "id": 158,
             "translationId": 158,
             "language": "bn",
@@ -566,42 +596,6 @@
             "url": "https://muslimsday.com/bn/blog/নামাজের-ওয়াজিবসমূহ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-ওয়াজিবসমূহ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-ওয়াজিবসমূহ.html"
-        },
-        {
-            "id": 177,
-            "translationId": 177,
-            "language": "bn",
-            "slug": "নামাজের-ধারাবাহিক-বিবরণ",
-            "title": "নামাজের ধারাবাহিক বিবরণ (নামাজ পড়ার নিয়ম)",
-            "excerpt": "Post Updated at 25 Jan, 2025 – 12:17 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 667
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": false
-                },
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-11-19T08:05:18+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "7f6986b35424e41da07f3508420eb467b44230867e9db069d062b38f6c239bd7",
-            "url": "https://muslimsday.com/bn/blog/নামাজের-ধারাবাহিক-বিবরণ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-ধারাবাহিক-বিবরণ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-ধারাবাহিক-বিবরণ.html"
         }
     ]
 }

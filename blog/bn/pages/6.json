@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 97,
+            "translationId": 97,
+            "language": "bn",
+            "slug": "হজে-নারীদের-নামাজ",
+            "title": "হজের সফরে নারীরা কোথায় নামায আদায় করবেন",
+            "excerpt": "Post Updated at 21 May, 2025 – 5:08 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1d054c15-000e-477a-9737-e571d670790e.jpg",
+                "alt": "",
+                "width": 1280,
+                "height": 720
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-05-21T08:57:45+00:00",
+            "updatedAt": "2026-11-19T08:09:15+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "73e346631b704be3b29e2b29a7b6503afb60bc05fb454415c5b1d547a9a724a8",
+            "url": "https://muslimsday.com/bn/blog/হজে-নারীদের-নামাজ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজে-নারীদের-নামাজ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজে-নারীদের-নামাজ.html"
+        },
+        {
             "id": 98,
             "translationId": 98,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/জানাযার-নামাযের-বিধান",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জানাযার-নামাযের-বিধান.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জানাযার-নামাযের-বিধান.html"
-        },
-        {
-            "id": 117,
-            "translationId": 117,
-            "language": "bn",
-            "slug": "জানাযার-নামায-শুরু-থেকে-ন",
-            "title": "জানাযার নামায শুরু থেকে না পেলে করণীয়",
-            "excerpt": "Post Updated at 30 Jan, 2025 – 11:22 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-01-30T05:22:25+00:00",
-            "updatedAt": "2026-11-19T08:09:16+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "dec2ff13045e40415f29b8470a3fa54e5ca46f5f7e17166ef5843f455a9e8652",
-            "url": "https://muslimsday.com/bn/blog/জানাযার-নামায-শুরু-থেকে-ন",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জানাযার-নামায-শুরু-থেকে-ন.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জানাযার-নামায-শুরু-থেকে-ন.html"
         }
     ]
 }

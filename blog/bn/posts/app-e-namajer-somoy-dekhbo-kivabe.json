@@ -1,0 +1,226 @@
+{
+    "schemaVersion": 1,
+    "id": 381,
+    "translationId": 381,
+    "language": "bn",
+    "slug": "app-e-namajer-somoy-dekhbo-kivabe",
+    "title": "অ্যাপে নামাজের সময় দেখার নিয়ম: লোকেশন, গণনা পদ্ধতি ও মসজিদের সঙ্গে মিলিয়ে নেওয়া",
+    "excerpt": "মোবাইলে নামাজের সময় দেখা এখন প্রায় সবার অভ্যাস। তবে অ্যাপ খুলে সময় দেখলেই কাজ শেষ হয় না। অ্যাপে নামাজের সময় দেখার নিয়ম মোটামুটি তিনটি ধাপে বোঝা যায়: আপনা…",
+    "featuredImage": {
+        "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/88c5967a-e448-4fa8-ab1a-d81bbc836935.webp",
+        "alt": "কাঠের টেবিলে ফোন, লণ্ঠন ও খেজুর, অ্যাপে নামাজের সময় দেখার ধারণা",
+        "width": 1672,
+        "height": 941
+    },
+    "categories": [
+        {
+            "id": 16,
+            "slug": "আর্টিকেল",
+            "name": "আর্টিকেল",
+            "primary": true
+        }
+    ],
+    "isSticky": false,
+    "publishedAt": "2026-12-27T03:00:00+00:00",
+    "updatedAt": "2026-12-22T11:36:56+00:00",
+    "readingTimeMinutes": 6,
+    "contentHash": "8615213f9607ebc78ac330ecdabc58e15a01802e1ecf48da9857bf770e39f853",
+    "url": "https://muslimsday.com/bn/blog/app-e-namajer-somoy-dekhbo-kivabe",
+    "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/app-e-namajer-somoy-dekhbo-kivabe.json",
+    "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/app-e-namajer-somoy-dekhbo-kivabe.html",
+    "html": "<p>মোবাইলে নামাজের সময় দেখা এখন প্রায় সবার অভ্যাস। তবে অ্যাপ খুলে সময় দেখলেই কাজ শেষ হয় না। অ্যাপে নামাজের সময় দেখার নিয়ম মোটামুটি তিনটি ধাপে বোঝা যায়: আপনার অবস্থান ঠিক আছে কি না দেখা, গণনা পদ্ধতির সেটিং খেয়াল করা এবং স্থানীয় মসজিদের সময়ের সঙ্গে একবার মিলিয়ে নেওয়া। এই তিনটি কাজ একবার করে নিলে প্রতিদিনের সময় নিয়ে আর দ্বিধা থাকে না।</p><p>এই লেখায় আমরা সহজ ভাষায় দেখব, লোকেশন অনুযায়ী নামাজের সময় কীভাবে বের হয়, কেন অবস্থান চালু রাখা দরকার, সেটিংসে কী দেখে নেবেন এবং অ্যাপ ও মসজিদের সময়ে ফারাক থাকলে কী করবেন।</p><nav class=\"md-toc\" aria-label=\"Table of contents\"><p class=\"md-toc__title\">Table of contents</p><ol><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#সংক্ষেপে\">সংক্ষেপে</a></li><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#লোকেশন-অনুযায়ী-নামাজের-সময়-কীভাবে-বের-হয়\">লোকেশন অনুযায়ী নামাজের সময় কীভাবে বের হয়</a></li><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#অ্যাপে-লোকেশন-অনুমতি-কেন-দেওয়া-ভালো\">অ্যাপে লোকেশন অনুমতি কেন দেওয়া ভালো</a></li><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#গণনা-পদ্ধতির-সেটিং-কেন-দেখে-নেবেন\">গণনা পদ্ধতির সেটিং কেন দেখে নেবেন</a></li><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#স্থানীয়-মসজিদের-সঙ্গে-মিলিয়ে-নেওয়ার-অভ্যাস\">স্থানীয় মসজিদের সঙ্গে মিলিয়ে নেওয়ার অভ্যাস</a></li><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#দৈনিক-ব্যবহারের-কয়েকটি-ছোট-পরামর্শ\">দৈনিক ব্যবহারের কয়েকটি ছোট পরামর্শ</a></li><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#রমজানে-সময়-দেখার-ক্ষেত্রে-বাড়তি-সতর্কতা\">রমজানে সময় দেখার ক্ষেত্রে বাড়তি সতর্কতা</a></li><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#সচরাচর-জিজ্ঞাসা\">সচরাচর জিজ্ঞাসা</a></li><li class=\"md-toc__item md-toc__item--h3\"><a href=\"#অ্যাপে-লোকেশন-বন্ধ-থাকলে-কী-হয়\">অ্যাপে লোকেশন বন্ধ থাকলে কী হয়?</a></li><li class=\"md-toc__item md-toc__item--h3\"><a href=\"#অ্যাপ-ও-মসজিদের-সময়ে-ফারাক-থাকলে-কোনটি-ঠিক\">অ্যাপ ও মসজিদের সময়ে ফারাক থাকলে কোনটি ঠিক?</a></li><li class=\"md-toc__item md-toc__item--h3\"><a href=\"#ভ্রমণে-গেলে-মোবাইলে-নামাজের-সময়-কীভাবে-ঠিক-রাখব\">ভ্রমণে গেলে মোবাইলে নামাজের সময় কীভাবে ঠিক রাখব?</a></li><li class=\"md-toc__item md-toc__item--h3\"><a href=\"#গণনা-পদ্ধতি-বদলালে-কি-সব-নামাজের-সময়-বদলায়\">গণনা পদ্ধতি বদলালে কি সব নামাজের সময় বদলায়?</a></li><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#শেষ-কথা\">শেষ কথা</a></li></ol></nav><h2 id=\"সংক্ষেপে\">সংক্ষেপে</h2><ul><li>অ্যাপে সময় দেখতে তিনটি বিষয় খেয়াল রাখুন: অবস্থান, গণনা পদ্ধতির সেটিং এবং স্থানীয় মসজিদের সময়।</li><li>অবস্থান জানা থাকলে অ্যাপ আপনার জায়গার সময় হিসাব করে, না জানলে দেখানো সময় এলাকার সঙ্গে নাও মিলতে পারে।</li><li>ফজর, ইশা ও আসরের হিসাব পদ্ধতিভেদে আলাদা, কোনটি আপনার জন্য প্রযোজ্য তা আলেমের কাছে জেনে নিন।</li><li>মসজিদ সতর্কতার জন্য সময় যোগ করে, তাই কয়েকটি দিন অ্যাপের সময় মসজিদের সূচির সঙ্গে মিলিয়ে দেখুন।</li><li>রমজান ২০২৭ সালের ফেব্রুয়ারির ৮ তারিখের কাছাকাছি শুরু হবে বলে আশা করা হচ্ছে, চাঁদ দেখার ওপর নির্ভর করে।</li></ul><h2 id=\"লোকেশন-অনুযায়ী-নামাজের-সময়-কীভাবে-বের-হয়\">লোকেশন অনুযায়ী নামাজের সময় কীভাবে বের হয়</h2><p>নামাজের সময় কোনো অনুমানের বিষয় নয়, এটি আকাশের ঘটনার সঙ্গে সরাসরি যুক্ত। কুরআনে <a href=\"https://quran.com/4/103\" target=\"_blank\" rel=\"noopener noreferrer\">সূরা নিসার ১০৩ নম্বর আয়াত</a>ে বলা হয়েছে, নামাজ নির্দিষ্ট সময়ে আদায় করা মুমিনদের জন্য নির্ধারিত। সেই সময়গুলো বের করা হয় নির্দিষ্ট স্থানে সূর্যের অবস্থান দেখে।</p><div class=\"md-ad\" data-ad=\"3\"><script async src=\"https://serve.kahfads.com/tag.js\" data-placement=\"pl_7dd2c7f38cc348f5\" data-language=\"bn\"></script>\n<div id=\"ad-pl_7dd2c7f38cc348f5\"></div></div><figure class=\"md-image\"><img src=\"https://data.muslimsday.com/appdata/blog/media/2026/12/a6fe4e43-d649-4c19-9b7e-631d8533895e.webp\" srcset=\"https://data.muslimsday.com/appdata/blog/media/2026/12/a6fe4e43-d649-4c19-9b7e-631d8533895e-640.webp 640w, https://data.muslimsday.com/appdata/blog/media/2026/12/a6fe4e43-d649-4c19-9b7e-631d8533895e-1024.webp 1024w, https://data.muslimsday.com/appdata/blog/media/2026/12/a6fe4e43-d649-4c19-9b7e-631d8533895e-1600.webp 1600w, https://data.muslimsday.com/appdata/blog/media/2026/12/a6fe4e43-d649-4c19-9b7e-631d8533895e.webp 1672w\" sizes=\"(max-width: 720px) 100vw, 720px\" alt=\"লোকেশন অনুযায়ী নামাজের সময় বোঝাতে মানচিত্রে পিন\" width=\"1672\" height=\"941\" loading=\"lazy\" decoding=\"async\"></figure><p>ফজরের ওয়াক্ত শুরু হয় ভোরের প্রথম সত্যিকারের আলো দেখা দিলে। সূর্য মাথার ওপরে সর্বোচ্চ বিন্দু পার হলে যোহরের সময় আসে। আর সূর্য ডুবলে মাগরিব। প্রতিটি হিসাবই নির্ভর করে আপনি পৃথিবীর কোন জায়গায় আছেন এবং আজ কোন তারিখ, তার ওপর। অক্ষাংশ ও দ্রাঘিমাংশ বদলালে সময়ও বদলায়। এ কারণেই একই দিনে ঢাকা, রাজশাহী ও চট্টগ্রামে নামাজের সময় একরকম হয় না।</p><p>অ্যাপ আপনার ফোনের অবস্থান জেনে এই হিসাব স্বয়ংক্রিয়ভাবে করে দেয়। ফলে আপনাকে নিজে কোনো সূচি ঘাঁটতে হয় না এবং আপনার জায়গার জন্য তৈরি সময়ই চোখের সামনে আসে।</p><h2 id=\"অ্যাপে-লোকেশন-অনুমতি-কেন-দেওয়া-ভালো\">অ্যাপে লোকেশন অনুমতি কেন দেওয়া ভালো</h2><p>অনেকে ভাবেন, অবস্থান জানাতে দিলে কী লাভ। নামাজের সময়ের ক্ষেত্রে এর সরাসরি উপকার আছে। অবস্থান না জানলে অ্যাপ আপনার জায়গার সময় হিসাব করতে পারে না, তখন কোনো একটি নির্ধারিত শহরের সময় দেখাতে পারে, যা আপনার এলাকার সঙ্গে নাও মিলতে পারে।</p><div class=\"md-ad md-ad--isolated\" data-ad=\"3\"><iframe srcdoc=\"&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;html,body{margin:0}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;script async src=&quot;https://serve.kahfads.com/tag.js&quot; data-placement=&quot;pl_7dd2c7f38cc348f5&quot; data-language=&quot;bn&quot;&gt;&lt;/script&gt;\n&lt;div id=&quot;ad-pl_7dd2c7f38cc348f5&quot;&gt;&lt;/div&gt;&lt;script&gt;(function(){var f=window.frameElement;if(!f)return;function fit(){var h=document.body.offsetHeight;f.style.height=h+&quot;px&quot;;f.parentNode.classList.toggle(&quot;md-ad--filled&quot;,!!h);f.parentNode.classList.toggle(&quot;md-ad--empty&quot;,!h)}new ResizeObserver(fit).observe(document.body);fit()})()&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;\" title=\"Advertisement\" loading=\"lazy\" scrolling=\"no\"></iframe></div><ul><li>শহর বদলালে বা জেলা পাল্টালে সময় নিজে থেকেই হালনাগাদ হয়।</li><li>সফরে বা বিদেশে গেলে আলাদা করে কিছু খুঁজতে হয় না।</li><li>কিবলার দিক হিসাব করার জন্যও অবস্থান দরকার হয়।</li></ul><p>অনুমতি দেওয়ার সময় ফোনের নির্দেশনা মন দিয়ে পড়ুন। যদি অবস্থান সারাক্ষণ না দিতে চান, তবে অ্যাপ ব্যবহারের সময়ে অনুমতি দেওয়ার মতো বিকল্পও ফোনের সেটিংসে থাকতে পারে। কোন বিকল্প আপনার ফোনে আছে, তা ফোনের নিজস্ব নির্দেশনা দেখে নেওয়াই ভালো।</p><h2 id=\"গণনা-পদ্ধতির-সেটিং-কেন-দেখে-নেবেন\">গণনা পদ্ধতির সেটিং কেন দেখে নেবেন</h2><p>নামাজের সময় গণনার একাধিক পদ্ধতি আছে। ফজর ও ইশার ওয়াক্ত ধরার জন্য সূর্য দিগন্তের নিচে কত কোণে থাকলে ভোর বা রাত শুরু হবে, এই কোণ বিভিন্ন পদ্ধতিতে বিভিন্ন ধরা হয়। আসরের ক্ষেত্রে ছায়ার দৈর্ঘ্য নিয়ে মাযহাবভেদে পার্থক্য আছে। তাই অ্যাপের সেটিংসে কোন পদ্ধতি নির্বাচন করা আছে, তার প্রভাব সময়ে পড়ে।</p><figure class=\"md-image\"><img src=\"https://data.muslimsday.com/appdata/blog/media/2026/12/2379c984-622e-4a95-b373-aeed59e0fe3d.webp\" srcset=\"https://data.muslimsday.com/appdata/blog/media/2026/12/2379c984-622e-4a95-b373-aeed59e0fe3d-640.webp 640w, https://data.muslimsday.com/appdata/blog/media/2026/12/2379c984-622e-4a95-b373-aeed59e0fe3d-1024.webp 1024w, https://data.muslimsday.com/appdata/blog/media/2026/12/2379c984-622e-4a95-b373-aeed59e0fe3d-1600.webp 1600w, https://data.muslimsday.com/appdata/blog/media/2026/12/2379c984-622e-4a95-b373-aeed59e0fe3d.webp 1672w\" sizes=\"(max-width: 720px) 100vw, 720px\" alt=\"সূর্যের গতিপথের ছবি, যা থেকে নামাজের সময় হিসাব হয়\" width=\"1672\" height=\"941\" loading=\"lazy\" decoding=\"async\"></figure><p>কোন পদ্ধতি আপনার জন্য সঠিক, সে বিষয়ে আমরা ফতোয়া দিতে পারি না। সহজ উপায় হলো আপনার এলাকার মসজিদ বা ইমাম সাহেব কোন পদ্ধতি অনুসরণ করেন তা জেনে নেওয়া, তারপর অ্যাপে সেই পদ্ধতির কাছাকাছি সেটিং বেছে নেওয়া। আসরের সময় নিয়ে মাযহাবগত মতভেদ আছে, তাই আপনি যে মাযহাব মানেন, সে অনুযায়ী যোগ্য আলেমের পরামর্শ নেওয়া ভালো।</p><div class=\"md-ad md-ad--isolated\" data-ad=\"3\"><iframe srcdoc=\"&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;html,body{margin:0}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;script async src=&quot;https://serve.kahfads.com/tag.js&quot; data-placement=&quot;pl_7dd2c7f38cc348f5&quot; data-language=&quot;bn&quot;&gt;&lt;/script&gt;\n&lt;div id=&quot;ad-pl_7dd2c7f38cc348f5&quot;&gt;&lt;/div&gt;&lt;script&gt;(function(){var f=window.frameElement;if(!f)return;function fit(){var h=document.body.offsetHeight;f.style.height=h+&quot;px&quot;;f.parentNode.classList.toggle(&quot;md-ad--filled&quot;,!!h);f.parentNode.classList.toggle(&quot;md-ad--empty&quot;,!h)}new ResizeObserver(fit).observe(document.body);fit()})()&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;\" title=\"Advertisement\" loading=\"lazy\" scrolling=\"no\"></iframe></div><p>মনে রাখবেন, মুসলিম্স ডে অ্যাপে নামাজের সময়, আযান ও কিবলা দেখার সুবিধা আছে। কোথায় কোন বিকল্প আছে, তা অ্যাপের ভেতরে নিজের চোখে দেখে নেওয়াই সবচেয়ে নিরাপদ, কারণ সংস্করণ বদলালে মেনুর সাজানো বদলাতে পারে।</p><h2 id=\"স্থানীয়-মসজিদের-সঙ্গে-মিলিয়ে-নেওয়ার-অভ্যাস\">স্থানীয় মসজিদের সঙ্গে মিলিয়ে নেওয়ার অভ্যাস</h2><p>আপনি অ্যাপে যে সময় দেখছেন, তা গণনার ওপর ভিত্তি করা ওয়াক্তের সূচনা। আর মসজিদের জামাতের সময় ঠিক করে মসজিদ কমিটি, নিজেদের সুবিধা ও সতর্কতা মাথায় রেখে। অনেক মসজিদ সতর্কতার জন্য হিসাবের সময়ের সঙ্গে সামান্য সময় যোগ করে। তাই দুই জায়গার সময়ে কিছুটা ফারাক থাকা অস্বাভাবিক নয়।</p><figure class=\"md-image\"><img src=\"https://data.muslimsday.com/appdata/blog/media/2026/12/90c3bc42-adb2-4aff-bc85-f8a47312fafa.webp\" srcset=\"https://data.muslimsday.com/appdata/blog/media/2026/12/90c3bc42-adb2-4aff-bc85-f8a47312fafa-640.webp 640w, https://data.muslimsday.com/appdata/blog/media/2026/12/90c3bc42-adb2-4aff-bc85-f8a47312fafa-1024.webp 1024w, https://data.muslimsday.com/appdata/blog/media/2026/12/90c3bc42-adb2-4aff-bc85-f8a47312fafa-1600.webp 1600w, https://data.muslimsday.com/appdata/blog/media/2026/12/90c3bc42-adb2-4aff-bc85-f8a47312fafa.webp 1672w\" sizes=\"(max-width: 720px) 100vw, 720px\" alt=\"সোনালি আলোয় মসজিদের মিনারের ছায়া, স্থানীয় মসজিদের সঙ্গে সময় মেলানো\" width=\"1672\" height=\"941\" loading=\"lazy\" decoding=\"async\"></figure><p>একবার মিলিয়ে নেওয়ার সহজ উপায় হলো:</p><div class=\"md-ad md-ad--isolated\" data-ad=\"3\"><iframe srcdoc=\"&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;html,body{margin:0}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;script async src=&quot;https://serve.kahfads.com/tag.js&quot; data-placement=&quot;pl_7dd2c7f38cc348f5&quot; data-language=&quot;bn&quot;&gt;&lt;/script&gt;\n&lt;div id=&quot;ad-pl_7dd2c7f38cc348f5&quot;&gt;&lt;/div&gt;&lt;script&gt;(function(){var f=window.frameElement;if(!f)return;function fit(){var h=document.body.offsetHeight;f.style.height=h+&quot;px&quot;;f.parentNode.classList.toggle(&quot;md-ad--filled&quot;,!!h);f.parentNode.classList.toggle(&quot;md-ad--empty&quot;,!h)}new ResizeObserver(fit).observe(document.body);fit()})()&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;\" title=\"Advertisement\" loading=\"lazy\" scrolling=\"no\"></iframe></div><ul><li>আপনার পাড়ার মসজিদে গিয়ে ইমাম বা মুয়াজ্জিনকে জিজ্ঞেস করুন তারা কোন সূচি ধরে চলেন।</li><li>সেই সূচির সঙ্গে অ্যাপের সময় পাশাপাশি রেখে দেখুন।</li><li>কয়েকটি দিন মিলিয়ে দেখলে একটা ধারণা তৈরি হয়, ফারাক কি নিয়মিত একই ধরনের, নাকি মাঝেমধ্যে।</li><li>ফারাকের কারণ জানতে চাইলে মসজিদ কমিটির কাছে সরাসরি জানুন।</li></ul><p>সরকারি ও স্থানীয় ঘোষণা অনুযায়ী প্রকাশিত ক্যালেন্ডারও থাকে। সেগুলো দেখতে চাইলে মসজিদে বা স্থানীয় ঘোষণায় খোঁজ নিন।</p><h2 id=\"দৈনিক-ব্যবহারের-কয়েকটি-ছোট-পরামর্শ\">দৈনিক ব্যবহারের কয়েকটি ছোট পরামর্শ</h2><p>অ্যাপ ঠিকমতো কাজ করছে কি না, তা বোঝার কয়েকটি সহজ অভ্যাস আছে।</p><ul><li>ফোনের তারিখ ও অঞ্চলের সেটিং ঠিক আছে কি না দেখুন। ভুল তারিখ থাকলে হিসাবও ভুল হবে।</li><li>ভ্রমণ শেষে নতুন জায়গায় অ্যাপ খুলে অবস্থান হালনাগাদ হয়েছে কি না দেখে নিন।</li><li>আযানের স্মরণ করিয়ে দেওয়ার ব্যবস্থা চালু রাখতে চাইলে ফোনের নোটিফিকেশন সেটিংসে অ্যাপকে অনুমতি দিন। ব্যাটারি বাঁচানোর সেটিংস অনেক সময় নোটিফিকেশন আটকে দেয়, তাই সেটিও দেখে নিন।</li><li>রমজান, সফর বা ছুটির সময় একই সূচি ধরে নিশ্চিন্ত না থেকে মাঝে মাঝে অ্যাপ খুলে দেখুন।</li></ul><p>এসব খুঁটিনাটির সঠিক ধাপ ফোনের ধরন ও অ্যাপের সংস্করণ অনুযায়ী আলাদা হতে পারে। তাই এখানে সাধারণ নির্দেশনা দেওয়া হলো, নির্দিষ্ট মেনুর নাম বা ধাপ আপনার ফোন ও অ্যাপের পর্দায় দেখে নিন।</p><div class=\"md-ad md-ad--isolated\" data-ad=\"3\"><iframe srcdoc=\"&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;html,body{margin:0}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;script async src=&quot;https://serve.kahfads.com/tag.js&quot; data-placement=&quot;pl_7dd2c7f38cc348f5&quot; data-language=&quot;bn&quot;&gt;&lt;/script&gt;\n&lt;div id=&quot;ad-pl_7dd2c7f38cc348f5&quot;&gt;&lt;/div&gt;&lt;script&gt;(function(){var f=window.frameElement;if(!f)return;function fit(){var h=document.body.offsetHeight;f.style.height=h+&quot;px&quot;;f.parentNode.classList.toggle(&quot;md-ad--filled&quot;,!!h);f.parentNode.classList.toggle(&quot;md-ad--empty&quot;,!h)}new ResizeObserver(fit).observe(document.body);fit()})()&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;\" title=\"Advertisement\" loading=\"lazy\" scrolling=\"no\"></iframe></div><h2 id=\"রমজানে-সময়-দেখার-ক্ষেত্রে-বাড়তি-সতর্কতা\">রমজানে সময় দেখার ক্ষেত্রে বাড়তি সতর্কতা</h2><p>সেহরি ও ইফতারের সময়ও একই হিসাবের ওপর দাঁড়িয়ে আছে। <a href=\"https://quran.com/2/187\" target=\"_blank\" rel=\"noopener noreferrer\">সূরা বাকারার ১৮৭ নম্বর আয়াত</a>ে রোজার শুরু হয় ভোরের সাদা রেখা কালো রেখা থেকে আলাদা হলে, আর রোজা পূর্ণ করা হয় রাত পর্যন্ত। অ্যাপে সেহরি ও ইফতারের সময় দেখার আগে একই তিনটি বিষয় মনে রাখুন: অবস্থান, গণনা পদ্ধতি আর স্থানীয় মসজিদের নির্দেশনা।</p><p>রমজান ২০২৭ সালের ফেব্রুয়ারির ৮ তারিখের কাছাকাছি শুরু হবে বলে আশা করা হচ্ছে, তবে চাঁদ দেখার ওপর এটি নির্ভর করে। তাই রমজানের আগে অ্যাপ হালনাগাদ করে রাখা এবং মসজিদের ঘোষণার দিকে খেয়াল রাখা ভালো।</p><h2 id=\"সচরাচর-জিজ্ঞাসা\">সচরাচর জিজ্ঞাসা</h2><h3 id=\"অ্যাপে-লোকেশন-বন্ধ-থাকলে-কী-হয়\">অ্যাপে লোকেশন বন্ধ থাকলে কী হয়?</h3><p>অবস্থান জানা না গেলে অ্যাপ আপনার জায়গার জন্য সময় হিসাব করতে পারে না। ফলে দেখানো সময় আপনার এলাকার সঙ্গে নাও মিলতে পারে।</p><div class=\"md-ad md-ad--isolated\" data-ad=\"3\"><iframe srcdoc=\"&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;html,body{margin:0}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;script async src=&quot;https://serve.kahfads.com/tag.js&quot; data-placement=&quot;pl_7dd2c7f38cc348f5&quot; data-language=&quot;bn&quot;&gt;&lt;/script&gt;\n&lt;div id=&quot;ad-pl_7dd2c7f38cc348f5&quot;&gt;&lt;/div&gt;&lt;script&gt;(function(){var f=window.frameElement;if(!f)return;function fit(){var h=document.body.offsetHeight;f.style.height=h+&quot;px&quot;;f.parentNode.classList.toggle(&quot;md-ad--filled&quot;,!!h);f.parentNode.classList.toggle(&quot;md-ad--empty&quot;,!h)}new ResizeObserver(fit).observe(document.body);fit()})()&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;\" title=\"Advertisement\" loading=\"lazy\" scrolling=\"no\"></iframe></div><h3 id=\"অ্যাপ-ও-মসজিদের-সময়ে-ফারাক-থাকলে-কোনটি-ঠিক\">অ্যাপ ও মসজিদের সময়ে ফারাক থাকলে কোনটি ঠিক?</h3><p>দুটোর ভিত্তি আলাদা হতে পারে। মসজিদ <a href=\"https://muslimsday.com/blog/ইফতারে-সতর্কতামূলক-সময়\">সতর্কতামূলক সময়</a> যোগ করে, আর গণনা পদ্ধতিও ভিন্ন হতে পারে। স্থানীয় মসজিদের নির্দেশনা জেনে নিন এবং প্রশ্ন থাকলে যোগ্য আলেমের কাছে জিজ্ঞাসা করুন।</p><h3 id=\"ভ্রমণে-গেলে-মোবাইলে-নামাজের-সময়-কীভাবে-ঠিক-রাখব\">ভ্রমণে গেলে মোবাইলে নামাজের সময় কীভাবে ঠিক রাখব?</h3><p>নতুন জায়গায় পৌঁছে অ্যাপ খুলে অবস্থান হালনাগাদ হয়েছে কি না দেখে নিন। এরপর সেখানকার মসজিদের সময়ের সঙ্গে একবার মিলিয়ে নিন।</p><h3 id=\"গণনা-পদ্ধতি-বদলালে-কি-সব-নামাজের-সময়-বদলায়\">গণনা পদ্ধতি বদলালে কি সব নামাজের সময় বদলায়?</h3><p>সাধারণত ফজর ও ইশার ওয়াক্তে প্রভাব বেশি দেখা যায়, আর আসরে ছায়ার নিয়মের পার্থক্য থাকে। কোনটি আপনার জন্য প্রযোজ্য, তা আলেমের কাছ থেকে জেনে নিন।</p><h2 id=\"শেষ-কথা\">শেষ কথা</h2><p>অ্যাপে নামাজের সময় দেখা সহজ, কিন্তু ঠিকঠাক দেখতে হলে তিনটি বিষয় মনে রাখতে হয়। আপনার অবস্থান চালু আছে কি না, গণনা পদ্ধতি মসজিদের কাছাকাছি কি না, আর স্থানীয় মসজিদের সময়ের সঙ্গে একবার মিলিয়ে নেওয়া হয়েছে কি না। এটুকু করলে সারা বছরের জন্য একটা ভরসার জায়গা তৈরি হয়।</p><p>আপনার এলাকার নামাজের সময়, আযান ও কিবলার দিক দেখতে মুসলিম্স ডে অ্যাপ ব্যবহার করে দেখতে পারেন। আল্লাহ আমাদের সবাইকে ওয়াক্ত অনুযায়ী নামাজ পড়ার তাওফিক দিন।</p>",
+    "toc": [
+        {
+            "level": 2,
+            "text": "সংক্ষেপে",
+            "anchor": "সংক্ষেপে"
+        },
+        {
+            "level": 2,
+            "text": "লোকেশন অনুযায়ী নামাজের সময় কীভাবে বের হয়",
+            "anchor": "লোকেশন-অনুযায়ী-নামাজের-সময়-কীভাবে-বের-হয়"
+        },
+        {
+            "level": 2,
+            "text": "অ্যাপে লোকেশন অনুমতি কেন দেওয়া ভালো",
+            "anchor": "অ্যাপে-লোকেশন-অনুমতি-কেন-দেওয়া-ভালো"
+        },
+        {
+            "level": 2,
+            "text": "গণনা পদ্ধতির সেটিং কেন দেখে নেবেন",
+            "anchor": "গণনা-পদ্ধতির-সেটিং-কেন-দেখে-নেবেন"
+        },
+        {
+            "level": 2,
+            "text": "স্থানীয় মসজিদের সঙ্গে মিলিয়ে নেওয়ার অভ্যাস",
+            "anchor": "স্থানীয়-মসজিদের-সঙ্গে-মিলিয়ে-নেওয়ার-অভ্যাস"
+        },
+        {
+            "level": 2,
+            "text": "দৈনিক ব্যবহারের কয়েকটি ছোট পরামর্শ",
+            "anchor": "দৈনিক-ব্যবহারের-কয়েকটি-ছোট-পরামর্শ"
+        },
+        {
+            "level": 2,
+            "text": "রমজানে সময় দেখার ক্ষেত্রে বাড়তি সতর্কতা",
+            "anchor": "রমজানে-সময়-দেখার-ক্ষেত্রে-বাড়তি-সতর্কতা"
+        },
+        {
+            "level": 2,
+            "text": "সচরাচর জিজ্ঞাসা",
+            "anchor": "সচরাচর-জিজ্ঞাসা"
+        },
+        {
+            "level": 3,
+            "text": "অ্যাপে লোকেশন বন্ধ থাকলে কী হয়?",
+            "anchor": "অ্যাপে-লোকেশন-বন্ধ-থাকলে-কী-হয়"
+        },
+        {
+            "level": 3,
+            "text": "অ্যাপ ও মসজিদের সময়ে ফারাক থাকলে কোনটি ঠিক?",
+            "anchor": "অ্যাপ-ও-মসজিদের-সময়ে-ফারাক-থাকলে-কোনটি-ঠিক"
+        },
+        {
+            "level": 3,
+            "text": "ভ্রমণে গেলে মোবাইলে নামাজের সময় কীভাবে ঠিক রাখব?",
+            "anchor": "ভ্রমণে-গেলে-মোবাইলে-নামাজের-সময়-কীভাবে-ঠিক-রাখব"
+        },
+        {
+            "level": 3,
+            "text": "গণনা পদ্ধতি বদলালে কি সব নামাজের সময় বদলায়?",
+            "anchor": "গণনা-পদ্ধতি-বদলালে-কি-সব-নামাজের-সময়-বদলায়"
+        },
+        {
+            "level": 2,
+            "text": "শেষ কথা",
+            "anchor": "শেষ-কথা"
+        }
+    ],
+    "direction": "ltr",
+    "stylesheetUrl": "https://data.muslimsday.com/appdata/blog/assets/blog-content.4b17ab818f.css",
+    "author": {
+        "name": "Muslims Day Desk"
+    },
+    "tags": [],
+    "translations": {},
+    "languageChooser": [
+        {
+            "language": "bn",
+            "name": "Bangla",
+            "nativeName": "বাংলা",
+            "url": "https://muslimsday.com/bn/blog/app-e-namajer-somoy-dekhbo-kivabe",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/app-e-namajer-somoy-dekhbo-kivabe.json",
+            "current": true
+        }
+    ],
+    "reads": {
+        "record": "https://backend.muslimsday.com/api/blog/posts/381/bn/reads",
+        "total": "https://backend.muslimsday.com/api/blog/posts/381/reads"
+    },
+    "ads": {
+        "left": {
+            "id": 4,
+            "code": "<script async src=\"https://serve.kahfads.com/tag.js\" data-placement=\"pl_a70dd802496d487e\" data-language=\"bn\"></script>\n<div id=\"ad-pl_a70dd802496d487e\"></div>"
+        },
+        "right": {
+            "id": 5,
+            "code": "<script async src=\"https://serve.kahfads.com/tag.js\" data-placement=\"pl_9df5fec0a30049cf\" data-language=\"bn\"></script>\n<div id=\"ad-pl_9df5fec0a30049cf\"></div>"
+        }
+    },
+    "seo": {
+        "title": "অ্যাপে নামাজের সময় দেখার নিয়ম: সহজ গাইড",
+        "description": "অ্যাপে নামাজের সময় দেখার নিয়ম জানুন: লোকেশন কেন দরকার, গণনা পদ্ধতি কীভাবে মেলাবেন এবং স্থানীয় মসজিদের সঙ্গে সময় কীভাবে মিলিয়ে নেবেন।",
+        "canonical": "https://muslimsday.com/bn/blog/app-e-namajer-somoy-dekhbo-kivabe",
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "openGraph": {
+            "type": "article",
+            "title": "অ্যাপে নামাজের সময় দেখার নিয়ম: সহজ গাইড",
+            "description": "অ্যাপে নামাজের সময় দেখার নিয়ম জানুন: লোকেশন কেন দরকার, গণনা পদ্ধতি কীভাবে মেলাবেন এবং স্থানীয় মসজিদের সঙ্গে সময় কীভাবে মিলিয়ে নেবেন।",
+            "url": "https://muslimsday.com/bn/blog/app-e-namajer-somoy-dekhbo-kivabe",
+            "siteName": "Muslims Day",
+            "locale": "bn_BD",
+            "image": "https://data.muslimsday.com/appdata/blog/media/2026/12/88c5967a-e448-4fa8-ab1a-d81bbc836935.webp",
+            "publishedTime": "2026-12-27T03:00:00+00:00",
+            "modifiedTime": "2026-12-22T11:36:56+00:00",
+            "section": "আর্টিকেল"
+        },
+        "twitter": {
+            "card": "summary_large_image",
+            "title": "অ্যাপে নামাজের সময় দেখার নিয়ম: সহজ গাইড",
+            "description": "অ্যাপে নামাজের সময় দেখার নিয়ম জানুন: লোকেশন কেন দরকার, গণনা পদ্ধতি কীভাবে মেলাবেন এবং স্থানীয় মসজিদের সঙ্গে সময় কীভাবে মিলিয়ে নেবেন।",
+            "image": "https://data.muslimsday.com/appdata/blog/media/2026/12/88c5967a-e448-4fa8-ab1a-d81bbc836935.webp"
+        },
+        "hreflang": [
+            {
+                "lang": "bn",
+                "url": "https://muslimsday.com/bn/blog/app-e-namajer-somoy-dekhbo-kivabe"
+            },
+            {
+                "lang": "x-default",
+                "url": "https://muslimsday.com/bn/blog/app-e-namajer-somoy-dekhbo-kivabe"
+            }
+        ],
+        "jsonLd": [
+            {
+                "@context": "https://schema.org",
+                "@type": "BlogPosting",
+                "headline": "অ্যাপে নামাজের সময় দেখার নিয়ম: লোকেশন, গণনা পদ্ধতি ও মসজিদের সঙ্গে মিলিয়ে নেওয়া",
+                "description": "অ্যাপে নামাজের সময় দেখার নিয়ম জানুন: লোকেশন কেন দরকার, গণনা পদ্ধতি কীভাবে মেলাবেন এবং স্থানীয় মসজিদের সঙ্গে সময় কীভাবে মিলিয়ে নেবেন।",
+                "url": "https://muslimsday.com/bn/blog/app-e-namajer-somoy-dekhbo-kivabe",
+                "mainEntityOfPage": {
+                    "@type": "WebPage",
+                    "@id": "https://muslimsday.com/bn/blog/app-e-namajer-somoy-dekhbo-kivabe"
+                },
+                "inLanguage": "bn",
+                "wordCount": 1093,
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "Muslims Day",
+                    "url": "https://muslimsday.com",
+                    "logo": {
+                        "@type": "ImageObject",
+                        "url": "https://muslimsday.com/favicon.svg"
+                    }
+                },
+                "datePublished": "2026-12-27T03:00:00+00:00",
+                "dateModified": "2026-12-22T11:36:56+00:00",
+                "image": "https://data.muslimsday.com/appdata/blog/media/2026/12/88c5967a-e448-4fa8-ab1a-d81bbc836935.webp",
+                "author": {
+                    "@type": "Person",
+                    "name": "Muslims Day Desk"
+                },
+                "keywords": "অ্যাপে নামাজের সময় দেখার নিয়ম, মোবাইলে নামাজের সময়, নামাজের সময় দেখার অ্যাপ, লোকেশন অনুযায়ী নামাজের সময়, নামায়ের সময়সূচি"
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Muslims Day",
+                        "item": "https://muslimsday.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Blog",
+                        "item": "https://muslimsday.com/bn/blog"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "আর্টিকেল",
+                        "item": "https://muslimsday.com/bn/blog/category/আর্টিকেল"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 4,
+                        "name": "অ্যাপে নামাজের সময় দেখার নিয়ম: লোকেশন, গণনা পদ্ধতি ও মসজিদের সঙ্গে মিলিয়ে নেওয়া",
+                        "item": "https://muslimsday.com/bn/blog/app-e-namajer-somoy-dekhbo-kivabe"
+                    }
+                ]
+            }
+        ]
+    }
+}

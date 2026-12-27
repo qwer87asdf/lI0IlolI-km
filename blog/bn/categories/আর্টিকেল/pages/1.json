@@ -4,6 +4,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 381,
+            "translationId": 381,
+            "language": "bn",
+            "slug": "app-e-namajer-somoy-dekhbo-kivabe",
+            "title": "অ্যাপে নামাজের সময় দেখার নিয়ম: লোকেশন, গণনা পদ্ধতি ও মসজিদের সঙ্গে মিলিয়ে নেওয়া",
+            "excerpt": "মোবাইলে নামাজের সময় দেখা এখন প্রায় সবার অভ্যাস। তবে অ্যাপ খুলে সময় দেখলেই কাজ শেষ হয় না। অ্যাপে নামাজের সময় দেখার নিয়ম মোটামুটি তিনটি ধাপে বোঝা যায়: আপনা…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/88c5967a-e448-4fa8-ab1a-d81bbc836935.webp",
+                "alt": "কাঠের টেবিলে ফোন, লণ্ঠন ও খেজুর, অ্যাপে নামাজের সময় দেখার ধারণা",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-27T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:36:56+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "1519180bc8cfcd288e5e9bd0ce7c722e11ab3c82d7b1957cb63e6c21ecd8faeb",
+            "url": "https://muslimsday.com/bn/blog/app-e-namajer-somoy-dekhbo-kivabe",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/app-e-namajer-somoy-dekhbo-kivabe.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/app-e-namajer-somoy-dekhbo-kivabe.html"
+        },
+        {
             "id": 380,
             "translationId": 380,
             "language": "bn",
@@ -572,36 +602,6 @@
             "url": "https://muslimsday.com/bn/blog/সূরা-কাহফের-ফজিলত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সূরা-কাহফের-ফজিলত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সূরা-কাহফের-ফজিলত.html"
-        },
-        {
-            "id": 55,
-            "translationId": 55,
-            "language": "bn",
-            "slug": "ধূমপান-করার-বিধান",
-            "title": "ধূমপান করার বিধান",
-            "excerpt": "Post Updated at 8 Aug, 2025 – 8:17 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/20d0641f-99f1-42d7-9336-23c6e3f14990.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 667
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-08T14:17:53+00:00",
-            "updatedAt": "2026-11-19T08:09:20+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "4fb34a00e3e88c1cf506b3665aa80d347c0174444dd6bb02575ae8720ebf737c",
-            "url": "https://muslimsday.com/bn/blog/ধূমপান-করার-বিধান",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ধূমপান-করার-বিধান.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ধূমপান-করার-বিধান.html"
         }
     ]
 }

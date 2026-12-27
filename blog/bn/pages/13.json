@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 237,
+            "translationId": 237,
+            "language": "bn",
+            "slug": "রোজার-সমসাময়িক-মাসআলা",
+            "title": "রোজার সমসাময়িক কিছু মাসাআলা",
+            "excerpt": "Post Updated at 7 Apr, 2023 – 11:53 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/bf4e13b7-3426-4642-b488-0c80a5046b85.jpg",
+                "alt": "",
+                "width": 1200,
+                "height": 805
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-03-20T03:34:47+00:00",
+            "updatedAt": "2026-11-19T08:09:21+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "14b24abb41fcc3fefb2a3f31d614ed551a0edb8b5bff212245c9bfcb800e3a77",
+            "url": "https://muslimsday.com/bn/blog/রোজার-সমসাময়িক-মাসআলা",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজার-সমসাময়িক-মাসআলা.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজার-সমসাময়িক-মাসআলা.html"
+        },
+        {
             "id": 238,
             "translationId": 238,
             "language": "bn",
@@ -577,36 +607,6 @@
             "url": "https://muslimsday.com/bn/blog/আইয়ামে-বীজ-রোজার-ফজিলত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আইয়ামে-বীজ-রোজার-ফজিলত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আইয়ামে-বীজ-রোজার-ফজিলত.html"
-        },
-        {
-            "id": 257,
-            "translationId": 257,
-            "language": "bn",
-            "slug": "time-difference-ifa-muslims-day",
-            "title": "ইসলামিক ফাউন্ডেশনের সময়ের সাথে মুসলিমস ডে অ্যাপে দেখানো সময়ের মধ্যে কোনো পার্থক্য আছে কি?",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:43 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 8,
-                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
-                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-03-02T14:00:37+00:00",
-            "updatedAt": "2026-11-17T04:05:33+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "c36f708bb505ca04cdc13c8fb90bf72215ab1677081f4e9f7f6300e24c25ed20",
-            "url": "https://muslimsday.com/bn/blog/time-difference-ifa-muslims-day",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/time-difference-ifa-muslims-day.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/time-difference-ifa-muslims-day.html"
         }
     ]
 }

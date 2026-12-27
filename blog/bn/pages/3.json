@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 37,
+            "translationId": 37,
+            "language": "bn",
+            "slug": "ইসলামি-বইমেলা-২০২৫",
+            "title": "আন্তর্জাতিক ইসলামি বইমেলা ২০২৫",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:55 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/50c23360-6309-4009-b766-69fbec2c1b9e.jpg",
+                "alt": "",
+                "width": 1420,
+                "height": 852
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-09-29T07:22:52+00:00",
+            "updatedAt": "2026-11-19T08:09:16+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "c5852a4947cec3cab518db39a1869c42a46cbc12f65c67cb60f5335841bb2af9",
+            "url": "https://muslimsday.com/bn/blog/ইসলামি-বইমেলা-২০২৫",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ইসলামি-বইমেলা-২০২৫.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ইসলামি-বইমেলা-২০২৫.html"
+        },
+        {
             "id": 38,
             "translationId": 38,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/ফজরের-জামাত-সুন্নত-আদায়",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ফজরের-জামাত-সুন্নত-আদায়.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ফজরের-জামাত-সুন্নত-আদায়.html"
-        },
-        {
-            "id": 57,
-            "translationId": 57,
-            "language": "bn",
-            "slug": "খেজুর-বিচি-খাওয়া-হাস্যর",
-            "title": "নবীজির (সা) খেজুর খাওয়া বিষয়ক হাস্যরসের কিসসা",
-            "excerpt": "Post Updated at 7 Aug, 2025 – 1:22 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/88515718-947b-4388-91f8-468eb3a8ebd6.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 533
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-07T07:22:43+00:00",
-            "updatedAt": "2026-11-19T08:09:15+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "ab640335a86165ddd8f4ac49e8906e0fdc9e67999f869dd41123b4bd6a984cf3",
-            "url": "https://muslimsday.com/bn/blog/খেজুর-বিচি-খাওয়া-হাস্যর",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/খেজুর-বিচি-খাওয়া-হাস্যর.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/খেজুর-বিচি-খাওয়া-হাস্যর.html"
         }
     ]
 }

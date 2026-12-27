@@ -4,6 +4,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 199,
+            "translationId": 199,
+            "language": "bn",
+            "slug": "মুহাররম-মাস-ফজিলত-ও-আমল",
+            "title": "মুহাররম মাস : ফজিলত ও আমল",
+            "excerpt": "Post Updated at 6 Jul, 2026 – 12:50 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/88868996-a9e5-4b07-8988-2c4591fefcb9.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 450
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-07-13T10:10:12+00:00",
+            "updatedAt": "2026-11-19T08:09:18+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "6767c3c7a0c802fa68864fc0b32dd981bc018910e820bba2a49635dd848407f7",
+            "url": "https://muslimsday.com/bn/blog/মুহাররম-মাস-ফজিলত-ও-আমল",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মুহাররম-মাস-ফজিলত-ও-আমল.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মুহাররম-মাস-ফজিলত-ও-আমল.html"
+        },
+        {
             "id": 207,
             "translationId": 207,
             "language": "bn",
@@ -584,36 +614,6 @@
             "url": "https://muslimsday.com/bn/blog/দুখুলুল-মাসজিদ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দুখুলুল-মাসজিদ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দুখুলুল-মাসজিদ.html"
-        },
-        {
-            "id": 272,
-            "translationId": 272,
-            "language": "bn",
-            "slug": "সালাতুত-দুহার-ফজিলত",
-            "title": "সালাতুত দুহার (চাশত ও ইশরাক) ফজিলত",
-            "excerpt": "Post Updated at 24 Mar, 2025 – 8:22 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 667
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-02-24T09:45:32+00:00",
-            "updatedAt": "2026-11-19T08:09:22+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "ec98ddd3a4d1f87fe7da633da75898445b5dfb5ec1d67e1c1c215b5b6cbaeafd",
-            "url": "https://muslimsday.com/bn/blog/সালাতুত-দুহার-ফজিলত",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সালাতুত-দুহার-ফজিলত.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সালাতুত-দুহার-ফজিলত.html"
         }
     ]
 }

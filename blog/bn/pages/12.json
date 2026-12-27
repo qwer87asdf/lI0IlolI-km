@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 217,
+            "translationId": 217,
+            "language": "bn",
+            "slug": "হজের-ধারাবাহিক-আমলসমূহ-১",
+            "title": "হজের ধারাবাহিক আমলসমূহ – ১ (৮ জিলহজ)",
+            "excerpt": "Post Updated at 27 May, 2026 – 4:01 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1d054c15-000e-477a-9737-e571d670790e.jpg",
+                "alt": "",
+                "width": 1280,
+                "height": 720
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-05-07T00:36:22+00:00",
+            "updatedAt": "2026-11-19T08:09:21+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "8899fcbf32a4d66ca12d6fe50c10941c65fe3f29df129fb5a3f3aad8524479dc",
+            "url": "https://muslimsday.com/bn/blog/হজের-ধারাবাহিক-আমলসমূহ-১",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজের-ধারাবাহিক-আমলসমূহ-১.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজের-ধারাবাহিক-আমলসমূহ-১.html"
+        },
+        {
             "id": 218,
             "translationId": 218,
             "language": "bn",
@@ -589,36 +619,6 @@
             "url": "https://muslimsday.com/bn/blog/মহিমান্বিত-রাত-শবে-কদর",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মহিমান্বিত-রাত-শবে-কদর.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মহিমান্বিত-রাত-শবে-কদর.html"
-        },
-        {
-            "id": 237,
-            "translationId": 237,
-            "language": "bn",
-            "slug": "রোজার-সমসাময়িক-মাসআলা",
-            "title": "রোজার সমসাময়িক কিছু মাসাআলা",
-            "excerpt": "Post Updated at 7 Apr, 2023 – 11:53 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/bf4e13b7-3426-4642-b488-0c80a5046b85.jpg",
-                "alt": "",
-                "width": 1200,
-                "height": 805
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-03-20T03:34:47+00:00",
-            "updatedAt": "2026-11-19T08:09:21+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "14b24abb41fcc3fefb2a3f31d614ed551a0edb8b5bff212245c9bfcb800e3a77",
-            "url": "https://muslimsday.com/bn/blog/রোজার-সমসাময়িক-মাসআলা",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজার-সমসাময়িক-মাসআলা.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজার-সমসাময়িক-মাসআলা.html"
         }
     ]
 }

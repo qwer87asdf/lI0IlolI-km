@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 257,
+            "translationId": 257,
+            "language": "bn",
+            "slug": "time-difference-ifa-muslims-day",
+            "title": "ইসলামিক ফাউন্ডেশনের সময়ের সাথে মুসলিমস ডে অ্যাপে দেখানো সময়ের মধ্যে কোনো পার্থক্য আছে কি?",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:43 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1e7e6080-8d44-413a-b4b1-4d073410eb19.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 8,
+                    "slug": "অ্যাপ-সংক্রান্ত-জিজ্ঞাসা-faq",
+                    "name": "অ্যাপ সংক্রান্ত জিজ্ঞাসা (FAQ)",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-03-02T14:00:37+00:00",
+            "updatedAt": "2026-11-17T04:05:33+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "c36f708bb505ca04cdc13c8fb90bf72215ab1677081f4e9f7f6300e24c25ed20",
+            "url": "https://muslimsday.com/bn/blog/time-difference-ifa-muslims-day",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/time-difference-ifa-muslims-day.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/time-difference-ifa-muslims-day.html"
+        },
+        {
             "id": 258,
             "translationId": 258,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/উযূ-ভঙ্গের-কারণসমূহ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/উযূ-ভঙ্গের-কারণসমূহ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/উযূ-ভঙ্গের-কারণসমূহ.html"
-        },
-        {
-            "id": 277,
-            "translationId": 277,
-            "language": "bn",
-            "slug": "সালাত-ভঙ্গের-কারণসমূহ",
-            "title": "সালাত ভঙ্গের কারণসমূহ",
-            "excerpt": "Post Updated at 1 Mar, 2023 – 3:16 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 547
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-02-10T10:24:57+00:00",
-            "updatedAt": "2026-11-19T08:09:22+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "5f84f0b4ff02a3c7e93a1b195feec68787bb5b032a7ce251c4b76ac4bfbc96d0",
-            "url": "https://muslimsday.com/bn/blog/সালাত-ভঙ্গের-কারণসমূহ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সালাত-ভঙ্গের-কারণসমূহ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সালাত-ভঙ্গের-কারণসমূহ.html"
         }
     ]
 }

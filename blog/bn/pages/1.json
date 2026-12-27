@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 381,
+            "translationId": 381,
+            "language": "bn",
+            "slug": "app-e-namajer-somoy-dekhbo-kivabe",
+            "title": "অ্যাপে নামাজের সময় দেখার নিয়ম: লোকেশন, গণনা পদ্ধতি ও মসজিদের সঙ্গে মিলিয়ে নেওয়া",
+            "excerpt": "মোবাইলে নামাজের সময় দেখা এখন প্রায় সবার অভ্যাস। তবে অ্যাপ খুলে সময় দেখলেই কাজ শেষ হয় না। অ্যাপে নামাজের সময় দেখার নিয়ম মোটামুটি তিনটি ধাপে বোঝা যায়: আপনা…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/88c5967a-e448-4fa8-ab1a-d81bbc836935.webp",
+                "alt": "কাঠের টেবিলে ফোন, লণ্ঠন ও খেজুর, অ্যাপে নামাজের সময় দেখার ধারণা",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-27T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:36:56+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "1519180bc8cfcd288e5e9bd0ce7c722e11ab3c82d7b1957cb63e6c21ecd8faeb",
+            "url": "https://muslimsday.com/bn/blog/app-e-namajer-somoy-dekhbo-kivabe",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/app-e-namajer-somoy-dekhbo-kivabe.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/app-e-namajer-somoy-dekhbo-kivabe.html"
+        },
+        {
             "id": 380,
             "translationId": 380,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/story-of-ansar-sahabi-2",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-2.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-2.html"
-        },
-        {
-            "id": 17,
-            "translationId": 17,
-            "language": "bn",
-            "slug": "story-of-ansar-sahabi-1",
-            "title": "আনসার: ভালোবাসার যে মানদণ্ড আর কেউ ছুঁতে পারেনি—আনসার সিরিজ-০১",
-            "excerpt": "মদিনার আনসার সাহাবীগণের অসামান্য ভালোবাসা ও ত্যাগের কিছু ঘটনা এখানে পাওয়া যাবে। পড়তে গিয়ে আপনার চোখ দুটি হতে পারে অশ্রুসিক্ত!",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b9f90b95-0904-40a4-8677-af98d76c8366.avif",
-                "alt": "",
-                "width": 800,
-                "height": 450
-            },
-            "categories": [
-                {
-                    "id": 6,
-                    "slug": "ইসলামের-ইতিহাস",
-                    "name": "ইসলামের ইতিহাস",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-05-15T00:08:48+00:00",
-            "updatedAt": "2026-11-19T08:09:17+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "38ec83eb8dd8c8311f5df05c2eba5304fd10f9e84ea5b5a9218dcbf7fd3ae424",
-            "url": "https://muslimsday.com/bn/blog/story-of-ansar-sahabi-1",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-1.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-1.html"
         }
     ]
 }

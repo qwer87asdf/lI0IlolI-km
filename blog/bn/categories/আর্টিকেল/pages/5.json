@@ -4,6 +4,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 272,
+            "translationId": 272,
+            "language": "bn",
+            "slug": "সালাতুত-দুহার-ফজিলত",
+            "title": "সালাতুত দুহার (চাশত ও ইশরাক) ফজিলত",
+            "excerpt": "Post Updated at 24 Mar, 2025 – 8:22 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-02-24T09:45:32+00:00",
+            "updatedAt": "2026-11-19T08:09:22+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "ec98ddd3a4d1f87fe7da633da75898445b5dfb5ec1d67e1c1c215b5b6cbaeafd",
+            "url": "https://muslimsday.com/bn/blog/সালাতুত-দুহার-ফজিলত",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সালাতুত-দুহার-ফজিলত.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সালাতুত-দুহার-ফজিলত.html"
+        },
+        {
             "id": 273,
             "translationId": 273,
             "language": "bn",
