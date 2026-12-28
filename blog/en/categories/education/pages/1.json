@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 327,
+            "translationId": 327,
+            "language": "en",
+            "slug": "what-is-ihsan-in-islam",
+            "title": "What Is Ihsan in Islam? Meaning, Levels and Everyday Examples",
+            "excerpt": "Ihsan means doing something with excellence. In Islam it has a very specific meaning: to worship Allah as though you see Him, and if you do not see Him, to know…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/43c11724-3f59-4310-baab-e79f4dbb7851.jpg",
+                "alt": "Careful hands symbolising ihsan, excellence in everyday acts.",
+                "width": 1200,
+                "height": 675
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-28T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:42:51+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "1d5df515e3ee16609eaa743aa5104fe261f32db7057c6a339a635ee2b99c9814",
+            "url": "https://muslimsday.com/blog/what-is-ihsan-in-islam",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-ihsan-in-islam.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-ihsan-in-islam.html"
+        },
+        {
             "id": 325,
             "translationId": 325,
             "language": "en",

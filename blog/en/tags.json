@@ -24,10 +24,16 @@
         "count": 1
     },
     {
+        "id": 75,
+        "slug": "ihsan",
+        "name": "Ihsan",
+        "count": 1
+    },
+    {
         "id": 68,
         "slug": "islamic-terms",
         "name": "Islamic terms",
-        "count": 5
+        "count": 6
     },
     {
         "id": 4,

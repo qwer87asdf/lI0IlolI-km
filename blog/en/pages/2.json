@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 440,
+            "translationId": 440,
+            "language": "en",
+            "slug": "common-ramadan-fasting-mistakes",
+            "title": "Common Ramadan Fasting Mistakes and How to Correct Them",
+            "excerpt": "The fast of Ramadan is one of the pillars of Islam, so its importance needs little explanation. The Prophet, peace be upon him, said that Islam is built on five…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/b0258bad-c20e-49b4-b45a-79ba21dccdb9.webp",
+                "alt": "Bowl of dates, glass of water and a lantern on a table.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-14T02:57:00+00:00",
+            "updatedAt": "2026-12-23T12:22:37+00:00",
+            "readingTimeMinutes": 10,
+            "contentHash": "1af64f1883225d4d4af392eb6287ac473caf601dc88afefa1b12aa9ee7249139",
+            "url": "https://muslimsday.com/blog/common-ramadan-fasting-mistakes",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-ramadan-fasting-mistakes.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-ramadan-fasting-mistakes.html"
+        },
+        {
             "id": 439,
             "translationId": 439,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/jaynamaz-dua-before-salah",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/jaynamaz-dua-before-salah.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/jaynamaz-dua-before-salah.html"
-        },
-        {
-            "id": 321,
-            "translationId": 321,
-            "language": "en",
-            "slug": "what-is-dhikr",
-            "title": "What Is Dhikr? Meaning, Types and How to Make It a Daily Habit",
-            "excerpt": "You are waiting in a queue, and your lips move quietly: SubhanAllah, Alhamdulillah, Allahu Akbar. That is dhikr. So what is dhikr in full? It is the remembrance…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/4d9c8267-6978-4750-983f-96c44eac4668.jpg",
-                "alt": "Hands holding prayer beads during dhikr.",
-                "width": 1200,
-                "height": 675
-            },
-            "categories": [
-                {
-                    "id": 2,
-                    "slug": "education",
-                    "name": "Education",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-30T03:00:00+00:00",
-            "updatedAt": "2026-12-22T11:42:43+00:00",
-            "readingTimeMinutes": 6,
-            "contentHash": "d7c8b88388aa06aae927696a5881e8bba8aa84c2af427fa170a53302ccf533ba",
-            "url": "https://muslimsday.com/blog/what-is-dhikr",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dhikr.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dhikr.html"
         }
     ]
 }

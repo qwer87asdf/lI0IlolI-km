@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 327,
+            "translationId": 327,
+            "language": "en",
+            "slug": "what-is-ihsan-in-islam",
+            "title": "What Is Ihsan in Islam? Meaning, Levels and Everyday Examples",
+            "excerpt": "Ihsan means doing something with excellence. In Islam it has a very specific meaning: to worship Allah as though you see Him, and if you do not see Him, to know…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/43c11724-3f59-4310-baab-e79f4dbb7851.jpg",
+                "alt": "Careful hands symbolising ihsan, excellence in everyday acts.",
+                "width": 1200,
+                "height": 675
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-28T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:42:51+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "1d5df515e3ee16609eaa743aa5104fe261f32db7057c6a339a635ee2b99c9814",
+            "url": "https://muslimsday.com/blog/what-is-ihsan-in-islam",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-ihsan-in-islam.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-ihsan-in-islam.html"
+        },
+        {
             "id": 325,
             "translationId": 325,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/why-ramadan-start-dates-differ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/why-ramadan-start-dates-differ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/why-ramadan-start-dates-differ.html"
-        },
-        {
-            "id": 440,
-            "translationId": 440,
-            "language": "en",
-            "slug": "common-ramadan-fasting-mistakes",
-            "title": "Common Ramadan Fasting Mistakes and How to Correct Them",
-            "excerpt": "The fast of Ramadan is one of the pillars of Islam, so its importance needs little explanation. The Prophet, peace be upon him, said that Islam is built on five…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/b0258bad-c20e-49b4-b45a-79ba21dccdb9.webp",
-                "alt": "Bowl of dates, glass of water and a lantern on a table.",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-14T02:57:00+00:00",
-            "updatedAt": "2026-12-23T12:22:37+00:00",
-            "readingTimeMinutes": 10,
-            "contentHash": "1af64f1883225d4d4af392eb6287ac473caf601dc88afefa1b12aa9ee7249139",
-            "url": "https://muslimsday.com/blog/common-ramadan-fasting-mistakes",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-ramadan-fasting-mistakes.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/common-ramadan-fasting-mistakes.html"
         }
     ]
 }

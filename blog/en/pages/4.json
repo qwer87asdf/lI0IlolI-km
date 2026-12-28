@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 413,
+            "translationId": 413,
+            "language": "en",
+            "slug": "beard-sunnah-or-wajib",
+            "title": "Is Keeping a Beard Sunnah or Wajib?",
+            "excerpt": "Many people treat keeping a beard as an optional sunnah. The position set out here is that this is a mistake: keeping the beard is wajib, and a man has no leewa…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5ed0559d-916a-4e63-b172-b99f2adbbe47.webp",
+                "alt": "Wooden comb and folded towel on a shelf",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-30T05:06:00+00:00",
+            "updatedAt": "2026-12-23T05:17:02+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "c0deb9d62100cfadbe81ba1a51f2bd71a593962ac33ac33c54951ad1cfccee66",
+            "url": "https://muslimsday.com/blog/beard-sunnah-or-wajib",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/beard-sunnah-or-wajib.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/beard-sunnah-or-wajib.html"
+        },
+        {
             "id": 412,
             "translationId": 412,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/fatima-paradise-food-story-fabricated",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fatima-paradise-food-story-fabricated.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/fatima-paradise-food-story-fabricated.html"
-        },
-        {
-            "id": 396,
-            "translationId": 396,
-            "language": "en",
-            "slug": "prophet-ali-date-seeds-story-not-authentic",
-            "title": "The Prophet and Ali Eating Dates With Seeds: Is the Funny Story Authentic?",
-            "excerpt": "A humorous story about the Prophet, peace be upon him, eating dates with his Companions is very well known. Public speakers tell it, and even a well-known natio…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/c087488a-17a5-4703-92f5-15ce9f2dcfec.webp",
-                "alt": "A wooden bowl of dates on a cloth in soft morning light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-09-28T10:38:00+00:00",
-            "updatedAt": "2026-12-23T05:16:37+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "585594136947a5b1dc6fbe594d95c3a14fe290d3d17ba7499f3f24a8d3aa6d0b",
-            "url": "https://muslimsday.com/blog/prophet-ali-date-seeds-story-not-authentic",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/prophet-ali-date-seeds-story-not-authentic.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/prophet-ali-date-seeds-story-not-authentic.html"
         }
     ]
 }
