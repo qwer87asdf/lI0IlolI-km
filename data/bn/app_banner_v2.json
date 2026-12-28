@@ -53,7 +53,7 @@
             "id": "surah-mashq-live-sun-night-bn",
             "icon": "https://data.muslimsday.com/appdata/image/flat-quran-icon-with-clean-style-vector-tcymwOGJ.jpg",
             "title": "🔴 পুরুষদের জন্য কুরআন শুদ্ধীকরণ ক্লাস (Free)",
-            "description": "লাইভ ক্লাস শুরু : রাত ৯টা থেকে",
+            "description": "লাইভ ক্লাস শুরু : ভোর ৬:৩০",
             "startTime": 1794720600000,
             "endTime": 1860515940000,
             "isActive": true,
@@ -77,9 +77,9 @@
                     "endTime": null,
                     "window": {
                         "startDay": "SUNDAY",
-                        "startTime": "19:00",
+                        "startTime": "04:00",
                         "endDay": "SUNDAY",
-                        "endTime": "21:45"
+                        "endTime": "07:45"
                     }
                 }
             }
