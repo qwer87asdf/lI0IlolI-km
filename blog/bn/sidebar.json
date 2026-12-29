@@ -72,7 +72,7 @@
             "url": "https://muslimsday.com/bn/blog/আক্বিকার-গোশত-মা-বাবা-খেত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আক্বিকার-গোশত-মা-বাবা-খেত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আক্বিকার-গোশত-মা-বাবা-খেত.html",
-            "reads": 2656
+            "reads": 2657
         },
         {
             "id": 66,
@@ -103,7 +103,38 @@
             "url": "https://muslimsday.com/bn/blog/পায়ে-মেহেদী-জায়েজ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-মেহেদী-জায়েজ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-মেহেদী-জায়েজ.html",
-            "reads": 5144
+            "reads": 5145
+        },
+        {
+            "id": 81,
+            "translationId": 81,
+            "language": "bn",
+            "slug": "শবে-মেরাজ-উদযাপন",
+            "title": "শবে মেরাজ: এক‌টি ঐ‌তিহা‌সিক রজনী,‌ শরঈ রজনী নয়",
+            "excerpt": "Post Updated at 5 Aug, 2025 – 11:55 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/58430f57-df5c-4024-88da-221940a82ab0.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 533
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-05T17:55:04+00:00",
+            "updatedAt": "2026-11-19T08:09:18+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "cf5d6bb079eb49f9f8ef23567285340877a34db3c7db7dedc21eaa7cf7d8640b",
+            "url": "https://muslimsday.com/bn/blog/শবে-মেরাজ-উদযাপন",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শবে-মেরাজ-উদযাপন.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শবে-মেরাজ-উদযাপন.html",
+            "reads": 1211
         },
         {
             "id": 68,
@@ -135,37 +166,6 @@
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ.html",
             "reads": 30336
-        },
-        {
-            "id": 81,
-            "translationId": 81,
-            "language": "bn",
-            "slug": "শবে-মেরাজ-উদযাপন",
-            "title": "শবে মেরাজ: এক‌টি ঐ‌তিহা‌সিক রজনী,‌ শরঈ রজনী নয়",
-            "excerpt": "Post Updated at 5 Aug, 2025 – 11:55 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/58430f57-df5c-4024-88da-221940a82ab0.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 533
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-05T17:55:04+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "cf5d6bb079eb49f9f8ef23567285340877a34db3c7db7dedc21eaa7cf7d8640b",
-            "url": "https://muslimsday.com/bn/blog/শবে-মেরাজ-উদযাপন",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শবে-মেরাজ-উদযাপন.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শবে-মেরাজ-উদযাপন.html",
-            "reads": 1210
         }
     ]
 }
