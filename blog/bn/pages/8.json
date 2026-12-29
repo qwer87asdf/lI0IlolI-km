@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 136,
+            "translationId": 136,
+            "language": "bn",
+            "slug": "তিলাওয়াতে-সিজদা",
+            "title": "তিলাওয়াতে সিজদা: ফাজায়েল ও মাসায়েল",
+            "excerpt": "Post Updated at 8 Oct, 2024 – 9:08 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/5d28a92e-41b4-4b8c-bb36-eda4c5b5ba13.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 533
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-09-19T14:06:25+00:00",
+            "updatedAt": "2026-11-17T04:03:13+00:00",
+            "readingTimeMinutes": 13,
+            "contentHash": "70318a184ac794bb979e1de18b24343556c3eda8c1b44670b44a4d6e146af38c",
+            "url": "https://muslimsday.com/bn/blog/তিলাওয়াতে-সিজদা",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তিলাওয়াতে-সিজদা.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/তিলাওয়াতে-সিজদা.html"
+        },
+        {
             "id": 137,
             "translationId": 137,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/কুরবানির-পশু-দিয়ে-উপকৃত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানির-পশু-দিয়ে-উপকৃত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানির-পশু-দিয়ে-উপকৃত.html"
-        },
-        {
-            "id": 156,
-            "translationId": 156,
-            "language": "bn",
-            "slug": "নবজাতকের-উপহার",
-            "title": "নবজাতকের জন্যে ইসলামের উপহার",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/52d4a977-068c-48ca-b8b8-f9e04e3b8c63.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 668
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-04-24T06:27:09+00:00",
-            "updatedAt": "2026-11-19T08:09:14+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "46264613a0e28445a8e99ad8cea821a3a3eb11334f406f10b465b74f4dc1742f",
-            "url": "https://muslimsday.com/bn/blog/নবজাতকের-উপহার",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নবজাতকের-উপহার.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নবজাতকের-উপহার.html"
         }
     ]
 }

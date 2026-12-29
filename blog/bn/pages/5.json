@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 76,
+            "translationId": 76,
+            "language": "bn",
+            "slug": "মৃতের-খাটিয়া-কালিমা-পাঠ",
+            "title": "মৃতের খাটিয়া বহনের সময় উচ্চস্বরে কালিমা পড়া",
+            "excerpt": "Post Updated at 6 Aug, 2025 – 7:53 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1edf0cd6-6378-479f-8bb8-a5f0320cfe74.jpg",
+                "alt": "",
+                "width": 900,
+                "height": 571
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-06T13:53:28+00:00",
+            "updatedAt": "2026-11-17T04:02:12+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "4b094f0de3dcd00dde7836cb9c396926b95b8c2a303e3b5db9cc0ea8246436df",
+            "url": "https://muslimsday.com/bn/blog/মৃতের-খাটিয়া-কালিমা-পাঠ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মৃতের-খাটিয়া-কালিমা-পাঠ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মৃতের-খাটিয়া-কালিমা-পাঠ.html"
+        },
+        {
             "id": 77,
             "translationId": 77,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/নামাজের-নিয়ত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-নিয়ত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-নিয়ত.html"
-        },
-        {
-            "id": 96,
-            "translationId": 96,
-            "language": "bn",
-            "slug": "অযুর-নিয়ত",
-            "title": "অযুর শুরুতে বিশেষ বাক্যে নিয়ত পাঠ করা",
-            "excerpt": "Post Updated at 5 Aug, 2025 – 9:14 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-05T03:07:17+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "c4def136e76b885867beff163bb7ed5e829c3a1b3d5855d5e19a670c2df82ac3",
-            "url": "https://muslimsday.com/bn/blog/অযুর-নিয়ত",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/অযুর-নিয়ত.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/অযুর-নিয়ত.html"
         }
     ]
 }

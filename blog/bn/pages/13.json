@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 236,
+            "translationId": 236,
+            "language": "bn",
+            "slug": "মহিমান্বিত-রাত-শবে-কদর",
+            "title": "মহিমান্বিত রাত ‘শবে কদর’",
+            "excerpt": "Post Updated at 27 Mar, 2025 – 11:38 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/c8fb60ff-40d9-4b25-a242-f5d9d6a6eea0.jpg",
+                "alt": "",
+                "width": 1200,
+                "height": 800
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-03-20T04:14:01+00:00",
+            "updatedAt": "2026-11-19T08:09:19+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "b1e8c2a4ba903291f0ed5b04a33aabfeb2e01e7d383c5177d07a1a304d590a1a",
+            "url": "https://muslimsday.com/bn/blog/মহিমান্বিত-রাত-শবে-কদর",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মহিমান্বিত-রাত-শবে-কদর.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মহিমান্বিত-রাত-শবে-কদর.html"
+        },
+        {
             "id": 237,
             "translationId": 237,
             "language": "bn",
@@ -577,36 +607,6 @@
             "url": "https://muslimsday.com/bn/blog/সোম-বৃহস্পতিবার-রোজা",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সোম-বৃহস্পতিবার-রোজা.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সোম-বৃহস্পতিবার-রোজা.html"
-        },
-        {
-            "id": 256,
-            "translationId": 256,
-            "language": "bn",
-            "slug": "আইয়ামে-বীজ-রোজার-ফজিলত",
-            "title": "আইয়ামে বীজ এর রোজা – ফজিলত, বিধান ও মাসআলা",
-            "excerpt": "রামাদানের রোজা ছাড়াও সারা বছর অনেকগুলো নফল রোজা রয়েছে। তন্মধ্যে অন্যতম ফজিলতপূর্ণ নফল রোজা হচ্ছে আইয়ামে বীযের রোজা। প্রতি মাসে ৩ দিন আইয়ামে বিযের রোজা রাখলে তাত…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/8c795cb7-0a48-4caa-8732-9628aa4eb86a.jpg",
-                "alt": "",
-                "width": 1500,
-                "height": 900
-            },
-            "categories": [
-                {
-                    "id": 26,
-                    "slug": "মাসনূন-আমল",
-                    "name": "মাসনূন আমল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-03-06T00:20:00+00:00",
-            "updatedAt": "2026-12-22T10:47:41+00:00",
-            "readingTimeMinutes": 10,
-            "contentHash": "442953c491b691a74d11aa9d51b4bebf458535ce764e472cd936e59415cf30a9",
-            "url": "https://muslimsday.com/bn/blog/আইয়ামে-বীজ-রোজার-ফজিলত",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আইয়ামে-বীজ-রোজার-ফজিলত.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আইয়ামে-বীজ-রোজার-ফজিলত.html"
         }
     ]
 }

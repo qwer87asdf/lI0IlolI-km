@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 156,
+            "translationId": 156,
+            "language": "bn",
+            "slug": "নবজাতকের-উপহার",
+            "title": "নবজাতকের জন্যে ইসলামের উপহার",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/52d4a977-068c-48ca-b8b8-f9e04e3b8c63.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 668
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-04-24T06:27:09+00:00",
+            "updatedAt": "2026-11-19T08:09:14+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "46264613a0e28445a8e99ad8cea821a3a3eb11334f406f10b465b74f4dc1742f",
+            "url": "https://muslimsday.com/bn/blog/নবজাতকের-উপহার",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নবজাতকের-উপহার.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নবজাতকের-উপহার.html"
+        },
+        {
             "id": 157,
             "translationId": 157,
             "language": "bn",
@@ -566,36 +596,6 @@
             "url": "https://muslimsday.com/bn/blog/শীতকালের-বিশেষ-আমল",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শীতকালের-বিশেষ-আমল.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শীতকালের-বিশেষ-আমল.html"
-        },
-        {
-            "id": 176,
-            "translationId": 176,
-            "language": "bn",
-            "slug": "নামাজের-ওয়াজিবসমূহ",
-            "title": "নামাজের ওয়াজিবসমূহ",
-            "excerpt": "Post Updated at 25 Jan, 2025 – 12:21 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 667
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-11-20T11:43:52+00:00",
-            "updatedAt": "2026-11-19T08:09:19+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "885fc49a5e52436b0a8ddacf536ef42d1a8252e9f550314fd86229405cb5c625",
-            "url": "https://muslimsday.com/bn/blog/নামাজের-ওয়াজিবসমূহ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-ওয়াজিবসমূহ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-ওয়াজিবসমূহ.html"
         }
     ]
 }

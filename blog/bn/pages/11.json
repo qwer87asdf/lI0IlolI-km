@@ -3,6 +3,42 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 196,
+            "translationId": 196,
+            "language": "bn",
+            "slug": "মহিমান্বিত-আশুরার-ইতিহাস",
+            "title": "ইতিহাসের আলোকে মহিমান্বিত আশুরা",
+            "excerpt": "Post Updated at 6 Jul, 2026 – 12:47 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/88868996-a9e5-4b07-8988-2c4591fefcb9.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 450
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                },
+                {
+                    "id": 26,
+                    "slug": "মাসনূন-আমল",
+                    "name": "মাসনূন আমল",
+                    "primary": false
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-07-13T16:26:54+00:00",
+            "updatedAt": "2026-11-19T08:09:15+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "778d70e02a8ca514d711e6e3d314d6b2b4ee977fb50d400c06cb8375c6890cd7",
+            "url": "https://muslimsday.com/bn/blog/মহিমান্বিত-আশুরার-ইতিহাস",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মহিমান্বিত-আশুরার-ইতিহাস.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মহিমান্বিত-আশুরার-ইতিহাস.html"
+        },
+        {
             "id": 197,
             "translationId": 197,
             "language": "bn",
@@ -583,36 +619,6 @@
             "url": "https://muslimsday.com/bn/blog/হজের-ধারাবাহিক-আমলসমূহ-৩",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজের-ধারাবাহিক-আমলসমূহ-৩.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজের-ধারাবাহিক-আমলসমূহ-৩.html"
-        },
-        {
-            "id": 216,
-            "translationId": 216,
-            "language": "bn",
-            "slug": "হজের-ধারাবাহিক-আমলসমূহ-২",
-            "title": "হজের ধারাবাহিক আমলসমূহ – ২ (৮ জিলহজ মিনায় অবস্থান)",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:44 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1d054c15-000e-477a-9737-e571d670790e.jpg",
-                "alt": "",
-                "width": 1280,
-                "height": 720
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-05-07T00:46:17+00:00",
-            "updatedAt": "2026-11-19T08:09:15+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "8e779025a22798164fac90d08dc559b3ccf318839c514ce9e17942b34f829e88",
-            "url": "https://muslimsday.com/bn/blog/হজের-ধারাবাহিক-আমলসমূহ-২",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজের-ধারাবাহিক-আমলসমূহ-২.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজের-ধারাবাহিক-আমলসমূহ-২.html"
         }
     ]
 }

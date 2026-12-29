@@ -4,6 +4,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 382,
+            "translationId": 382,
+            "language": "bn",
+            "slug": "surjasto-o-fajr-nirdharon",
+            "title": "সূর্যাস্ত ও ফজরের সময় নির্ধারণ কীভাবে হয়",
+            "excerpt": "সূর্যাস্ত ও ফজরের সময় নির্ধারণ হয় সূর্যের অবস্থান দেখে। এক জায়গায় একটি নির্দিষ্ট দিনে সূর্য কোথায় আছে, সেই হিসাব থেকেই জানা যায় ভোরের আলো কখন ফোটে এবং সূর…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/f4e66de0-0d69-449c-aa8e-2d6d5c5d7805.webp",
+                "alt": "ভোর ও সন্ধ্যার আকাশের মিলিত দৃশ্য, ফজর ও সূর্যাস্তের প্রতীক",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-29T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:36:58+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "ff3f9005679ce115b001082243905f432d12f9da06c79df0389810680b13bc9d",
+            "url": "https://muslimsday.com/bn/blog/surjasto-o-fajr-nirdharon",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/surjasto-o-fajr-nirdharon.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/surjasto-o-fajr-nirdharon.html"
+        },
+        {
             "id": 381,
             "translationId": 381,
             "language": "bn",
@@ -572,36 +602,6 @@
             "url": "https://muslimsday.com/bn/blog/শ্রেষ্ঠ-একটি-দুআ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শ্রেষ্ঠ-একটি-দুআ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শ্রেষ্ঠ-একটি-দুআ.html"
-        },
-        {
-            "id": 54,
-            "translationId": 54,
-            "language": "bn",
-            "slug": "সূরা-কাহফের-ফজিলত",
-            "title": "সূরা কাহফ তিলাওয়াত ও মুখস্থের ফজিলত",
-            "excerpt": "Post Updated at 8 Aug, 2025 – 8:54 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/3aa38029-6fd9-4c02-af0c-bb5ee222682d.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 533
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-08T14:54:33+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "fcad30afb828bd510fc0644273b01893f297a636e0b487aea30522d565199188",
-            "url": "https://muslimsday.com/bn/blog/সূরা-কাহফের-ফজিলত",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সূরা-কাহফের-ফজিলত.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সূরা-কাহফের-ফজিলত.html"
         }
     ]
 }

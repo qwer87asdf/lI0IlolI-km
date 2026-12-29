@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 56,
+            "translationId": 56,
+            "language": "bn",
+            "slug": "ফজরের-জামাত-সুন্নত-আদায়",
+            "title": "ফজরের জামাত শুরু হয়ে গেলেও সুন্নত নামায কতক্ষণ পর্যন্ত পড়া যাবে?",
+            "excerpt": "Post Updated at 8 Aug, 2025 – 3:35 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-08T09:35:05+00:00",
+            "updatedAt": "2026-11-19T08:09:14+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "e6460a9603acaf36f4bc16b37260518c1600c70ec5bfd1b81bd9e352ae7ea1fb",
+            "url": "https://muslimsday.com/bn/blog/ফজরের-জামাত-সুন্নত-আদায়",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ফজরের-জামাত-সুন্নত-আদায়.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ফজরের-জামাত-সুন্নত-আদায়.html"
+        },
+        {
             "id": 57,
             "translationId": 57,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/দাড়ি-রাখা-ওয়াজিব",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দাড়ি-রাখা-ওয়াজিব.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দাড়ি-রাখা-ওয়াজিব.html"
-        },
-        {
-            "id": 76,
-            "translationId": 76,
-            "language": "bn",
-            "slug": "মৃতের-খাটিয়া-কালিমা-পাঠ",
-            "title": "মৃতের খাটিয়া বহনের সময় উচ্চস্বরে কালিমা পড়া",
-            "excerpt": "Post Updated at 6 Aug, 2025 – 7:53 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1edf0cd6-6378-479f-8bb8-a5f0320cfe74.jpg",
-                "alt": "",
-                "width": 900,
-                "height": 571
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-06T13:53:28+00:00",
-            "updatedAt": "2026-11-17T04:02:12+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "4b094f0de3dcd00dde7836cb9c396926b95b8c2a303e3b5db9cc0ea8246436df",
-            "url": "https://muslimsday.com/bn/blog/মৃতের-খাটিয়া-কালিমা-পাঠ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মৃতের-খাটিয়া-কালিমা-পাঠ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মৃতের-খাটিয়া-কালিমা-পাঠ.html"
         }
     ]
 }

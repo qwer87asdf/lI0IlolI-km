@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 176,
+            "translationId": 176,
+            "language": "bn",
+            "slug": "নামাজের-ওয়াজিবসমূহ",
+            "title": "নামাজের ওয়াজিবসমূহ",
+            "excerpt": "Post Updated at 25 Jan, 2025 – 12:21 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-11-20T11:43:52+00:00",
+            "updatedAt": "2026-11-19T08:09:19+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "885fc49a5e52436b0a8ddacf536ef42d1a8252e9f550314fd86229405cb5c625",
+            "url": "https://muslimsday.com/bn/blog/নামাজের-ওয়াজিবসমূহ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-ওয়াজিবসমূহ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-ওয়াজিবসমূহ.html"
+        },
+        {
             "id": 177,
             "translationId": 177,
             "language": "bn",
@@ -577,42 +607,6 @@
             "url": "https://muslimsday.com/bn/blog/আশুরার-রোজার-ফজিলত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আশুরার-রোজার-ফজিলত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আশুরার-রোজার-ফজিলত.html"
-        },
-        {
-            "id": 196,
-            "translationId": 196,
-            "language": "bn",
-            "slug": "মহিমান্বিত-আশুরার-ইতিহাস",
-            "title": "ইতিহাসের আলোকে মহিমান্বিত আশুরা",
-            "excerpt": "Post Updated at 6 Jul, 2026 – 12:47 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/88868996-a9e5-4b07-8988-2c4591fefcb9.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 450
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                },
-                {
-                    "id": 26,
-                    "slug": "মাসনূন-আমল",
-                    "name": "মাসনূন আমল",
-                    "primary": false
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-07-13T16:26:54+00:00",
-            "updatedAt": "2026-11-19T08:09:15+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "778d70e02a8ca514d711e6e3d314d6b2b4ee977fb50d400c06cb8375c6890cd7",
-            "url": "https://muslimsday.com/bn/blog/মহিমান্বিত-আশুরার-ইতিহাস",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মহিমান্বিত-আশুরার-ইতিহাস.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মহিমান্বিত-আশুরার-ইতিহাস.html"
         }
     ]
 }

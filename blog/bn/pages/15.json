@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 276,
+            "translationId": 276,
+            "language": "bn",
+            "slug": "উযূ-ভঙ্গের-কারণসমূহ",
+            "title": "ওযু ভঙ্গের কারণসমূহ",
+            "excerpt": "Post Updated at 24 Feb, 2023 – 4:34 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-02-10T16:14:17+00:00",
+            "updatedAt": "2026-11-17T04:06:00+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "78463063a26e600ef5fc2dbaedee8864d3e47a2d6241d7d87f5f30d8f3b21558",
+            "url": "https://muslimsday.com/bn/blog/উযূ-ভঙ্গের-কারণসমূহ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/উযূ-ভঙ্গের-কারণসমূহ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/উযূ-ভঙ্গের-কারণসমূহ.html"
+        },
+        {
             "id": 277,
             "translationId": 277,
             "language": "bn",

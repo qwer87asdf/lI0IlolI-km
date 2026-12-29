@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 96,
+            "translationId": 96,
+            "language": "bn",
+            "slug": "অযুর-নিয়ত",
+            "title": "অযুর শুরুতে বিশেষ বাক্যে নিয়ত পাঠ করা",
+            "excerpt": "Post Updated at 5 Aug, 2025 – 9:14 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-05T03:07:17+00:00",
+            "updatedAt": "2026-11-19T08:09:18+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "c4def136e76b885867beff163bb7ed5e829c3a1b3d5855d5e19a670c2df82ac3",
+            "url": "https://muslimsday.com/bn/blog/অযুর-নিয়ত",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/অযুর-নিয়ত.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/অযুর-নিয়ত.html"
+        },
+        {
             "id": 97,
             "translationId": 97,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/অসুস্থ-ব্যক্তি-কীভাবে-না",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/অসুস্থ-ব্যক্তি-কীভাবে-না.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/অসুস্থ-ব্যক্তি-কীভাবে-না.html"
-        },
-        {
-            "id": 116,
-            "translationId": 116,
-            "language": "bn",
-            "slug": "জানাযার-নামাযের-বিধান",
-            "title": "জানাযার নামাযের বিধান",
-            "excerpt": "Post Updated at 30 Jan, 2025 – 11:25 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-01-30T05:25:05+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "a637582acc7ca98faee62e4c5ed63454dad444579b89f07ad7e4249a46bbc001",
-            "url": "https://muslimsday.com/bn/blog/জানাযার-নামাযের-বিধান",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জানাযার-নামাযের-বিধান.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জানাযার-নামাযের-বিধান.html"
         }
     ]
 }
