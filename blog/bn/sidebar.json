@@ -72,7 +72,7 @@
             "url": "https://muslimsday.com/bn/blog/আক্বিকার-গোশত-মা-বাবা-খেত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আক্বিকার-গোশত-মা-বাবা-খেত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আক্বিকার-গোশত-মা-বাবা-খেত.html",
-            "reads": 2733
+            "reads": 2736
         },
         {
             "id": 66,
@@ -103,7 +103,7 @@
             "url": "https://muslimsday.com/bn/blog/পায়ে-মেহেদী-জায়েজ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-মেহেদী-জায়েজ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-মেহেদী-জায়েজ.html",
-            "reads": 5194
+            "reads": 5197
         },
         {
             "id": 81,
@@ -137,35 +137,35 @@
             "reads": 1247
         },
         {
-            "id": 68,
-            "translationId": 68,
+            "id": 128,
+            "translationId": 128,
             "language": "bn",
-            "slug": "হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ",
-            "title": "হাঁটুর উপর কাপড় উঠে গেলে অযু ভেঙে যাওয়া",
-            "excerpt": "Post Updated at 6 Aug, 2025 – 10:11 PM",
+            "slug": "বর্ষবরণ-ও-অন্যদের-অনুসরণ",
+            "title": "বর্ষবরণ ও অন্যদের অনুসরণ : ইসলাম কী বলে?",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:52 PM",
             "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e6febbf3-22c4-4d6b-a8b3-92026058ca4a.jpg",
                 "alt": "",
-                "width": 640,
-                "height": 427
+                "width": 1000,
+                "height": 667
             },
             "categories": [
                 {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
                     "primary": true
                 }
             ],
             "isSticky": false,
-            "publishedAt": "2025-08-06T16:11:25+00:00",
-            "updatedAt": "2026-11-19T08:09:17+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "ef98b857fa0bf6640aeb9de402b8394463fb2b7eacaabded0b2b3b9395fa3ce6",
-            "url": "https://muslimsday.com/bn/blog/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ.html",
-            "reads": 30403
+            "publishedAt": "2024-12-19T16:54:16+00:00",
+            "updatedAt": "2026-11-19T08:09:20+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "9af136926300a5492b0648689381b9c5ded8db276cb8974e956f67a43ad03a29",
+            "url": "https://muslimsday.com/bn/blog/বর্ষবরণ-ও-অন্যদের-অনুসরণ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/বর্ষবরণ-ও-অন্যদের-অনুসরণ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/বর্ষবরণ-ও-অন্যদের-অনুসরণ.html",
+            "reads": 22480
         }
     ]
 }
