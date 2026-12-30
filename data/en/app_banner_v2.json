@@ -7,7 +7,7 @@
             "description": "Published live for the Home E2E presentation",
             "startTime": 1797407465000,
             "endTime": 1800085865000,
-            "isActive": false,
+            "isActive": true,
             "priority": 99999,
             "supportedCountries": [],
             "ctaText": "Open SHOW",
