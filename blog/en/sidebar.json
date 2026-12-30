@@ -90,7 +90,7 @@
             "url": "https://muslimsday.com/blog/istikhara-dua",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/istikhara-dua.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/istikhara-dua.html",
-            "reads": 630
+            "reads": 631
         },
         {
             "id": 448,
@@ -152,7 +152,7 @@
             "url": "https://muslimsday.com/blog/shab-e-miraj-historical-night-not-a-sharii-night",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-historical-night-not-a-sharii-night.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-historical-night-not-a-sharii-night.html",
-            "reads": 61
+            "reads": 62
         },
         {
             "id": 4,
@@ -201,7 +201,7 @@
             "url": "https://muslimsday.com/blog/sahabi-tree",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/sahabi-tree.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/sahabi-tree.html",
-            "reads": 1024
+            "reads": 1025
         }
     ]
 }
