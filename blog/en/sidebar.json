@@ -41,7 +41,7 @@
             "url": "https://muslimsday.com/blog/new-year-celebration-in-islam",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/new-year-celebration-in-islam.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/new-year-celebration-in-islam.html",
-            "reads": 83
+            "reads": 84
         },
         {
             "id": 9,
@@ -93,6 +93,37 @@
             "reads": 630
         },
         {
+            "id": 448,
+            "translationId": 448,
+            "language": "en",
+            "slug": "thirty-first-night-celebration-islam",
+            "title": "Thirty-First Night: A Celebration, or Harm to Others?",
+            "excerpt": "Thirty-First Night is the first hour of the English New Year, marked with fireworks, firecrackers and sky lanterns. Because the occasion is a New Year celebrati…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/c505af71-efe9-4b01-b0e9-ae1319bff148.webp",
+                "alt": "A quiet city street at night under a clear moonlit sky",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-23T14:18:00+00:00",
+            "updatedAt": "2026-12-24T09:02:16+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "cb8dc4bb4f2dd40a680b92239fecd34b35743a4771d96b91b9659e6d07833b71",
+            "url": "https://muslimsday.com/blog/thirty-first-night-celebration-islam",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/thirty-first-night-celebration-islam.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/thirty-first-night-celebration-islam.html",
+            "reads": 64
+        },
+        {
             "id": 419,
             "translationId": 419,
             "language": "en",
@@ -122,37 +153,6 @@
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-historical-night-not-a-sharii-night.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-historical-night-not-a-sharii-night.html",
             "reads": 61
-        },
-        {
-            "id": 448,
-            "translationId": 448,
-            "language": "en",
-            "slug": "thirty-first-night-celebration-islam",
-            "title": "Thirty-First Night: A Celebration, or Harm to Others?",
-            "excerpt": "Thirty-First Night is the first hour of the English New Year, marked with fireworks, firecrackers and sky lanterns. Because the occasion is a New Year celebrati…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/c505af71-efe9-4b01-b0e9-ae1319bff148.webp",
-                "alt": "A quiet city street at night under a clear moonlit sky",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-23T14:18:00+00:00",
-            "updatedAt": "2026-12-24T09:02:16+00:00",
-            "readingTimeMinutes": 6,
-            "contentHash": "cb8dc4bb4f2dd40a680b92239fecd34b35743a4771d96b91b9659e6d07833b71",
-            "url": "https://muslimsday.com/blog/thirty-first-night-celebration-islam",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/thirty-first-night-celebration-islam.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/thirty-first-night-celebration-islam.html",
-            "reads": 54
         },
         {
             "id": 4,
