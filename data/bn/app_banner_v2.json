@@ -2,7 +2,7 @@
     "events": [
         {
             "id": "offer_100_percent",
-            "icon": "https://dev.data.muslimsday.com/appdata/image/{theme}/off-o6Ekf87K.jpeg",
+            "icon": "https://md-cdn.kahf.co/muslimsday-dev/image/{theme}/off-o6Ekf87K.jpeg",
             "title": "100% Offer",
             "description": "You can buy 100% offers for our all packages.",
             "startTime": 1790761620000,
@@ -36,7 +36,7 @@
         },
         {
             "id": "BD_k_kidz",
-            "icon": "https://dev.data.muslimsday.com/appdata/image/kk-K8h3gCSd.jpg",
+            "icon": "https://md-cdn.kahf.co/muslimsday-dev/image/kk-K8h3gCSd.jpg",
             "title": "BD K Kidz",
             "description": "Halal and Safe",
             "startTime": 1782214200000,

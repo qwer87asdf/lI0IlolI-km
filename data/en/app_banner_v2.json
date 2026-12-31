@@ -2,11 +2,11 @@
     "events": [
         {
             "id": "qa-demo-show",
-            "icon": "https://dev.data.muslimsday.com/appdata/image/kk-O73YNtfv.png",
+            "icon": "https://md-cdn.kahf.co/muslimsday-dev/image/Painting_base-iJlsjaO3.png",
             "title": "QA DEMO SHOW",
             "description": "Published live for the Home E2E presentation",
-            "startTime": 1797407465000,
-            "endTime": 1800085865000,
+            "startTime": 1797407460000,
+            "endTime": 1800085860000,
             "isActive": true,
             "priority": 99999,
             "supportedCountries": [],
