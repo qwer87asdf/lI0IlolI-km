@@ -13,99 +13,6 @@
     },
     "topRead": [
         {
-            "id": 256,
-            "translationId": 256,
-            "language": "bn",
-            "slug": "আইয়ামে-বীজ-রোজার-ফজিলত",
-            "title": "আইয়ামে বীজ এর রোজা – ফজিলত, বিধান ও মাসআলা",
-            "excerpt": "রামাদানের রোজা ছাড়াও সারা বছর অনেকগুলো নফল রোজা রয়েছে। তন্মধ্যে অন্যতম ফজিলতপূর্ণ নফল রোজা হচ্ছে আইয়ামে বীযের রোজা। প্রতি মাসে ৩ দিন আইয়ামে বিযের রোজা রাখলে তাত…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/8c795cb7-0a48-4caa-8732-9628aa4eb86a.jpg",
-                "alt": "",
-                "width": 1500,
-                "height": 900
-            },
-            "categories": [
-                {
-                    "id": 26,
-                    "slug": "মাসনূন-আমল",
-                    "name": "মাসনূন আমল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-03-06T00:20:00+00:00",
-            "updatedAt": "2026-12-22T10:47:41+00:00",
-            "readingTimeMinutes": 10,
-            "contentHash": "442953c491b691a74d11aa9d51b4bebf458535ce764e472cd936e59415cf30a9",
-            "url": "https://muslimsday.com/bn/blog/আইয়ামে-বীজ-রোজার-ফজিলত",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আইয়ামে-বীজ-রোজার-ফজিলত.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আইয়ামে-বীজ-রোজার-ফজিলত.html",
-            "reads": 635612
-        },
-        {
-            "id": 70,
-            "translationId": 70,
-            "language": "bn",
-            "slug": "আক্বিকার-গোশত-মা-বাবা-খেত",
-            "title": "সন্তানের আক্বিকার গোশত কি মা-বাবা খেতে পারবেন?",
-            "excerpt": "Post Updated at 6 Aug, 2025 – 10:05 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/52d4a977-068c-48ca-b8b8-f9e04e3b8c63.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 668
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-06T16:05:13+00:00",
-            "updatedAt": "2026-11-17T04:02:08+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "1b8a4dd784ea9f9d3fb3e6d7e68d83b8b0c06c0d8fa733a9909fedf5afb16c34",
-            "url": "https://muslimsday.com/bn/blog/আক্বিকার-গোশত-মা-বাবা-খেত",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আক্বিকার-গোশত-মা-বাবা-খেত.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আক্বিকার-গোশত-মা-বাবা-খেত.html",
-            "reads": 2767
-        },
-        {
-            "id": 66,
-            "translationId": 66,
-            "language": "bn",
-            "slug": "পায়ে-মেহেদী-জায়েজ",
-            "title": "পায়ে মেহেদী লাগানো কি জায়েজ?",
-            "excerpt": "Post Updated at 7 Aug, 2025 – 1:24 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/5250d5f7-6155-41e1-8a94-9136df0dd417.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 667
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-06T16:18:28+00:00",
-            "updatedAt": "2026-11-19T08:09:19+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "927a7e75a189ba79ba4eaa316e677a55e650e4667bc1fd3f80421cd2d015bcba",
-            "url": "https://muslimsday.com/bn/blog/পায়ে-মেহেদী-জায়েজ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-মেহেদী-জায়েজ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-মেহেদী-জায়েজ.html",
-            "reads": 5230
-        },
-        {
             "id": 128,
             "translationId": 128,
             "language": "bn",
@@ -137,6 +44,99 @@
             "reads": 22584
         },
         {
+            "id": 70,
+            "translationId": 70,
+            "language": "bn",
+            "slug": "আক্বিকার-গোশত-মা-বাবা-খেত",
+            "title": "সন্তানের আক্বিকার গোশত কি মা-বাবা খেতে পারবেন?",
+            "excerpt": "Post Updated at 6 Aug, 2025 – 10:05 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/52d4a977-068c-48ca-b8b8-f9e04e3b8c63.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 668
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-06T16:05:13+00:00",
+            "updatedAt": "2026-11-17T04:02:08+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "1b8a4dd784ea9f9d3fb3e6d7e68d83b8b0c06c0d8fa733a9909fedf5afb16c34",
+            "url": "https://muslimsday.com/bn/blog/আক্বিকার-গোশত-মা-বাবা-খেত",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আক্বিকার-গোশত-মা-বাবা-খেত.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আক্বিকার-গোশত-মা-বাবা-খেত.html",
+            "reads": 2768
+        },
+        {
+            "id": 66,
+            "translationId": 66,
+            "language": "bn",
+            "slug": "পায়ে-মেহেদী-জায়েজ",
+            "title": "পায়ে মেহেদী লাগানো কি জায়েজ?",
+            "excerpt": "Post Updated at 7 Aug, 2025 – 1:24 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/5250d5f7-6155-41e1-8a94-9136df0dd417.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-06T16:18:28+00:00",
+            "updatedAt": "2026-11-19T08:09:19+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "927a7e75a189ba79ba4eaa316e677a55e650e4667bc1fd3f80421cd2d015bcba",
+            "url": "https://muslimsday.com/bn/blog/পায়ে-মেহেদী-জায়েজ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-মেহেদী-জায়েজ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-মেহেদী-জায়েজ.html",
+            "reads": 5232
+        },
+        {
+            "id": 68,
+            "translationId": 68,
+            "language": "bn",
+            "slug": "হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ",
+            "title": "হাঁটুর উপর কাপড় উঠে গেলে অযু ভেঙে যাওয়া",
+            "excerpt": "Post Updated at 6 Aug, 2025 – 10:11 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-06T16:11:25+00:00",
+            "updatedAt": "2026-11-19T08:09:17+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "ef98b857fa0bf6640aeb9de402b8394463fb2b7eacaabded0b2b3b9395fa3ce6",
+            "url": "https://muslimsday.com/bn/blog/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ.html",
+            "reads": 30455
+        },
+        {
             "id": 81,
             "translationId": 81,
             "language": "bn",
@@ -165,7 +165,7 @@
             "url": "https://muslimsday.com/bn/blog/শবে-মেরাজ-উদযাপন",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শবে-মেরাজ-উদযাপন.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শবে-মেরাজ-উদযাপন.html",
-            "reads": 1275
+            "reads": 1276
         }
     ]
 }
