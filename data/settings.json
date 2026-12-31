@@ -1,6 +1,9 @@
 {
     "isIfaEnable": true,
     "isMahfilEnable": true,
+    "myOffersCountries": [
+        "BGD"
+    ],
     "appReviewDaysAfterOnboarding": 3,
     "appReviewRepeatBaseDays": 2,
     "appReviewRepeatMaxDays": 30,
@@ -19,7 +22,7 @@
                 "kahfAdsPlacement": "pl_132563cb959d4214"
             },
             {
-                "isEnable": true,
+                "isEnable": false,
                 "placement": "948b56f62b8d4ceaf349a5be98d0c632",
                 "divId": "home-bottom-sticky-banner",
                 "kahfAdsPlacement": "pl_4154480deada4a48"
