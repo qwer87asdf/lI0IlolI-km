@@ -41,7 +41,7 @@
             "url": "https://muslimsday.com/bn/blog/বর্ষবরণ-ও-অন্যদের-অনুসরণ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/বর্ষবরণ-ও-অন্যদের-অনুসরণ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/বর্ষবরণ-ও-অন্যদের-অনুসরণ.html",
-            "reads": 22584
+            "reads": 22593
         },
         {
             "id": 70,
@@ -72,7 +72,7 @@
             "url": "https://muslimsday.com/bn/blog/আক্বিকার-গোশত-মা-বাবা-খেত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আক্বিকার-গোশত-মা-বাবা-খেত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আক্বিকার-গোশত-মা-বাবা-খেত.html",
-            "reads": 2768
+            "reads": 2769
         },
         {
             "id": 66,
@@ -103,7 +103,7 @@
             "url": "https://muslimsday.com/bn/blog/পায়ে-মেহেদী-জায়েজ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-মেহেদী-জায়েজ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/পায়ে-মেহেদী-জায়েজ.html",
-            "reads": 5232
+            "reads": 5235
         },
         {
             "id": 68,
@@ -134,38 +134,38 @@
             "url": "https://muslimsday.com/bn/blog/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হাঁটুর-উপর-কাপড়-অযু-ভঙ্গ.html",
-            "reads": 30455
+            "reads": 30456
         },
         {
-            "id": 81,
-            "translationId": 81,
+            "id": 129,
+            "translationId": 129,
             "language": "bn",
-            "slug": "শবে-মেরাজ-উদযাপন",
-            "title": "শবে মেরাজ: এক‌টি ঐ‌তিহা‌সিক রজনী,‌ শরঈ রজনী নয়",
-            "excerpt": "Post Updated at 5 Aug, 2025 – 11:55 PM",
+            "slug": "থার্টি-ফার্স্ট-নাইট",
+            "title": "থার্টি ফার্স্ট নাইট : আয়োজন, না আগ্রাসন?",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:52 PM",
             "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/58430f57-df5c-4024-88da-221940a82ab0.jpg",
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e6febbf3-22c4-4d6b-a8b3-92026058ca4a.jpg",
                 "alt": "",
-                "width": 800,
-                "height": 533
+                "width": 1000,
+                "height": 667
             },
             "categories": [
                 {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
                     "primary": true
                 }
             ],
             "isSticky": false,
-            "publishedAt": "2025-08-05T17:55:04+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "cf5d6bb079eb49f9f8ef23567285340877a34db3c7db7dedc21eaa7cf7d8640b",
-            "url": "https://muslimsday.com/bn/blog/শবে-মেরাজ-উদযাপন",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শবে-মেরাজ-উদযাপন.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শবে-মেরাজ-উদযাপন.html",
-            "reads": 1276
+            "publishedAt": "2024-12-19T16:41:01+00:00",
+            "updatedAt": "2026-11-19T08:09:20+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "e3efd095a4353b305d5f51ddb95c5ad7b98236a5ef9cbc122bfd24594b9e5f01",
+            "url": "https://muslimsday.com/bn/blog/থার্টি-ফার্স্ট-নাইট",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/থার্টি-ফার্স্ট-নাইট.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/থার্টি-ফার্স্ট-নাইট.html",
+            "reads": 37097
         }
     ]
 }
