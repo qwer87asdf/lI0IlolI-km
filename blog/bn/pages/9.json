@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 155,
+            "translationId": 155,
+            "language": "bn",
+            "slug": "কুরবানির-পশু-দিয়ে-উপকৃত",
+            "title": "কুরবানির পশু দিয়ে উপকৃত হওয়ার বিধান",
+            "excerpt": "Post Updated at 27 May, 2024 – 7:57 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/8ce606bc-e01b-452e-803f-1f3a2d69e223.jpg",
+                "alt": "",
+                "width": 1280,
+                "height": 767
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-05-26T15:13:29+00:00",
+            "updatedAt": "2026-11-19T08:09:22+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "2a7b70591a62a349d1400f1e79f7d5b858883b10797a7ad58750319a2c5744e6",
+            "url": "https://muslimsday.com/bn/blog/কুরবানির-পশু-দিয়ে-উপকৃত",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানির-পশু-দিয়ে-উপকৃত.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানির-পশু-দিয়ে-উপকৃত.html"
+        },
+        {
             "id": 156,
             "translationId": 156,
             "language": "bn",
@@ -566,36 +596,6 @@
             "url": "https://muslimsday.com/bn/blog/নামাজের-ওয়াক্তসমূহ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-ওয়াক্তসমূহ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-ওয়াক্তসমূহ.html"
-        },
-        {
-            "id": 175,
-            "translationId": 175,
-            "language": "bn",
-            "slug": "শীতকালের-বিশেষ-আমল",
-            "title": "শীতকালের জন্য বিশেষ কিছু আমল",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/ecc4216f-0354-4633-a3ba-591cab936596.jpg",
-                "alt": "",
-                "width": 1020,
-                "height": 613
-            },
-            "categories": [
-                {
-                    "id": 26,
-                    "slug": "মাসনূন-আমল",
-                    "name": "মাসনূন আমল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-11-25T05:02:25+00:00",
-            "updatedAt": "2026-11-19T08:09:21+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "237115de06bdc5674820cbb4b04be46b3725899833d69fc90536f269d58072b6",
-            "url": "https://muslimsday.com/bn/blog/শীতকালের-বিশেষ-আমল",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শীতকালের-বিশেষ-আমল.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শীতকালের-বিশেষ-আমল.html"
         }
     ]
 }

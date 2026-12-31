@@ -1,0 +1,37 @@
+{
+    "category": "selected-article",
+    "page": 1,
+    "totalPages": 1,
+    "items": [
+        {
+            "id": 450,
+            "translationId": 450,
+            "language": "bn",
+            "slug": "koto-ta-smy",
+            "title": "জীবন থেকে হারিয়ে গেল আরও একটি বছর, আমাদের প্রাপ্তি কতটুকু?",
+            "excerpt": "বছর শেষের এই রজনীতে নিজেকে নতুন করে ফিরে দেখার আহ্বান",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/69e25740-36c3-4537-91b5-3648cfeb91a0.jpg",
+                "alt": "",
+                "width": 1671,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 106,
+                    "slug": "selected-article",
+                    "name": "Selected Article",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-31T08:41:51+00:00",
+            "updatedAt": "2026-12-31T08:42:07+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "b046e35f26abc303c04e83281635e6cf774223e6cdc2b9dda4acdeb8d712af84",
+            "url": "https://muslimsday.com/bn/blog/koto-ta-smy",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/koto-ta-smy.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/koto-ta-smy.html"
+        }
+    ]
+}

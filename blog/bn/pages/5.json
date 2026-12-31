@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 75,
+            "translationId": 75,
+            "language": "bn",
+            "slug": "দাড়ি-রাখা-ওয়াজিব",
+            "title": "দাড়ি রাখা সুন্নত নাকি ওয়াজিব?",
+            "excerpt": "Post Updated at 6 Aug, 2025 – 8:02 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/68376d80-fb48-4ef3-bb08-13753a85ea02.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 563
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-06T14:02:19+00:00",
+            "updatedAt": "2026-11-17T04:02:08+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "0c5e31fb34f56196aafa18f24161113b1c6ca5682ec5b987eb86996cd169709e",
+            "url": "https://muslimsday.com/bn/blog/দাড়ি-রাখা-ওয়াজিব",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দাড়ি-রাখা-ওয়াজিব.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দাড়ি-রাখা-ওয়াজিব.html"
+        },
+        {
             "id": 76,
             "translationId": 76,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/জায়নামাজের-দোয়া",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জায়নামাজের-দোয়া.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জায়নামাজের-দোয়া.html"
-        },
-        {
-            "id": 95,
-            "translationId": 95,
-            "language": "bn",
-            "slug": "নামাজের-নিয়ত",
-            "title": "নামাজের শুরুতে মুখে উচ্চারণ করে নির্দিষ্ট নিয়তের বাক্য পাঠ করা",
-            "excerpt": "Post Updated at 5 Aug, 2025 – 9:13 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 547
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-05T03:11:43+00:00",
-            "updatedAt": "2026-11-19T08:09:17+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "14fb2967c1f6e10f02353311f2a725125671fdb004ac6910c9cd74087a787303",
-            "url": "https://muslimsday.com/bn/blog/নামাজের-নিয়ত",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-নিয়ত.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-নিয়ত.html"
         }
     ]
 }

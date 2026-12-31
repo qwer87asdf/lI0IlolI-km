@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 322,
+            "translationId": 322,
+            "language": "en",
+            "slug": "what-is-shukr-gratitude-in-islam",
+            "title": "What Is Shukr? A Practical Guide to Gratitude in Islam",
+            "excerpt": "Ask a Muslim how they are and the answer is often \"Alhamdulillah.\" It is a lovely reflex. But what is shukr, the gratitude behind the word, and what does it ask…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/caf98e9a-9e7a-4a30-a001-467f6c9ef065.jpg",
+                "alt": "Dates, a cup and a journal on a sunlit table, a quiet moment of shukr.",
+                "width": 1200,
+                "height": 675
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-01T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:42:45+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "e25e003a43f938c20611b98017cd4807270d46f6c33bacc6efc13b3a3c716e5a",
+            "url": "https://muslimsday.com/blog/what-is-shukr-gratitude-in-islam",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shukr-gratitude-in-islam.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shukr-gratitude-in-islam.html"
+        },
+        {
             "id": 432,
             "translationId": 432,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/shab-e-miraj-shoes-throne-fabricated-saying",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-shoes-throne-fabricated-saying.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-shoes-throne-fabricated-saying.html"
-        },
-        {
-            "id": 415,
-            "translationId": 415,
-            "language": "en",
-            "slug": "washing-plate-and-drinking-water-sunnah",
-            "title": "Is Washing the Plate and Drinking the Water a Sunnah?",
-            "excerpt": "Some people finish a meal, rinse their hand in the plate and drink that water, believing it is a sunnah and a source of reward. The books of hadith and sunnah d…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/ebf9a4df-5adf-4af6-b1ee-739b1051a73f.webp",
-                "alt": "An empty plate and a glass of water on a wooden table in soft light.",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-03T04:28:00+00:00",
-            "updatedAt": "2026-12-23T05:17:05+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "8e77bf3f87f24ba01d9e3c615b0d720f532fa5458193abb9b66bec2b034a9030",
-            "url": "https://muslimsday.com/blog/washing-plate-and-drinking-water-sunnah",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/washing-plate-and-drinking-water-sunnah.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/washing-plate-and-drinking-water-sunnah.html"
         }
     ]
 }

@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 275,
+            "translationId": 275,
+            "language": "bn",
+            "slug": "যেসব-কারণে-ওযু-ভাঙে-না",
+            "title": "যে সকল কারণে ওজু ভাঙ্গে না",
+            "excerpt": "কিছু বিষয় এমন, অনেকে মনে করেন, এগুলোর কারণে ওজু ভেঙে যাবে। আসলে এতে ওজু ভাঙবে না। এমন কিছু কারণ আমরা আজকের এই পোস্টে জেনে নিব\nThe post যে সকল কারণে ওজু ভাঙ্গে না appeared first on Muslims Day Blog.",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-02-18T07:02:21+00:00",
+            "updatedAt": "2026-11-17T04:06:00+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "2b64963fa56dd3643a5ff6f4bb2122de1afe6cfbc1bb5d6fd5831395bf98d6e7",
+            "url": "https://muslimsday.com/bn/blog/যেসব-কারণে-ওযু-ভাঙে-না",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যেসব-কারণে-ওযু-ভাঙে-না.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যেসব-কারণে-ওযু-ভাঙে-না.html"
+        },
+        {
             "id": 276,
             "translationId": 276,
             "language": "bn",

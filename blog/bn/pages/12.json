@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 215,
+            "translationId": 215,
+            "language": "bn",
+            "slug": "হজের-ধারাবাহিক-আমলসমূহ-৩",
+            "title": "হজের ধারাবাহিক আমলসমূহ – ৩ (৯ জিলহজ আরাফায় অবস্থান)",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:44 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1d054c15-000e-477a-9737-e571d670790e.jpg",
+                "alt": "",
+                "width": 1280,
+                "height": 720
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-05-07T00:51:03+00:00",
+            "updatedAt": "2026-11-19T08:09:16+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "faf379a9792600b30d1b911e99c51948553fda166a089a3548bde5e16e9d6e78",
+            "url": "https://muslimsday.com/bn/blog/হজের-ধারাবাহিক-আমলসমূহ-৩",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজের-ধারাবাহিক-আমলসমূহ-৩.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজের-ধারাবাহিক-আমলসমূহ-৩.html"
+        },
+        {
             "id": 216,
             "translationId": 216,
             "language": "bn",
@@ -583,42 +613,6 @@
             "url": "https://muslimsday.com/bn/blog/ফিতরা-কত-টাকা-মাসআলা",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ফিতরা-কত-টাকা-মাসআলা.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ফিতরা-কত-টাকা-মাসআলা.html"
-        },
-        {
-            "id": 235,
-            "translationId": 235,
-            "language": "bn",
-            "slug": "ইতিকাফ-ফজিলত-মাসআলা",
-            "title": "ইতিকাফ : গুরুত্ব ফজিলত ও বিধান",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:43 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 667
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": false
-                },
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-03-20T05:10:44+00:00",
-            "updatedAt": "2026-11-19T08:09:21+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "217ab38d7d89aeef887a2774a6e943d95e42dc2deb1a3e8d29cdfc06570037f9",
-            "url": "https://muslimsday.com/bn/blog/ইতিকাফ-ফজিলত-মাসআলা",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ইতিকাফ-ফজিলত-মাসআলা.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ইতিকাফ-ফজিলত-মাসআলা.html"
         }
     ]
 }

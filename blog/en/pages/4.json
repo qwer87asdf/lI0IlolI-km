@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 415,
+            "translationId": 415,
+            "language": "en",
+            "slug": "washing-plate-and-drinking-water-sunnah",
+            "title": "Is Washing the Plate and Drinking the Water a Sunnah?",
+            "excerpt": "Some people finish a meal, rinse their hand in the plate and drink that water, believing it is a sunnah and a source of reward. The books of hadith and sunnah d…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/ebf9a4df-5adf-4af6-b1ee-739b1051a73f.webp",
+                "alt": "An empty plate and a glass of water on a wooden table in soft light.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-03T04:28:00+00:00",
+            "updatedAt": "2026-12-23T05:17:05+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "8e77bf3f87f24ba01d9e3c615b0d720f532fa5458193abb9b66bec2b034a9030",
+            "url": "https://muslimsday.com/blog/washing-plate-and-drinking-water-sunnah",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/washing-plate-and-drinking-water-sunnah.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/washing-plate-and-drinking-water-sunnah.html"
+        },
+        {
             "id": 414,
             "translationId": 414,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/ali-six-dirhams-charity-story-false",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ali-six-dirhams-charity-story-false.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ali-six-dirhams-charity-story-false.html"
-        },
-        {
-            "id": 398,
-            "translationId": 398,
-            "language": "en",
-            "slug": "abu-jahl-pit-story-baseless",
-            "title": "Abu Jahl and the Pit: A Popular Story With No Basis",
-            "excerpt": "One story is told widely by word of mouth. Abu Jahl is said to have dug a pit on the Prophet's path to harm him, and to have fallen into it himself. The Abu Jah…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/4624e756-0576-490b-b8ac-bbbc0b30b8d0.webp",
-                "alt": "A quiet sandy path at dawn with a distant mosque silhouette",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-03T03:50:00+00:00",
-            "updatedAt": "2026-12-23T05:16:40+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "c9dc2ae4cfb3a81425aa70e5c1a3064d0b1ff4790c041e623d9e8a72df3db626",
-            "url": "https://muslimsday.com/blog/abu-jahl-pit-story-baseless",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/abu-jahl-pit-story-baseless.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/abu-jahl-pit-story-baseless.html"
         }
     ]
 }

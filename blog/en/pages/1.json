@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 451,
+            "translationId": 451,
+            "language": "en",
+            "slug": "how-much-smy",
+            "title": "Another Year Has Slipped Away. What Have We Truly Gained?",
+            "excerpt": "A Call to Look Within on the Final Night of the Year",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/3d338374-f7b4-4cf4-abca-c682133d9312.jpg",
+                "alt": "",
+                "width": 1671,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 106,
+                    "slug": "selected-article",
+                    "name": "Selected Article",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-31T08:42:12+00:00",
+            "updatedAt": "2026-12-31T08:42:25+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "515ec991bd27cf75a409932cd712430d388022bf6c9274ec2adc5ab9a3cdfe0f",
+            "url": "https://muslimsday.com/blog/how-much-smy",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/how-much-smy.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/how-much-smy.html"
+        },
+        {
             "id": 330,
             "translationId": 330,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/what-is-taraweeh",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-taraweeh.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-taraweeh.html"
-        },
-        {
-            "id": 353,
-            "translationId": 353,
-            "language": "en",
-            "slug": "quran-reading-plan-for-ramadan",
-            "title": "A Quran Reading Plan for Ramadan: Finish in 30 Days or Read at Your Own Pace",
-            "excerpt": "If you want a Quran reading plan for Ramadan, the maths is kinder than most people expect. The Quran is divided into 30 juz, so reading about one juz a day brin…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/bc780713-4a7c-4d43-9378-a6ea1f594f6c.webp",
-                "alt": "Open mushaf on a wooden rehal beside a lantern and a bowl of dates",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 70,
-                    "slug": "ramadan",
-                    "name": "Ramadan",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-15T03:00:00+00:00",
-            "updatedAt": "2026-12-23T12:12:09+00:00",
-            "readingTimeMinutes": 7,
-            "contentHash": "6c05c82f07ea1cc6b480811adc3f5a30c2866dad4cc34ac5b3ae8d1483eb525b",
-            "url": "https://muslimsday.com/blog/quran-reading-plan-for-ramadan",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/quran-reading-plan-for-ramadan.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/quran-reading-plan-for-ramadan.html"
         }
     ]
 }

@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 255,
+            "translationId": 255,
+            "language": "bn",
+            "slug": "সোম-বৃহস্পতিবার-রোজা",
+            "title": "সোম ও বৃহস্পতিবার সিয়াম পালনের গুরুত্ব",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:41 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/c8fb60ff-40d9-4b25-a242-f5d9d6a6eea0.jpg",
+                "alt": "",
+                "width": 1200,
+                "height": 800
+            },
+            "categories": [
+                {
+                    "id": 26,
+                    "slug": "মাসনূন-আমল",
+                    "name": "মাসনূন আমল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-03-06T00:30:57+00:00",
+            "updatedAt": "2026-11-19T08:09:14+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "f5c34ec37b301149f880493fefa0e8207344eb28064f70427183f02d5e032f9f",
+            "url": "https://muslimsday.com/bn/blog/সোম-বৃহস্পতিবার-রোজা",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সোম-বৃহস্পতিবার-রোজা.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সোম-বৃহস্পতিবার-রোজা.html"
+        },
+        {
             "id": 256,
             "translationId": 256,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/ওযু-করার-ধারাবাহিক-পদ্ধত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওযু-করার-ধারাবাহিক-পদ্ধত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওযু-করার-ধারাবাহিক-পদ্ধত.html"
-        },
-        {
-            "id": 275,
-            "translationId": 275,
-            "language": "bn",
-            "slug": "যেসব-কারণে-ওযু-ভাঙে-না",
-            "title": "যে সকল কারণে ওজু ভাঙ্গে না",
-            "excerpt": "কিছু বিষয় এমন, অনেকে মনে করেন, এগুলোর কারণে ওজু ভেঙে যাবে। আসলে এতে ওজু ভাঙবে না। এমন কিছু কারণ আমরা আজকের এই পোস্টে জেনে নিব\nThe post যে সকল কারণে ওজু ভাঙ্গে না appeared first on Muslims Day Blog.",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
-                "alt": "",
-                "width": 640,
-                "height": 427
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-02-18T07:02:21+00:00",
-            "updatedAt": "2026-11-17T04:06:00+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "2b64963fa56dd3643a5ff6f4bb2122de1afe6cfbc1bb5d6fd5831395bf98d6e7",
-            "url": "https://muslimsday.com/bn/blog/যেসব-কারণে-ওযু-ভাঙে-না",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যেসব-কারণে-ওযু-ভাঙে-না.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যেসব-কারণে-ওযু-ভাঙে-না.html"
         }
     ]
 }

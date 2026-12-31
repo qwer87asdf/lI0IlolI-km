@@ -3,6 +3,42 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 235,
+            "translationId": 235,
+            "language": "bn",
+            "slug": "ইতিকাফ-ফজিলত-মাসআলা",
+            "title": "ইতিকাফ : গুরুত্ব ফজিলত ও বিধান",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:43 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": false
+                },
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-03-20T05:10:44+00:00",
+            "updatedAt": "2026-11-19T08:09:21+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "217ab38d7d89aeef887a2774a6e943d95e42dc2deb1a3e8d29cdfc06570037f9",
+            "url": "https://muslimsday.com/bn/blog/ইতিকাফ-ফজিলত-মাসআলা",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ইতিকাফ-ফজিলত-মাসআলা.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ইতিকাফ-ফজিলত-মাসআলা.html"
+        },
+        {
             "id": 236,
             "translationId": 236,
             "language": "bn",
@@ -577,36 +613,6 @@
             "url": "https://muslimsday.com/bn/blog/রোজার-নিয়ত",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজার-নিয়ত.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজার-নিয়ত.html"
-        },
-        {
-            "id": 255,
-            "translationId": 255,
-            "language": "bn",
-            "slug": "সোম-বৃহস্পতিবার-রোজা",
-            "title": "সোম ও বৃহস্পতিবার সিয়াম পালনের গুরুত্ব",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:41 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/c8fb60ff-40d9-4b25-a242-f5d9d6a6eea0.jpg",
-                "alt": "",
-                "width": 1200,
-                "height": 800
-            },
-            "categories": [
-                {
-                    "id": 26,
-                    "slug": "মাসনূন-আমল",
-                    "name": "মাসনূন আমল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-03-06T00:30:57+00:00",
-            "updatedAt": "2026-11-19T08:09:14+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "f5c34ec37b301149f880493fefa0e8207344eb28064f70427183f02d5e032f9f",
-            "url": "https://muslimsday.com/bn/blog/সোম-বৃহস্পতিবার-রোজা",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সোম-বৃহস্পতিবার-রোজা.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/সোম-বৃহস্পতিবার-রোজা.html"
         }
     ]
 }

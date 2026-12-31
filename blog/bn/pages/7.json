@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 115,
+            "translationId": 115,
+            "language": "bn",
+            "slug": "অসুস্থ-ব্যক্তি-কীভাবে-না",
+            "title": "অসুস্থ ব্যক্তি কীভাবে নামায আদায় করবে",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:52 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 547
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-01-30T05:27:04+00:00",
+            "updatedAt": "2026-11-19T08:09:15+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "6a94cc577c47b78492b89e4586573ec1429e8cc0705d7ec249280d0b62860d6d",
+            "url": "https://muslimsday.com/bn/blog/অসুস্থ-ব্যক্তি-কীভাবে-না",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/অসুস্থ-ব্যক্তি-কীভাবে-না.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/অসুস্থ-ব্যক্তি-কীভাবে-না.html"
+        },
+        {
             "id": 116,
             "translationId": 116,
             "language": "bn",
@@ -583,36 +613,6 @@
             "url": "https://muslimsday.com/bn/blog/কুরআনের-ভাষায়-সফল-মুমিন",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরআনের-ভাষায়-সফল-মুমিন.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরআনের-ভাষায়-সফল-মুমিন.html"
-        },
-        {
-            "id": 135,
-            "translationId": 135,
-            "language": "bn",
-            "slug": "মন্দ-কাজে-প্রতিযোগিতা-না",
-            "title": "মন্দ কাজে প্রতিযোগিতা নয়",
-            "excerpt": "Post Updated at 11 Dec, 2024 – 3:41 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/7608c2b2-adb3-4f5e-96c7-48120771cc02.jpg",
-                "alt": "",
-                "width": 876,
-                "height": 584
-            },
-            "categories": [
-                {
-                    "id": 49,
-                    "slug": "কুরআনের-শিক্ষা",
-                    "name": "কুরআনের শিক্ষা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-09-23T09:16:30+00:00",
-            "updatedAt": "2026-11-19T08:09:19+00:00",
-            "readingTimeMinutes": 7,
-            "contentHash": "b5158156789978a837b548d7a9a43e2a2ecd2f9ecc1105bebe1c6f32409fa119",
-            "url": "https://muslimsday.com/bn/blog/মন্দ-কাজে-প্রতিযোগিতা-না",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মন্দ-কাজে-প্রতিযোগিতা-না.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মন্দ-কাজে-প্রতিযোগিতা-না.html"
         }
     ]
 }

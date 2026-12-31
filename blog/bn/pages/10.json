@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 175,
+            "translationId": 175,
+            "language": "bn",
+            "slug": "শীতকালের-বিশেষ-আমল",
+            "title": "শীতকালের জন্য বিশেষ কিছু আমল",
+            "excerpt": "Post Updated at 27 Feb, 2026 – 10:58 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/ecc4216f-0354-4633-a3ba-591cab936596.jpg",
+                "alt": "",
+                "width": 1020,
+                "height": 613
+            },
+            "categories": [
+                {
+                    "id": 26,
+                    "slug": "মাসনূন-আমল",
+                    "name": "মাসনূন আমল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-11-25T05:02:25+00:00",
+            "updatedAt": "2026-11-19T08:09:21+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "237115de06bdc5674820cbb4b04be46b3725899833d69fc90536f269d58072b6",
+            "url": "https://muslimsday.com/bn/blog/শীতকালের-বিশেষ-আমল",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শীতকালের-বিশেষ-আমল.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শীতকালের-বিশেষ-আমল.html"
+        },
+        {
             "id": 176,
             "translationId": 176,
             "language": "bn",
@@ -577,36 +607,6 @@
             "url": "https://muslimsday.com/bn/blog/ইসলামে-বৃক্ষরোপন",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ইসলামে-বৃক্ষরোপন.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ইসলামে-বৃক্ষরোপন.html"
-        },
-        {
-            "id": 195,
-            "translationId": 195,
-            "language": "bn",
-            "slug": "আশুরার-রোজার-ফজিলত",
-            "title": "আশুরার রোজার ফজিলত",
-            "excerpt": "Post Updated at 6 Jul, 2026 – 12:47 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/c8fb60ff-40d9-4b25-a242-f5d9d6a6eea0.jpg",
-                "alt": "",
-                "width": 1200,
-                "height": 800
-            },
-            "categories": [
-                {
-                    "id": 26,
-                    "slug": "মাসনূন-আমল",
-                    "name": "মাসনূন আমল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-07-13T16:35:37+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 5,
-            "contentHash": "54dff2e4e16571843fc7b1defaf6ee479b89fa16811b1509cc0fb760c1c6a971",
-            "url": "https://muslimsday.com/bn/blog/আশুরার-রোজার-ফজিলত",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আশুরার-রোজার-ফজিলত.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আশুরার-রোজার-ফজিলত.html"
         }
     ]
 }

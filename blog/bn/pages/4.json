@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 55,
+            "translationId": 55,
+            "language": "bn",
+            "slug": "ধূমপান-করার-বিধান",
+            "title": "ধূমপান করার বিধান",
+            "excerpt": "Post Updated at 8 Aug, 2025 – 8:17 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/20d0641f-99f1-42d7-9336-23c6e3f14990.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 667
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-08T14:17:53+00:00",
+            "updatedAt": "2026-11-19T08:09:20+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "4fb34a00e3e88c1cf506b3665aa80d347c0174444dd6bb02575ae8720ebf737c",
+            "url": "https://muslimsday.com/bn/blog/ধূমপান-করার-বিধান",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ধূমপান-করার-বিধান.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ধূমপান-করার-বিধান.html"
+        },
+        {
             "id": 56,
             "translationId": 56,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/শুভ-দিন-দেখে-বিয়ের-দিন-ঠি",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শুভ-দিন-দেখে-বিয়ের-দিন-ঠি.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শুভ-দিন-দেখে-বিয়ের-দিন-ঠি.html"
-        },
-        {
-            "id": 75,
-            "translationId": 75,
-            "language": "bn",
-            "slug": "দাড়ি-রাখা-ওয়াজিব",
-            "title": "দাড়ি রাখা সুন্নত নাকি ওয়াজিব?",
-            "excerpt": "Post Updated at 6 Aug, 2025 – 8:02 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/68376d80-fb48-4ef3-bb08-13753a85ea02.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 563
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-06T14:02:19+00:00",
-            "updatedAt": "2026-11-17T04:02:08+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "0c5e31fb34f56196aafa18f24161113b1c6ca5682ec5b987eb86996cd169709e",
-            "url": "https://muslimsday.com/bn/blog/দাড়ি-রাখা-ওয়াজিব",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দাড়ি-রাখা-ওয়াজিব.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/দাড়ি-রাখা-ওয়াজিব.html"
         }
     ]
 }

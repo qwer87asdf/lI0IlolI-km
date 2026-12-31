@@ -226,5 +226,17 @@
         "totalPages": 1,
         "url": "https://muslimsday.com/ar/blog/category/common-misconceptions",
         "pagesUrlPattern": "https://data.muslimsday.com/appdata/blog/ar/categories/common-misconceptions/pages/{page}.json"
+    },
+    {
+        "id": 106,
+        "slug": "selected-article",
+        "name": "Selected Article",
+        "description": null,
+        "parent": null,
+        "count": 0,
+        "totalPosts": 0,
+        "totalPages": 1,
+        "url": "https://muslimsday.com/ar/blog/category/selected-article",
+        "pagesUrlPattern": "https://data.muslimsday.com/appdata/blog/ar/categories/selected-article/pages/{page}.json"
     }
 ]

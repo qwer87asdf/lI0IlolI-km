@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 398,
+            "translationId": 398,
+            "language": "en",
+            "slug": "abu-jahl-pit-story-baseless",
+            "title": "Abu Jahl and the Pit: A Popular Story With No Basis",
+            "excerpt": "One story is told widely by word of mouth. Abu Jahl is said to have dug a pit on the Prophet's path to harm him, and to have fallen into it himself. The Abu Jah…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/4624e756-0576-490b-b8ac-bbbc0b30b8d0.webp",
+                "alt": "A quiet sandy path at dawn with a distant mosque silhouette",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-10-03T03:50:00+00:00",
+            "updatedAt": "2026-12-23T05:16:40+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "c9dc2ae4cfb3a81425aa70e5c1a3064d0b1ff4790c041e623d9e8a72df3db626",
+            "url": "https://muslimsday.com/blog/abu-jahl-pit-story-baseless",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/abu-jahl-pit-story-baseless.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/abu-jahl-pit-story-baseless.html"
+        },
+        {
             "id": 397,
             "translationId": 397,
             "language": "en",

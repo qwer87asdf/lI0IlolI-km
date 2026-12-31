@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 195,
+            "translationId": 195,
+            "language": "bn",
+            "slug": "আশুরার-রোজার-ফজিলত",
+            "title": "আশুরার রোজার ফজিলত",
+            "excerpt": "Post Updated at 6 Jul, 2026 – 12:47 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/c8fb60ff-40d9-4b25-a242-f5d9d6a6eea0.jpg",
+                "alt": "",
+                "width": 1200,
+                "height": 800
+            },
+            "categories": [
+                {
+                    "id": 26,
+                    "slug": "মাসনূন-আমল",
+                    "name": "মাসনূন আমল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-07-13T16:35:37+00:00",
+            "updatedAt": "2026-11-19T08:09:18+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "54dff2e4e16571843fc7b1defaf6ee479b89fa16811b1509cc0fb760c1c6a971",
+            "url": "https://muslimsday.com/bn/blog/আশুরার-রোজার-ফজিলত",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আশুরার-রোজার-ফজিলত.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/আশুরার-রোজার-ফজিলত.html"
+        },
+        {
             "id": 196,
             "translationId": 196,
             "language": "bn",
@@ -589,36 +619,6 @@
             "url": "https://muslimsday.com/bn/blog/হজের-ধারাবাহিক-আমল-৪",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজের-ধারাবাহিক-আমল-৪.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজের-ধারাবাহিক-আমল-৪.html"
-        },
-        {
-            "id": 215,
-            "translationId": 215,
-            "language": "bn",
-            "slug": "হজের-ধারাবাহিক-আমলসমূহ-৩",
-            "title": "হজের ধারাবাহিক আমলসমূহ – ৩ (৯ জিলহজ আরাফায় অবস্থান)",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:44 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/1d054c15-000e-477a-9737-e571d670790e.jpg",
-                "alt": "",
-                "width": 1280,
-                "height": 720
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-05-07T00:51:03+00:00",
-            "updatedAt": "2026-11-19T08:09:16+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "faf379a9792600b30d1b911e99c51948553fda166a089a3548bde5e16e9d6e78",
-            "url": "https://muslimsday.com/bn/blog/হজের-ধারাবাহিক-আমলসমূহ-৩",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজের-ধারাবাহিক-আমলসমূহ-৩.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/হজের-ধারাবাহিক-আমলসমূহ-৩.html"
         }
     ]
 }

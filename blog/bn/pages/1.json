@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 450,
+            "translationId": 450,
+            "language": "bn",
+            "slug": "koto-ta-smy",
+            "title": "জীবন থেকে হারিয়ে গেল আরও একটি বছর, আমাদের প্রাপ্তি কতটুকু?",
+            "excerpt": "বছর শেষের এই রজনীতে নিজেকে নতুন করে ফিরে দেখার আহ্বান",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/69e25740-36c3-4537-91b5-3648cfeb91a0.jpg",
+                "alt": "",
+                "width": 1671,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 106,
+                    "slug": "selected-article",
+                    "name": "Selected Article",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-31T08:41:51+00:00",
+            "updatedAt": "2026-12-31T08:42:07+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "b046e35f26abc303c04e83281635e6cf774223e6cdc2b9dda4acdeb8d712af84",
+            "url": "https://muslimsday.com/bn/blog/koto-ta-smy",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/koto-ta-smy.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/koto-ta-smy.html"
+        },
+        {
             "id": 382,
             "translationId": 382,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/story-of-ansar-sahabi-4",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-4.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-4.html"
-        },
-        {
-            "id": 15,
-            "translationId": 15,
-            "language": "bn",
-            "slug": "story-of-ansar-sahabi-3",
-            "title": "আকাবার সেই নিশীথ শপথ: আঁধারের বুক চিরে আলোর আহ্বান—আনসার সিরিজ-০৩",
-            "excerpt": "ইয়াসরিব থেকে মদীনা: আকাবার প্রথম বায়াত, আনসারদের আত্মত্যাগ এবং মুসআব ইবনে উমাইর (রা.)-এর হাত ধরে মদিনায় ইসলামের প্রথম বিজয়ের মহাকাব্য।",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b6dabc9e-8792-40b5-b755-d9a4e676f1b1.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 533
-            },
-            "categories": [
-                {
-                    "id": 6,
-                    "slug": "ইসলামের-ইতিহাস",
-                    "name": "ইসলামের ইতিহাস",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-05-17T09:14:30+00:00",
-            "updatedAt": "2026-11-19T08:09:17+00:00",
-            "readingTimeMinutes": 6,
-            "contentHash": "bbf7e2d87ebb75055769c699604132a14094489ee8f3520a5cfe7da40044c9f4",
-            "url": "https://muslimsday.com/bn/blog/story-of-ansar-sahabi-3",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-3.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-3.html"
         }
     ]
 }

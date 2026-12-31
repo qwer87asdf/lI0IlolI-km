@@ -1,0 +1,37 @@
+{
+    "category": "selected-article",
+    "page": 1,
+    "totalPages": 1,
+    "items": [
+        {
+            "id": 451,
+            "translationId": 451,
+            "language": "en",
+            "slug": "how-much-smy",
+            "title": "Another Year Has Slipped Away. What Have We Truly Gained?",
+            "excerpt": "A Call to Look Within on the Final Night of the Year",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/3d338374-f7b4-4cf4-abca-c682133d9312.jpg",
+                "alt": "",
+                "width": 1671,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 106,
+                    "slug": "selected-article",
+                    "name": "Selected Article",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-31T08:42:12+00:00",
+            "updatedAt": "2026-12-31T08:42:25+00:00",
+            "readingTimeMinutes": 5,
+            "contentHash": "515ec991bd27cf75a409932cd712430d388022bf6c9274ec2adc5ab9a3cdfe0f",
+            "url": "https://muslimsday.com/blog/how-much-smy",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/how-much-smy.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/how-much-smy.html"
+        }
+    ]
+}

@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 95,
+            "translationId": 95,
+            "language": "bn",
+            "slug": "নামাজের-নিয়ত",
+            "title": "নামাজের শুরুতে মুখে উচ্চারণ করে নির্দিষ্ট নিয়তের বাক্য পাঠ করা",
+            "excerpt": "Post Updated at 5 Aug, 2025 – 9:13 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 547
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-05T03:11:43+00:00",
+            "updatedAt": "2026-11-19T08:09:17+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "14fb2967c1f6e10f02353311f2a725125671fdb004ac6910c9cd74087a787303",
+            "url": "https://muslimsday.com/bn/blog/নামাজের-নিয়ত",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-নিয়ত.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-নিয়ত.html"
+        },
+        {
             "id": 96,
             "translationId": 96,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/চেয়ারে-বসে-নামায-বিধান",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/চেয়ারে-বসে-নামায-বিধান.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/চেয়ারে-বসে-নামায-বিধান.html"
-        },
-        {
-            "id": 115,
-            "translationId": 115,
-            "language": "bn",
-            "slug": "অসুস্থ-ব্যক্তি-কীভাবে-না",
-            "title": "অসুস্থ ব্যক্তি কীভাবে নামায আদায় করবে",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:52 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 547
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-01-30T05:27:04+00:00",
-            "updatedAt": "2026-11-19T08:09:15+00:00",
-            "readingTimeMinutes": 7,
-            "contentHash": "6a94cc577c47b78492b89e4586573ec1429e8cc0705d7ec249280d0b62860d6d",
-            "url": "https://muslimsday.com/bn/blog/অসুস্থ-ব্যক্তি-কীভাবে-না",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/অসুস্থ-ব্যক্তি-কীভাবে-না.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/অসুস্থ-ব্যক্তি-কীভাবে-না.html"
         }
     ]
 }
