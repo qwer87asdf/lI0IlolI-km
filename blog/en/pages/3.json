@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 432,
+            "translationId": 432,
+            "language": "en",
+            "slug": "jaynamaz-dua-before-salah",
+            "title": "The Jaynamaz Dua Before Salah: Is It Part of the Sunnah?",
+            "excerpt": "Many people recite a dua before starting prayer, beginning \"Inni wajjahtu, wajhiya lilladhi...\". It is commonly called the jaynamaz dua, the dua of the prayer m…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/9559cd39-7dda-4911-99bc-a36309581ba3.webp",
+                "alt": "Folded prayer mat on the floor in soft window light",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-01T01:11:00+00:00",
+            "updatedAt": "2026-12-23T12:22:34+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "a84e746fdc3de4f0364c2df47aadf3c1df1f0b2b423aa72d5928cc14f9e5ca96",
+            "url": "https://muslimsday.com/blog/jaynamaz-dua-before-salah",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/jaynamaz-dua-before-salah.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/jaynamaz-dua-before-salah.html"
+        },
+        {
             "id": 321,
             "translationId": 321,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/washing-plate-and-drinking-water-sunnah",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/washing-plate-and-drinking-water-sunnah.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/washing-plate-and-drinking-water-sunnah.html"
-        },
-        {
-            "id": 414,
-            "translationId": 414,
-            "language": "en",
-            "slug": "reciting-kalima-aloud-carrying-bier",
-            "title": "Reciting the Kalima Aloud While Carrying the Bier",
-            "excerpt": "In most areas, people recite the kalima aloud while carrying the bier of a deceased person. This is a mistaken practice. The Prophet, peace be upon him, and his…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/70b95139-5717-4a83-ae38-e8b0e1fbf360.webp",
-                "alt": "Quiet graveyard path with plain headstones under a lone tree at sunset",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-01T02:48:00+00:00",
-            "updatedAt": "2026-12-23T05:17:03+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "deb5c6a42b26ba17e0b781e9898eac6ac13e54d0fa81dbc22e2f2dcc80af0900",
-            "url": "https://muslimsday.com/blog/reciting-kalima-aloud-carrying-bier",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/reciting-kalima-aloud-carrying-bier.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/reciting-kalima-aloud-carrying-bier.html"
         }
     ]
 }

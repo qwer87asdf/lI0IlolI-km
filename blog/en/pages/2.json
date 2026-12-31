@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 350,
+            "translationId": 350,
+            "language": "en",
+            "slug": "why-ramadan-start-dates-differ",
+            "title": "Ramadan Moon Sighting: Why Start Dates Differ Between Countries and Communities",
+            "excerpt": "Every year, someone asks the same question: why did my neighbour start Ramadan a day before me, or why does the country I live in begin on a different day from…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/220755f1-5960-4dc5-a22b-28a37ba3f86a.webp",
+                "alt": "Thin crescent moon over a quiet horizon at twilight",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-14T03:00:00+00:00",
+            "updatedAt": "2026-12-23T12:12:05+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "06a72a2573c0c6d4253fdac55d55851e96728e065f3ee27cf6ca74850a38b47c",
+            "url": "https://muslimsday.com/blog/why-ramadan-start-dates-differ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/why-ramadan-start-dates-differ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/why-ramadan-start-dates-differ.html"
+        },
+        {
             "id": 440,
             "translationId": 440,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/what-is-shukr-gratitude-in-islam",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shukr-gratitude-in-islam.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-shukr-gratitude-in-islam.html"
-        },
-        {
-            "id": 432,
-            "translationId": 432,
-            "language": "en",
-            "slug": "jaynamaz-dua-before-salah",
-            "title": "The Jaynamaz Dua Before Salah: Is It Part of the Sunnah?",
-            "excerpt": "Many people recite a dua before starting prayer, beginning \"Inni wajjahtu, wajhiya lilladhi...\". It is commonly called the jaynamaz dua, the dua of the prayer m…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/9559cd39-7dda-4911-99bc-a36309581ba3.webp",
-                "alt": "Folded prayer mat on the floor in soft window light",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-01T01:11:00+00:00",
-            "updatedAt": "2026-12-23T12:22:34+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "a84e746fdc3de4f0364c2df47aadf3c1df1f0b2b423aa72d5928cc14f9e5ca96",
-            "url": "https://muslimsday.com/blog/jaynamaz-dua-before-salah",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/jaynamaz-dua-before-salah.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/jaynamaz-dua-before-salah.html"
         }
     ]
 }

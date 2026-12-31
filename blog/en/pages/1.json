@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 330,
+            "translationId": 330,
+            "language": "en",
+            "slug": "what-is-sunnah-in-islam",
+            "title": "What Is Sunnah in Islam? Meaning, Types and Everyday Examples",
+            "excerpt": "Someone says, \"It's sunnah to eat with your right hand,\" and someone else says, \"That prayer is only sunnah, so skipping it is fine.\" Same word, two very differ…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/207cdf0f-b7c9-4f05-9cf8-a27695321934.jpg",
+                "alt": "Prayer mat, notebook and cup of tea on a table, a calm start to practising daily sunnah.",
+                "width": 1200,
+                "height": 675
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-31T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:42:54+00:00",
+            "readingTimeMinutes": 9,
+            "contentHash": "4cefa88665f2c99d5c43864d402d8d6e05828ab11e6493e301c6dd670be927f6",
+            "url": "https://muslimsday.com/blog/what-is-sunnah-in-islam",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-sunnah-in-islam.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-sunnah-in-islam.html"
+        },
+        {
             "id": 327,
             "translationId": 327,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/quran-reading-plan-for-ramadan",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/quran-reading-plan-for-ramadan.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/quran-reading-plan-for-ramadan.html"
-        },
-        {
-            "id": 350,
-            "translationId": 350,
-            "language": "en",
-            "slug": "why-ramadan-start-dates-differ",
-            "title": "Ramadan Moon Sighting: Why Start Dates Differ Between Countries and Communities",
-            "excerpt": "Every year, someone asks the same question: why did my neighbour start Ramadan a day before me, or why does the country I live in begin on a different day from…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/220755f1-5960-4dc5-a22b-28a37ba3f86a.webp",
-                "alt": "Thin crescent moon over a quiet horizon at twilight",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 70,
-                    "slug": "ramadan",
-                    "name": "Ramadan",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-14T03:00:00+00:00",
-            "updatedAt": "2026-12-23T12:12:05+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "06a72a2573c0c6d4253fdac55d55851e96728e065f3ee27cf6ca74850a38b47c",
-            "url": "https://muslimsday.com/blog/why-ramadan-start-dates-differ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/why-ramadan-start-dates-differ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/why-ramadan-start-dates-differ.html"
         }
     ]
 }

@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 330,
+            "translationId": 330,
+            "language": "en",
+            "slug": "what-is-sunnah-in-islam",
+            "title": "What Is Sunnah in Islam? Meaning, Types and Everyday Examples",
+            "excerpt": "Someone says, \"It's sunnah to eat with your right hand,\" and someone else says, \"That prayer is only sunnah, so skipping it is fine.\" Same word, two very differ…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/207cdf0f-b7c9-4f05-9cf8-a27695321934.jpg",
+                "alt": "Prayer mat, notebook and cup of tea on a table, a calm start to practising daily sunnah.",
+                "width": 1200,
+                "height": 675
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-31T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:42:54+00:00",
+            "readingTimeMinutes": 9,
+            "contentHash": "4cefa88665f2c99d5c43864d402d8d6e05828ab11e6493e301c6dd670be927f6",
+            "url": "https://muslimsday.com/blog/what-is-sunnah-in-islam",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-sunnah-in-islam.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-sunnah-in-islam.html"
+        },
+        {
             "id": 327,
             "translationId": 327,
             "language": "en",
