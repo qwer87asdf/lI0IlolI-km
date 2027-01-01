@@ -4,6 +4,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 383,
+            "translationId": 383,
+            "language": "bn",
+            "slug": "sehri-sahri-shobdoartho",
+            "title": "সেহরি ও সাহরি: দুটি বানান, একটি খাবার",
+            "excerpt": "রমজান এলে কেউ লেখেন সেহরি, কেউ লেখেন সাহরি। দুটি বানানই বাংলা ভাষায় চলছে, আর দুটিই একই জিনিস বোঝায়: রোজার জন্য শেষ রাতে, ভোরের আগে যে খাবার খাওয়া হয়। বাংলাদ…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/55b3abee-7a91-4f86-a48f-b4fc21bd1544.webp",
+                "alt": "পুরোনো পাণ্ডুলিপির ধাঁচের পাতায় খেজুর, সেহরি ও সাহরি শব্দের আলোচনা",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2027-01-01T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:36:59+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "d57d76c4dcc538d5ec0f51fbd6022833f43d20498ad1fde36a33400895ae6ad8",
+            "url": "https://muslimsday.com/bn/blog/sehri-sahri-shobdoartho",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/sehri-sahri-shobdoartho.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/sehri-sahri-shobdoartho.html"
+        },
+        {
             "id": 382,
             "translationId": 382,
             "language": "bn",
@@ -572,36 +602,6 @@
             "url": "https://muslimsday.com/bn/blog/ঋণ-ফেরত-দেয়ার-ঘটনা",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঋণ-ফেরত-দেয়ার-ঘটনা.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ঋণ-ফেরত-দেয়ার-ঘটনা.html"
-        },
-        {
-            "id": 53,
-            "translationId": 53,
-            "language": "bn",
-            "slug": "শ্রেষ্ঠ-একটি-দুআ",
-            "title": "অন্যতম শ্রেষ্ঠ একটি দুআ ও তার ফজিলত",
-            "excerpt": "Post Updated at 11 Aug, 2025 – 8:40 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/0944d601-64d2-4e02-b242-b4bda822c4da.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 479
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-08T16:02:21+00:00",
-            "updatedAt": "2026-11-19T08:09:20+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "ec710eb1f6c50aab9cc5f315a7c79383ce7c0e93cfdfc01afd05c32679cc76ff",
-            "url": "https://muslimsday.com/bn/blog/শ্রেষ্ঠ-একটি-দুআ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শ্রেষ্ঠ-একটি-দুআ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শ্রেষ্ঠ-একটি-দুআ.html"
         }
     ]
 }

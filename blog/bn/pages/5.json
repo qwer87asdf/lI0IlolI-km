@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 74,
+            "translationId": 74,
+            "language": "bn",
+            "slug": "শুভ-দিন-দেখে-বিয়ের-দিন-ঠি",
+            "title": "শুভ দিন দেখে বিয়ের দিন ঠিক করা",
+            "excerpt": "Post Updated at 6 Aug, 2025 – 8:14 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/15c680d7-f899-4e9a-a72a-aa14ed8e3cb5.jpg",
+                "alt": "",
+                "width": 1200,
+                "height": 800
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-06T14:14:22+00:00",
+            "updatedAt": "2026-11-19T08:09:21+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "05ea58342e80b96e01da4cfe31865599da5e4937a9b9b0783b3187b58a0d13a5",
+            "url": "https://muslimsday.com/bn/blog/শুভ-দিন-দেখে-বিয়ের-দিন-ঠি",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শুভ-দিন-দেখে-বিয়ের-দিন-ঠি.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শুভ-দিন-দেখে-বিয়ের-দিন-ঠি.html"
+        },
+        {
             "id": 75,
             "translationId": 75,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/নামাজ-মুমিনের-মেরাজ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজ-মুমিনের-মেরাজ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজ-মুমিনের-মেরাজ.html"
-        },
-        {
-            "id": 94,
-            "translationId": 94,
-            "language": "bn",
-            "slug": "জায়নামাজের-দোয়া",
-            "title": "সালাত শুরুর আগে জায়নামাজের দুআ পড়া",
-            "excerpt": "Post Updated at 5 Aug, 2025 – 9:18 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 547
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-08-05T03:18:32+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 1,
-            "contentHash": "b06dd3a374d6964c2e37373d0ee55058e2b52c95891fa7c6820ffc4deb8efd5b",
-            "url": "https://muslimsday.com/bn/blog/জায়নামাজের-দোয়া",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জায়নামাজের-দোয়া.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জায়নামাজের-দোয়া.html"
         }
     ]
 }

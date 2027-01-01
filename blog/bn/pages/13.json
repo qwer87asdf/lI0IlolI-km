@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 234,
+            "translationId": 234,
+            "language": "bn",
+            "slug": "ফিতরা-কত-টাকা-মাসআলা",
+            "title": "২০২৬ সালের ফিতরার পরিমাণ ও মাসআলা",
+            "excerpt": "Post Updated at 24 Mar, 2026 – 6:57 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e7bbe678-99ad-40c8-90b0-b6f184418d7a.jpg",
+                "alt": "",
+                "width": 1500,
+                "height": 1000
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-04-05T03:26:00+00:00",
+            "updatedAt": "2026-11-19T08:09:19+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "1f9cf07eef3d17bd48e407c45215abcacbb940e86ff8a87c93590f34862634ac",
+            "url": "https://muslimsday.com/bn/blog/ফিতরা-কত-টাকা-মাসআলা",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ফিতরা-কত-টাকা-মাসআলা.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ফিতরা-কত-টাকা-মাসআলা.html"
+        },
+        {
             "id": 235,
             "translationId": 235,
             "language": "bn",
@@ -583,36 +613,6 @@
             "url": "https://muslimsday.com/bn/blog/ফজরের-আজান-পর্যন্ত-সাহরি",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ফজরের-আজান-পর্যন্ত-সাহরি.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ফজরের-আজান-পর্যন্ত-সাহরি.html"
-        },
-        {
-            "id": 254,
-            "translationId": 254,
-            "language": "bn",
-            "slug": "রোজার-নিয়ত",
-            "title": "মুখে উচ্চারণ করে রোজার নিয়তকে জরুরি মনে করা",
-            "excerpt": "Post Updated at 27 Feb, 2026 – 10:41 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/bf4e13b7-3426-4642-b488-0c80a5046b85.jpg",
-                "alt": "",
-                "width": 1200,
-                "height": 805
-            },
-            "categories": [
-                {
-                    "id": 13,
-                    "slug": "প্রচলিত-ভুল",
-                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-03-06T00:42:45+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "89665c84c35eafbb0343f39e324e1dff156eb473ffe059c4f1d0df18e19afec7",
-            "url": "https://muslimsday.com/bn/blog/রোজার-নিয়ত",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজার-নিয়ত.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রোজার-নিয়ত.html"
         }
     ]
 }

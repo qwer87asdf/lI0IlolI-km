@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 274,
+            "translationId": 274,
+            "language": "bn",
+            "slug": "ওযু-করার-ধারাবাহিক-পদ্ধত",
+            "title": "সুন্নত মোতাবেক ওজু করার ধারাবাহিক পদ্ধতি",
+            "excerpt": "ওযুর ধারাবাহিকতা রক্ষা করা সুন্নাহ। বিভিন্ন হাদীস ও সাহাবীগণের আমল থেকে আমরা ওযুর ধারাবাহিকতা জানতে পারি। এখানে ওযুর ধারাবাহিকতা তুলে ধরা হলো\nThe post সুন্নত মোতাবেক ওজু করার ধারাবাহিক পদ্ধতি appeared first on Muslims Day Blog.",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/39bb5d2a-bf6d-4a57-b48e-1cce9ef5f6e9.jpg",
+                "alt": "",
+                "width": 640,
+                "height": 427
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2023-02-18T07:09:01+00:00",
+            "updatedAt": "2026-11-17T04:06:00+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "b9d0535dfe404206a6ff3b5ee2030b9e6c37cd152ac72bf9bdc84f8bd3efb74e",
+            "url": "https://muslimsday.com/bn/blog/ওযু-করার-ধারাবাহিক-পদ্ধত",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওযু-করার-ধারাবাহিক-পদ্ধত.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ওযু-করার-ধারাবাহিক-পদ্ধত.html"
+        },
+        {
             "id": 275,
             "translationId": 275,
             "language": "bn",

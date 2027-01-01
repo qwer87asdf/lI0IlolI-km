@@ -3,6 +3,42 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 134,
+            "translationId": 134,
+            "language": "bn",
+            "slug": "কুরআনের-ভাষায়-সফল-মুমিন",
+            "title": "কুরআনের ভাষায় সফল মুমিনের পরিচয় (১)",
+            "excerpt": "Post Updated at 11 Dec, 2024 – 3:46 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/3aa38029-6fd9-4c02-af0c-bb5ee222682d.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 533
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": false
+                },
+                {
+                    "id": 49,
+                    "slug": "কুরআনের-শিক্ষা",
+                    "name": "কুরআনের শিক্ষা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-10-30T02:20:13+00:00",
+            "updatedAt": "2026-11-19T08:09:18+00:00",
+            "readingTimeMinutes": 10,
+            "contentHash": "3bcdaf76293e834d8adce157e23f20fa6cb0c12481c5fd040cda1a978463d34d",
+            "url": "https://muslimsday.com/bn/blog/কুরআনের-ভাষায়-সফল-মুমিন",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরআনের-ভাষায়-সফল-মুমিন.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরআনের-ভাষায়-সফল-মুমিন.html"
+        },
+        {
             "id": 135,
             "translationId": 135,
             "language": "bn",
@@ -571,36 +607,6 @@
             "url": "https://muslimsday.com/bn/blog/যৌথ-শরিকানায়-কুরবানি",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যৌথ-শরিকানায়-কুরবানি.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যৌথ-শরিকানায়-কুরবানি.html"
-        },
-        {
-            "id": 154,
-            "translationId": 154,
-            "language": "bn",
-            "slug": "কুরবানির-গোশত-চামড়া",
-            "title": "কুরবানির গোশত ও চামড়া : আহার, দান, বণ্টন ও সংরক্ষণ",
-            "excerpt": "Post Updated at 27 May, 2024 – 7:58 AM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/8ce606bc-e01b-452e-803f-1f3a2d69e223.jpg",
-                "alt": "",
-                "width": 1280,
-                "height": 767
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-05-26T15:16:21+00:00",
-            "updatedAt": "2026-11-19T08:09:15+00:00",
-            "readingTimeMinutes": 2,
-            "contentHash": "f4241be15ba33f000617f8f9d0d5a87314c54bb6a5bdde026e73a2103305e368",
-            "url": "https://muslimsday.com/bn/blog/কুরবানির-গোশত-চামড়া",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানির-গোশত-চামড়া.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানির-গোশত-চামড়া.html"
         }
     ]
 }

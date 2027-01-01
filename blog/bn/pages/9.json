@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 154,
+            "translationId": 154,
+            "language": "bn",
+            "slug": "কুরবানির-গোশত-চামড়া",
+            "title": "কুরবানির গোশত ও চামড়া : আহার, দান, বণ্টন ও সংরক্ষণ",
+            "excerpt": "Post Updated at 27 May, 2024 – 7:58 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/8ce606bc-e01b-452e-803f-1f3a2d69e223.jpg",
+                "alt": "",
+                "width": 1280,
+                "height": 767
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-05-26T15:16:21+00:00",
+            "updatedAt": "2026-11-19T08:09:15+00:00",
+            "readingTimeMinutes": 2,
+            "contentHash": "f4241be15ba33f000617f8f9d0d5a87314c54bb6a5bdde026e73a2103305e368",
+            "url": "https://muslimsday.com/bn/blog/কুরবানির-গোশত-চামড়া",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানির-গোশত-চামড়া.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরবানির-গোশত-চামড়া.html"
+        },
+        {
             "id": 155,
             "translationId": 155,
             "language": "bn",
@@ -566,36 +596,6 @@
             "url": "https://muslimsday.com/bn/blog/ট্রান্সজেন্ডার-মতবাদ",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ট্রান্সজেন্ডার-মতবাদ.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ট্রান্সজেন্ডার-মতবাদ.html"
-        },
-        {
-            "id": 174,
-            "translationId": 174,
-            "language": "bn",
-            "slug": "নামাজের-ওয়াক্তসমূহ",
-            "title": "নামাজের সময় – ৫ ওয়াক্ত নামাজের ওয়াক্তসমূহ",
-            "excerpt": "Post Updated at 26 Jan, 2025 – 3:12 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/e43068ef-938c-4c8f-827c-5a0a83e359f2.jpg",
-                "alt": "",
-                "width": 1000,
-                "height": 667
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-12-12T09:17:08+00:00",
-            "updatedAt": "2026-11-19T08:09:19+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "7c81e63e3c09171103ec75fda2c089cf415e95aae7efa4c3cdb428fba6bfd34c",
-            "url": "https://muslimsday.com/bn/blog/নামাজের-ওয়াক্তসমূহ",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-ওয়াক্তসমূহ.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/নামাজের-ওয়াক্তসমূহ.html"
         }
     ]
 }

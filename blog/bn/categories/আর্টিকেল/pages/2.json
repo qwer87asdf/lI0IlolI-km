@@ -4,6 +4,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 53,
+            "translationId": 53,
+            "language": "bn",
+            "slug": "শ্রেষ্ঠ-একটি-দুআ",
+            "title": "অন্যতম শ্রেষ্ঠ একটি দুআ ও তার ফজিলত",
+            "excerpt": "Post Updated at 11 Aug, 2025 – 8:40 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/0944d601-64d2-4e02-b242-b4bda822c4da.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 479
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-08T16:02:21+00:00",
+            "updatedAt": "2026-11-19T08:09:20+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "ec710eb1f6c50aab9cc5f315a7c79383ce7c0e93cfdfc01afd05c32679cc76ff",
+            "url": "https://muslimsday.com/bn/blog/শ্রেষ্ঠ-একটি-দুআ",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শ্রেষ্ঠ-একটি-দুআ.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/শ্রেষ্ঠ-একটি-দুআ.html"
+        },
+        {
             "id": 54,
             "translationId": 54,
             "language": "bn",
@@ -584,36 +614,6 @@
             "url": "https://muslimsday.com/bn/blog/টাখনুর-নিচে-কাপড়-পরিধান",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/টাখনুর-নিচে-কাপড়-পরিধান.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/টাখনুর-নিচে-কাপড়-পরিধান.html"
-        },
-        {
-            "id": 143,
-            "translationId": 143,
-            "language": "bn",
-            "slug": "যঈফ-হাদীস-নিয়ে-চরমপন্থা",
-            "title": "যঈফ হাদীস নিয়ে চরমপন্থা নয়; মধ্যপন্থী অবস্থানই কাম্য",
-            "excerpt": "Post Updated at 7 Sep, 2024 – 5:58 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/41b61f0f-f9f1-4287-86ba-a427d2b90814.jpg",
-                "alt": "",
-                "width": 728,
-                "height": 410
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-06-28T14:22:04+00:00",
-            "updatedAt": "2026-11-17T04:03:21+00:00",
-            "readingTimeMinutes": 13,
-            "contentHash": "1661e18e09a701754d18d0516dcddab7aeaad3ab0549192611e1291ed696b050",
-            "url": "https://muslimsday.com/bn/blog/যঈফ-হাদীস-নিয়ে-চরমপন্থা",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যঈফ-হাদীস-নিয়ে-চরমপন্থা.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যঈফ-হাদীস-নিয়ে-চরমপন্থা.html"
         }
     ]
 }

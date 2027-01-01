@@ -4,6 +4,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 143,
+            "translationId": 143,
+            "language": "bn",
+            "slug": "যঈফ-হাদীস-নিয়ে-চরমপন্থা",
+            "title": "যঈফ হাদীস নিয়ে চরমপন্থা নয়; মধ্যপন্থী অবস্থানই কাম্য",
+            "excerpt": "Post Updated at 7 Sep, 2024 – 5:58 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/41b61f0f-f9f1-4287-86ba-a427d2b90814.jpg",
+                "alt": "",
+                "width": 728,
+                "height": 410
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2024-06-28T14:22:04+00:00",
+            "updatedAt": "2026-11-17T04:03:21+00:00",
+            "readingTimeMinutes": 13,
+            "contentHash": "1661e18e09a701754d18d0516dcddab7aeaad3ab0549192611e1291ed696b050",
+            "url": "https://muslimsday.com/bn/blog/যঈফ-হাদীস-নিয়ে-চরমপন্থা",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যঈফ-হাদীস-নিয়ে-চরমপন্থা.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/যঈফ-হাদীস-নিয়ে-চরমপন্থা.html"
+        },
+        {
             "id": 144,
             "translationId": 144,
             "language": "bn",
@@ -579,36 +609,6 @@
             "url": "https://muslimsday.com/bn/blog/মহিমান্বিত-আশুরার-ইতিহাস",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মহিমান্বিত-আশুরার-ইতিহাস.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মহিমান্বিত-আশুরার-ইতিহাস.html"
-        },
-        {
-            "id": 197,
-            "translationId": 197,
-            "language": "bn",
-            "slug": "মুহাররম-শোকের-মাস-নয়",
-            "title": "মুহাররম শোকের মাস নয়",
-            "excerpt": "Post Updated at 6 Jul, 2026 – 12:48 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/88868996-a9e5-4b07-8988-2c4591fefcb9.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 450
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2023-07-13T16:08:31+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "984bbef5886b6800531b492ad088b2048ad14bbfdab6161eec0ef791b06a3fa2",
-            "url": "https://muslimsday.com/bn/blog/মুহাররম-শোকের-মাস-নয়",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মুহাররম-শোকের-মাস-নয়.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/মুহাররম-শোকের-মাস-নয়.html"
         }
     ]
 }

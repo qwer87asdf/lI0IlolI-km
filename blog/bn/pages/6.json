@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 94,
+            "translationId": 94,
+            "language": "bn",
+            "slug": "জায়নামাজের-দোয়া",
+            "title": "সালাত শুরুর আগে জায়নামাজের দুআ পড়া",
+            "excerpt": "Post Updated at 5 Aug, 2025 – 9:18 AM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 547
+            },
+            "categories": [
+                {
+                    "id": 13,
+                    "slug": "প্রচলিত-ভুল",
+                    "name": "ইসলাম বিষয়ক প্রচলিত ভুল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-08-05T03:18:32+00:00",
+            "updatedAt": "2026-11-19T08:09:18+00:00",
+            "readingTimeMinutes": 1,
+            "contentHash": "b06dd3a374d6964c2e37373d0ee55058e2b52c95891fa7c6820ffc4deb8efd5b",
+            "url": "https://muslimsday.com/bn/blog/জায়নামাজের-দোয়া",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জায়নামাজের-দোয়া.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/জায়নামাজের-দোয়া.html"
+        },
+        {
             "id": 95,
             "translationId": 95,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/রুকু-সিজদা-শেষ-বৈঠকের-মাস",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রুকু-সিজদা-শেষ-বৈঠকের-মাস.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/রুকু-সিজদা-শেষ-বৈঠকের-মাস.html"
-        },
-        {
-            "id": 114,
-            "translationId": 114,
-            "language": "bn",
-            "slug": "চেয়ারে-বসে-নামায-বিধান",
-            "title": "চেয়ারে বসে নামায আদায়ের বিধান",
-            "excerpt": "Post Updated at 14 Jun, 2025 – 8:04 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 547
-            },
-            "categories": [
-                {
-                    "id": 9,
-                    "slug": "মাসআলা",
-                    "name": "মাসআলা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2025-01-30T05:58:11+00:00",
-            "updatedAt": "2026-11-19T08:09:15+00:00",
-            "readingTimeMinutes": 3,
-            "contentHash": "273c9eafce7861d7322d8c10689bedaac2c370ad7b8d4f9d14580b94a4bfa4e4",
-            "url": "https://muslimsday.com/bn/blog/চেয়ারে-বসে-নামায-বিধান",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/চেয়ারে-বসে-নামায-বিধান.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/চেয়ারে-বসে-নামায-বিধান.html"
         }
     ]
 }

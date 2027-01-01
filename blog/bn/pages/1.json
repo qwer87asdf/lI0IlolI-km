@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 383,
+            "translationId": 383,
+            "language": "bn",
+            "slug": "sehri-sahri-shobdoartho",
+            "title": "সেহরি ও সাহরি: দুটি বানান, একটি খাবার",
+            "excerpt": "রমজান এলে কেউ লেখেন সেহরি, কেউ লেখেন সাহরি। দুটি বানানই বাংলা ভাষায় চলছে, আর দুটিই একই জিনিস বোঝায়: রোজার জন্য শেষ রাতে, ভোরের আগে যে খাবার খাওয়া হয়। বাংলাদ…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/55b3abee-7a91-4f86-a48f-b4fc21bd1544.webp",
+                "alt": "পুরোনো পাণ্ডুলিপির ধাঁচের পাতায় খেজুর, সেহরি ও সাহরি শব্দের আলোচনা",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 16,
+                    "slug": "আর্টিকেল",
+                    "name": "আর্টিকেল",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2027-01-01T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:36:59+00:00",
+            "readingTimeMinutes": 6,
+            "contentHash": "d57d76c4dcc538d5ec0f51fbd6022833f43d20498ad1fde36a33400895ae6ad8",
+            "url": "https://muslimsday.com/bn/blog/sehri-sahri-shobdoartho",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/sehri-sahri-shobdoartho.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/sehri-sahri-shobdoartho.html"
+        },
+        {
             "id": 450,
             "translationId": 450,
             "language": "bn",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/bn/blog/ditio-akabar-sopoth",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ditio-akabar-sopoth.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/ditio-akabar-sopoth.html"
-        },
-        {
-            "id": 14,
-            "translationId": 14,
-            "language": "bn",
-            "slug": "story-of-ansar-sahabi-4",
-            "title": "ইয়াসরিবের হৃদয়ে ঈমানের মহাবিপ্লব—আনসার সিরিজ-০৪",
-            "excerpt": "তলোয়ার হাতে মুসআব (রা.)-কে হত্যা করতে এসে কীভাবে কুরআনের বাণীতে গলে গেল সা'দ ইবনে মুআযের হৃদয়? জানুন ইয়াসরিবের বুকে ইসলামের প্রথম মহাবিপ্লবের সেই রুদ্ধশ্বাস উপাখ্যান।",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/a253a6fc-8260-432c-976a-a30326a8304d.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 533
-            },
-            "categories": [
-                {
-                    "id": 6,
-                    "slug": "ইসলামের-ইতিহাস",
-                    "name": "ইসলামের ইতিহাস",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-05-17T10:17:01+00:00",
-            "updatedAt": "2026-11-19T08:09:19+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "7e5106e282e2207c329eb1d11ef21cf9a7eb317afba8745ca01e19894eac2ef4",
-            "url": "https://muslimsday.com/bn/blog/story-of-ansar-sahabi-4",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-4.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/story-of-ansar-sahabi-4.html"
         }
     ]
 }

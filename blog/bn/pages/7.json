@@ -3,6 +3,36 @@
     "totalPages": 15,
     "items": [
         {
+            "id": 114,
+            "translationId": 114,
+            "language": "bn",
+            "slug": "চেয়ারে-বসে-নামায-বিধান",
+            "title": "চেয়ারে বসে নামায আদায়ের বিধান",
+            "excerpt": "Post Updated at 14 Jun, 2025 – 8:04 PM",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/b69362e6-18e1-4b7c-b573-db4775896bba.jpg",
+                "alt": "",
+                "width": 800,
+                "height": 547
+            },
+            "categories": [
+                {
+                    "id": 9,
+                    "slug": "মাসআলা",
+                    "name": "মাসআলা",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2025-01-30T05:58:11+00:00",
+            "updatedAt": "2026-11-19T08:09:15+00:00",
+            "readingTimeMinutes": 3,
+            "contentHash": "273c9eafce7861d7322d8c10689bedaac2c370ad7b8d4f9d14580b94a4bfa4e4",
+            "url": "https://muslimsday.com/bn/blog/চেয়ারে-বসে-নামায-বিধান",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/চেয়ারে-বসে-নামায-বিধান.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/চেয়ারে-বসে-নামায-বিধান.html"
+        },
+        {
             "id": 115,
             "translationId": 115,
             "language": "bn",
@@ -577,42 +607,6 @@
             "url": "https://muslimsday.com/bn/blog/বইপাঠ-ও-জ্ঞানচর্চা-ইসলাম",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/বইপাঠ-ও-জ্ঞানচর্চা-ইসলাম.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/বইপাঠ-ও-জ্ঞানচর্চা-ইসলাম.html"
-        },
-        {
-            "id": 134,
-            "translationId": 134,
-            "language": "bn",
-            "slug": "কুরআনের-ভাষায়-সফল-মুমিন",
-            "title": "কুরআনের ভাষায় সফল মুমিনের পরিচয় (১)",
-            "excerpt": "Post Updated at 11 Dec, 2024 – 3:46 PM",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/3aa38029-6fd9-4c02-af0c-bb5ee222682d.jpg",
-                "alt": "",
-                "width": 800,
-                "height": 533
-            },
-            "categories": [
-                {
-                    "id": 16,
-                    "slug": "আর্টিকেল",
-                    "name": "আর্টিকেল",
-                    "primary": false
-                },
-                {
-                    "id": 49,
-                    "slug": "কুরআনের-শিক্ষা",
-                    "name": "কুরআনের শিক্ষা",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2024-10-30T02:20:13+00:00",
-            "updatedAt": "2026-11-19T08:09:18+00:00",
-            "readingTimeMinutes": 10,
-            "contentHash": "3bcdaf76293e834d8adce157e23f20fa6cb0c12481c5fd040cda1a978463d34d",
-            "url": "https://muslimsday.com/bn/blog/কুরআনের-ভাষায়-সফল-মুমিন",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরআনের-ভাষায়-সফল-মুমিন.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/bn/posts/কুরআনের-ভাষায়-সফল-মুমিন.html"
         }
     ]
 }
