@@ -4,6 +4,36 @@
     "totalPages": 1,
     "items": [
         {
+            "id": 331,
+            "translationId": 331,
+            "language": "en",
+            "slug": "what-is-hadith-types-and-grades",
+            "title": "What Is Hadith? A Clear Guide to Types, Grades and Collections",
+            "excerpt": "A message lands in the family group chat: \"The Prophet, peace be upon him, said...\" followed by a bold claim and a request to forward it to ten people. Is it re…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/72101f6e-7102-47ce-be88-fd3de82b0cb1.jpg",
+                "alt": "Study desk with a book and tea, representing learning about hadith.",
+                "width": 1200,
+                "height": 675
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2027-01-02T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:42:55+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "186a92afb54be2963a7485611da558f17654ba3cc897217451f7b110ff22eb06",
+            "url": "https://muslimsday.com/blog/what-is-hadith-types-and-grades",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-hadith-types-and-grades.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-hadith-types-and-grades.html"
+        },
+        {
             "id": 330,
             "translationId": 330,
             "language": "en",

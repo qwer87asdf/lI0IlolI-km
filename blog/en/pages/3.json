@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 323,
+            "translationId": 323,
+            "language": "en",
+            "slug": "what-is-dua-meaning-and-etiquette",
+            "title": "What Is Dua? Meaning, Etiquette and How to Make It",
+            "excerpt": "Dua (دعاء) means calling out to Allah and asking Him. It can be a single sentence said on a train platform, a long quiet request after prayer, or a word from th…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/69f6e42b-1003-4377-9fc9-0f005af5b56d.jpg",
+                "alt": "Cupped hands raised in dua beside a notebook at dawn.",
+                "width": 1200,
+                "height": 675
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-02T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:42:47+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "666e75659786d42083579a1ff60172a82d868137a1d967e25d3557fa5110a374",
+            "url": "https://muslimsday.com/blog/what-is-dua-meaning-and-etiquette",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dua-meaning-and-etiquette.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dua-meaning-and-etiquette.html"
+        },
+        {
             "id": 322,
             "translationId": 322,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/laylat-al-qadr-2027",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/laylat-al-qadr-2027.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/laylat-al-qadr-2027.html"
-        },
-        {
-            "id": 416,
-            "translationId": 416,
-            "language": "en",
-            "slug": "shab-e-miraj-shoes-throne-fabricated-saying",
-            "title": "Shab-e-Miraj: The Story of the Prophet's Shoes and the Throne Is Fabricated",
-            "excerpt": "Many wrong things are said about the night of Miraj . One popular story claims that the Prophet, peace be upon him, wanted to take off his shoes before entering…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5621540c-0a21-4832-b10d-47d0d483bdd6.webp",
-                "alt": "A closed mushaf on a wooden stand by an arched window at night.",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-11-05T08:58:00+00:00",
-            "updatedAt": "2026-12-23T12:22:26+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "f55ba2616e426300046492bdf957e3d61ad6f800054735483d1fb32291545110",
-            "url": "https://muslimsday.com/blog/shab-e-miraj-shoes-throne-fabricated-saying",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-shoes-throne-fabricated-saying.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-shoes-throne-fabricated-saying.html"
         }
     ]
 }

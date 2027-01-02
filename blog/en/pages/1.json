@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 331,
+            "translationId": 331,
+            "language": "en",
+            "slug": "what-is-hadith-types-and-grades",
+            "title": "What Is Hadith? A Clear Guide to Types, Grades and Collections",
+            "excerpt": "A message lands in the family group chat: \"The Prophet, peace be upon him, said...\" followed by a bold claim and a request to forward it to ten people. Is it re…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/72101f6e-7102-47ce-be88-fd3de82b0cb1.jpg",
+                "alt": "Study desk with a book and tea, representing learning about hadith.",
+                "width": 1200,
+                "height": 675
+            },
+            "categories": [
+                {
+                    "id": 2,
+                    "slug": "education",
+                    "name": "Education",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2027-01-02T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:42:55+00:00",
+            "readingTimeMinutes": 8,
+            "contentHash": "186a92afb54be2963a7485611da558f17654ba3cc897217451f7b110ff22eb06",
+            "url": "https://muslimsday.com/blog/what-is-hadith-types-and-grades",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-hadith-types-and-grades.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-hadith-types-and-grades.html"
+        },
+        {
             "id": 451,
             "translationId": 451,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/ramadan-food-overeating-myth",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-food-overeating-myth.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ramadan-food-overeating-myth.html"
-        },
-        {
-            "id": 354,
-            "translationId": 354,
-            "language": "en",
-            "slug": "what-is-taraweeh",
-            "title": "What Is Taraweeh? The Ramadan Night Prayer Explained",
-            "excerpt": "If you have ever wondered what is taraweeh, here is a quick answer: taraweeh is the special voluntary prayer that Muslims pray at night in Ramadan, after the ev…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/232c4432-a502-4535-a358-0ec49986bf7d.webp",
-                "alt": "Mosque interior with warm lanterns and empty prayer rows",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 70,
-                    "slug": "ramadan",
-                    "name": "Ramadan",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-16T03:00:00+00:00",
-            "updatedAt": "2026-12-22T11:36:19+00:00",
-            "readingTimeMinutes": 7,
-            "contentHash": "9d28d6fc9e6078f00664862c7b5d8c29921b83eda3e8014e7056794692cc9958",
-            "url": "https://muslimsday.com/blog/what-is-taraweeh",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-taraweeh.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-taraweeh.html"
         }
     ]
 }

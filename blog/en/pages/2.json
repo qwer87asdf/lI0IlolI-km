@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 354,
+            "translationId": 354,
+            "language": "en",
+            "slug": "what-is-taraweeh",
+            "title": "What Is Taraweeh? The Ramadan Night Prayer Explained",
+            "excerpt": "If you have ever wondered what is taraweeh, here is a quick answer: taraweeh is the special voluntary prayer that Muslims pray at night in Ramadan, after the ev…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/232c4432-a502-4535-a358-0ec49986bf7d.webp",
+                "alt": "Mosque interior with warm lanterns and empty prayer rows",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 70,
+                    "slug": "ramadan",
+                    "name": "Ramadan",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-12-16T03:00:00+00:00",
+            "updatedAt": "2026-12-22T11:36:19+00:00",
+            "readingTimeMinutes": 7,
+            "contentHash": "9d28d6fc9e6078f00664862c7b5d8c29921b83eda3e8014e7056794692cc9958",
+            "url": "https://muslimsday.com/blog/what-is-taraweeh",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-taraweeh.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-taraweeh.html"
+        },
+        {
             "id": 353,
             "translationId": 353,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/niyyah-for-salah-say-it-aloud",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/niyyah-for-salah-say-it-aloud.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/niyyah-for-salah-say-it-aloud.html"
-        },
-        {
-            "id": 323,
-            "translationId": 323,
-            "language": "en",
-            "slug": "what-is-dua-meaning-and-etiquette",
-            "title": "What Is Dua? Meaning, Etiquette and How to Make It",
-            "excerpt": "Dua (دعاء) means calling out to Allah and asking Him. It can be a single sentence said on a train platform, a long quiet request after prayer, or a word from th…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/69f6e42b-1003-4377-9fc9-0f005af5b56d.jpg",
-                "alt": "Cupped hands raised in dua beside a notebook at dawn.",
-                "width": 1200,
-                "height": 675
-            },
-            "categories": [
-                {
-                    "id": 2,
-                    "slug": "education",
-                    "name": "Education",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-12-02T03:00:00+00:00",
-            "updatedAt": "2026-12-22T11:42:47+00:00",
-            "readingTimeMinutes": 8,
-            "contentHash": "666e75659786d42083579a1ff60172a82d868137a1d967e25d3557fa5110a374",
-            "url": "https://muslimsday.com/blog/what-is-dua-meaning-and-etiquette",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dua-meaning-and-etiquette.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-dua-meaning-and-etiquette.html"
         }
     ]
 }

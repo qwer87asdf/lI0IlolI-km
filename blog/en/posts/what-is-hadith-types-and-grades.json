@@ -1,0 +1,294 @@
+{
+    "schemaVersion": 1,
+    "id": 331,
+    "translationId": 331,
+    "language": "en",
+    "slug": "what-is-hadith-types-and-grades",
+    "title": "What Is Hadith? A Clear Guide to Types, Grades and Collections",
+    "excerpt": "A message lands in the family group chat: \"The Prophet, peace be upon him, said...\" followed by a bold claim and a request to forward it to ten people. Is it re…",
+    "featuredImage": {
+        "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/72101f6e-7102-47ce-be88-fd3de82b0cb1.jpg",
+        "alt": "Study desk with a book and tea, representing learning about hadith.",
+        "width": 1200,
+        "height": 675
+    },
+    "categories": [
+        {
+            "id": 2,
+            "slug": "education",
+            "name": "Education",
+            "primary": true
+        }
+    ],
+    "isSticky": false,
+    "publishedAt": "2027-01-02T03:00:00+00:00",
+    "updatedAt": "2026-12-22T11:42:55+00:00",
+    "readingTimeMinutes": 8,
+    "contentHash": "1b04fe783cbb024636e58cb6386debb61bd8acdfd461aab9474d82df906b65ad",
+    "url": "https://muslimsday.com/blog/what-is-hadith-types-and-grades",
+    "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-hadith-types-and-grades.json",
+    "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-hadith-types-and-grades.html",
+    "html": "<p>A message lands in the family group chat: &quot;The Prophet, peace be upon him, said...&quot; followed by a bold claim and a request to forward it to ten people. Is it real? That question is the doorway into the science of hadith, and it starts with the basic question of what is hadith in the first place.</p><p>This guide explains the word, the two parts of every report, the main grades such as sahih, hasan and daif, the famous collections, and a simple check you can run before sharing anything.</p><nav class=\"md-toc\" aria-label=\"Table of contents\"><p class=\"md-toc__title\">Table of contents</p><ol><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#tldr\">TL;DR</a></li><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#what-is-hadith-meaning-in-arabic-and-in-islam\">What Is Hadith? Meaning in Arabic and in Islam</a></li><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#the-two-parts-of-a-hadith-isnad-and-matn\">The Two Parts of a Hadith: Isnad and Matn</a></li><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#hadith-qudsi-quran-and-hadith-how-they-differ\">Hadith Qudsi, Quran and Hadith: How They Differ</a></li><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#how-hadith-are-graded\">How Hadith Are Graded</a></li><li class=\"md-toc__item md-toc__item--h3\"><a href=\"#the-main-grades\">The main grades</a></li><li class=\"md-toc__item md-toc__item--h3\"><a href=\"#mutawatir-and-ahad\">Mutawatir and ahad</a></li><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#the-major-hadith-collections\">The Major Hadith Collections</a></li><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#how-to-check-a-hadith-before-you-share-it\">How to Check a Hadith Before You Share It</a></li><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#common-misconceptions-about-hadith\">Common Misconceptions About Hadith</a></li><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#make-your-daily-islamic-journey-easier-with-muslims-day\">Make Your Daily Islamic Journey Easier with Muslims Day</a></li><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#conclusion\">Conclusion</a></li><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#related-reading\">Related reading</a></li><li class=\"md-toc__item md-toc__item--h2\"><a href=\"#frequently-asked-questions\">Frequently Asked Questions</a></li></ol></nav><h2 id=\"tldr\">TL;DR</h2><ul><li>Hadith (حديث) is a report of what the Prophet Muhammad, peace be upon him, said, did or approved. It literally means a statement or narration.</li><li>Every hadith has two parts: the isnad (chain of narrators) and the matn (the text).</li><li>Scholars grade reports. The main grades are sahih (sound), hasan (good), daif (weak) and mawdu (fabricated).</li><li>The best known collections are Sahih al-Bukhari and Sahih Muslim, followed by four more that make up the six canonical books.</li><li>Before sharing a hadith, check the source, the reference number and the grading.</li></ul><h2 id=\"what-is-hadith-meaning-in-arabic-and-in-islam\">What Is Hadith? Meaning in Arabic and in Islam</h2><p>The Arabic word حديث (hadith, sometimes written hadees in South Asia or hadits in Indonesia) means speech, news or a narrated account. In Islamic usage it refers to reports from the Prophet. Scholars usually include four things in the category:</p><div class=\"md-ad\" data-ad=\"3\"><script async src=\"https://serve.kahfads.com/tag.js\" data-placement=\"pl_7dd2c7f38cc348f5\" data-language=\"en\"></script>\n<div id=\"ad-pl_7dd2c7f38cc348f5\"></div></div><ul><li>His sayings.</li><li>His actions.</li><li>What he approved when others acted or spoke in front of him.</li><li>Descriptions of his character and appearance.</li></ul><p>Hadith is closely linked to the sunnah, but they are not identical. Our article on <a href=\"https://muslimsday.com/blog/what-is-sunnah-in-islam\">the sunnah of the Prophet</a> explains the difference: the sunnah is the way, and hadith is the report through which it reaches us.</p><h2 id=\"the-two-parts-of-a-hadith-isnad-and-matn\">The Two Parts of a Hadith: Isnad and Matn</h2><p>Every report in the major collections has a form like this: &quot;A told us, from B, from C, that the Prophet said...&quot; That is the structure scholars examine.</p><figure class=\"md-image\"><img src=\"https://data.muslimsday.com/appdata/blog/media/2026/12/d2a06b7d-6467-4ceb-a10c-b5c6803e17aa.jpg\" srcset=\"https://data.muslimsday.com/appdata/blog/media/2026/12/d2a06b7d-6467-4ceb-a10c-b5c6803e17aa-640.webp 640w, https://data.muslimsday.com/appdata/blog/media/2026/12/d2a06b7d-6467-4ceb-a10c-b5c6803e17aa-1024.webp 1024w, https://data.muslimsday.com/appdata/blog/media/2026/12/d2a06b7d-6467-4ceb-a10c-b5c6803e17aa.jpg 1200w\" sizes=\"(max-width: 720px) 100vw, 720px\" alt=\"Diagram of a hadith showing the chain of narrators (isnad) and the text (matn).\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\"></figure><ul><li>Isnad (إسناد): the chain of narrators, from the collector back to the source.</li><li>Matn (متن): the actual wording of the report.</li></ul><p>Take <a href=\"https://sunnah.com/bukhari:1\" target=\"_blank\" rel=\"noopener noreferrer\">Bukhari 1</a>, the first hadith in Sahih al-Bukhari. The chain goes back to Umar ibn al-Khattab, may Allah be pleased with him, who reported that the Prophet said that actions are judged by intentions. The chain is the isnad and the line about intentions is the matn.</p><div class=\"md-ad md-ad--isolated\" data-ad=\"3\"><iframe srcdoc=\"&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;html,body{margin:0}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;script async src=&quot;https://serve.kahfads.com/tag.js&quot; data-placement=&quot;pl_7dd2c7f38cc348f5&quot; data-language=&quot;en&quot;&gt;&lt;/script&gt;\n&lt;div id=&quot;ad-pl_7dd2c7f38cc348f5&quot;&gt;&lt;/div&gt;&lt;script&gt;(function(){var f=window.frameElement;if(!f)return;function fit(){var h=document.body.offsetHeight;f.style.height=h+&quot;px&quot;;f.parentNode.classList.toggle(&quot;md-ad--filled&quot;,!!h);f.parentNode.classList.toggle(&quot;md-ad--empty&quot;,!h)}new ResizeObserver(fit).observe(document.body);fit()})()&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;\" title=\"Advertisement\" loading=\"lazy\" scrolling=\"no\"></iframe></div><p>The early scholars placed so much weight on the chain because the text alone cannot tell you whether a report is reliable. They studied each narrator&apos;s honesty, memory and whether narrators could actually have met one another.</p><h2 id=\"hadith-qudsi-quran-and-hadith-how-they-differ\">Hadith Qudsi, Quran and Hadith: How They Differ</h2><ul><li>The Quran is the word of Allah, revealed through Jibril and recited as scripture, preserved in the exact wording.</li><li>A hadith is a report of the Prophet&apos;s own words, actions and approvals.</li><li>A hadith qudsi (حديث قدسي) is a report in which the Prophet relates a statement attributed to Allah, but its wording is not part of the Quran and is not recited in prayer.</li></ul><p>The distinction matters in practice: scholars treat the Quran as the first source, and hadith as explaining and applying it.</p><h2 id=\"how-hadith-are-graded\">How Hadith Are Graded</h2><p>Grading is the work of hadith scholars who examine both the chain and the text. A widely used definition says a sahih hadith has a connected chain, narrators who are upright and precise, and no hidden defect or irregularity. The other grades are described by how they fall short of that.</p><div class=\"md-ad md-ad--isolated\" data-ad=\"3\"><iframe srcdoc=\"&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;html,body{margin:0}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;script async src=&quot;https://serve.kahfads.com/tag.js&quot; data-placement=&quot;pl_7dd2c7f38cc348f5&quot; data-language=&quot;en&quot;&gt;&lt;/script&gt;\n&lt;div id=&quot;ad-pl_7dd2c7f38cc348f5&quot;&gt;&lt;/div&gt;&lt;script&gt;(function(){var f=window.frameElement;if(!f)return;function fit(){var h=document.body.offsetHeight;f.style.height=h+&quot;px&quot;;f.parentNode.classList.toggle(&quot;md-ad--filled&quot;,!!h);f.parentNode.classList.toggle(&quot;md-ad--empty&quot;,!h)}new ResizeObserver(fit).observe(document.body);fit()})()&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;\" title=\"Advertisement\" loading=\"lazy\" scrolling=\"no\"></iframe></div><figure class=\"md-image\"><img src=\"https://data.muslimsday.com/appdata/blog/media/2026/12/0e7cf2b4-7be6-4286-9656-684320bb016f.jpg\" srcset=\"https://data.muslimsday.com/appdata/blog/media/2026/12/0e7cf2b4-7be6-4286-9656-684320bb016f-640.webp 640w, https://data.muslimsday.com/appdata/blog/media/2026/12/0e7cf2b4-7be6-4286-9656-684320bb016f-1024.webp 1024w, https://data.muslimsday.com/appdata/blog/media/2026/12/0e7cf2b4-7be6-4286-9656-684320bb016f.jpg 1200w\" sizes=\"(max-width: 720px) 100vw, 720px\" alt=\"Chart of the four hadith grades: sahih, hasan, daif and mawdu.\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\"></figure><h3 id=\"the-main-grades\">The main grades</h3><ul><li>Sahih (صحيح): sound. Meets all the conditions above.</li><li>Hasan (حسن): good. Close to sahih, with a narrator whose precision is slightly lower.</li><li>Daif (ضعيف): weak. Fails one or more conditions, for example a broken chain or a narrator with a poor memory. Weak does not always mean false. Scholars have different views on when weak reports may be mentioned, so ask a qualified teacher if you are unsure.</li><li>Mawdu (موضوع): fabricated. Reports invented and attributed to the Prophet.</li></ul><h3 id=\"mutawatir-and-ahad\">Mutawatir and ahad</h3><p>Another classification looks at how many chains a report has.</p><ul><li>Mutawatir: narrated through so many independent chains that coordinated error is considered impossible.</li><li>Ahad: narrated through fewer chains. Most hadith fall here, and many are graded sahih.</li></ul><h2 id=\"the-major-hadith-collections\">The Major Hadith Collections</h2><p>Compilers collected and graded reports in the third century after the Hijra and later.</p><ul><li>Sahih al-Bukhari, compiled by Muhammad ibn Ismail al-Bukhari.</li><li>Sahih Muslim, compiled by Muslim ibn al-Hajjaj.</li><li>Sunan Abu Dawud, Jami at-Tirmidhi, Sunan an-Nasai and Sunan Ibn Majah. Together with Bukhari and Muslim, these are known as the six canonical books (al-kutub as-sitta).</li><li>Muwatta Malik and Musnad Ahmad, two other major early works.</li></ul><p>The two Sahih collections are held in particularly high regard by Sunni scholars. The other books contain a mix of grades, so a report found there still needs checking.</p><div class=\"md-ad md-ad--isolated\" data-ad=\"3\"><iframe srcdoc=\"&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;html,body{margin:0}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;script async src=&quot;https://serve.kahfads.com/tag.js&quot; data-placement=&quot;pl_7dd2c7f38cc348f5&quot; data-language=&quot;en&quot;&gt;&lt;/script&gt;\n&lt;div id=&quot;ad-pl_7dd2c7f38cc348f5&quot;&gt;&lt;/div&gt;&lt;script&gt;(function(){var f=window.frameElement;if(!f)return;function fit(){var h=document.body.offsetHeight;f.style.height=h+&quot;px&quot;;f.parentNode.classList.toggle(&quot;md-ad--filled&quot;,!!h);f.parentNode.classList.toggle(&quot;md-ad--empty&quot;,!h)}new ResizeObserver(fit).observe(document.body);fit()})()&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;\" title=\"Advertisement\" loading=\"lazy\" scrolling=\"no\"></iframe></div><h2 id=\"how-to-check-a-hadith-before-you-share-it\">How to Check a Hadith Before You Share It</h2><p>Here is a short routine that takes about two minutes.</p><figure class=\"md-image\"><img src=\"https://data.muslimsday.com/appdata/blog/media/2026/12/807023c8-7531-43d2-9fa6-e44b754ce2a9.jpg\" srcset=\"https://data.muslimsday.com/appdata/blog/media/2026/12/807023c8-7531-43d2-9fa6-e44b754ce2a9-640.webp 640w, https://data.muslimsday.com/appdata/blog/media/2026/12/807023c8-7531-43d2-9fa6-e44b754ce2a9-1024.webp 1024w, https://data.muslimsday.com/appdata/blog/media/2026/12/807023c8-7531-43d2-9fa6-e44b754ce2a9.jpg 1200w\" sizes=\"(max-width: 720px) 100vw, 720px\" alt=\"Phone showing a checklist for verifying a hadith before sharing.\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\"></figure><ol><li>Find the source. A real hadith can be traced to a collection. &quot;Narrated by the Prophet&quot; with nothing else is a warning sign.</li><li>Look for the reference. Collection name plus a number, such as <a href=\"https://sunnah.com/bukhari:6407\" target=\"_blank\" rel=\"noopener noreferrer\">Bukhari 6407</a>.</li><li>Check the grading. Searchable collections such as sunnah.com show grades and the name of the scholar who gave them.</li><li>Read the wording against the Quran and the rest of the sunnah. A report that contradicts well-established teachings deserves a scholar&apos;s attention.</li><li>When unsure, do not forward it. The Prophet is reported to have warned against deliberately attributing falsehood to him (<a href=\"https://sunnah.com/bukhari:110\" target=\"_blank\" rel=\"noopener noreferrer\">Sahih al-Bukhari 110</a>).</li></ol><p>The standard of care is high because attributing words to the Prophet is a serious matter.</p><h2 id=\"common-misconceptions-about-hadith\">Common Misconceptions About Hadith</h2><ul><li>&quot;Hadith means anything the Prophet did or said, with no checking needed.&quot; The whole science of grading exists because reports vary in reliability.</li><li>&quot;A weak hadith is a lie.&quot; Weak means it did not meet the conditions. It is not automatically fabricated.</li><li>&quot;Hadith scholars never disagree.&quot; They sometimes give different grades to the same report.</li></ul><h2 id=\"make-your-daily-islamic-journey-easier-with-muslims-day\">Make Your Daily Islamic Journey Easier with Muslims Day</h2><p>Understanding hadith is one step; living with the Quran and keeping steady worship is another. Quran Reading in the Muslims Day app lets you read the Quran in the app, which is a good place to start when you want to compare what you read in a hadith with its source scripture. Amol Tracker helps you keep track of your daily acts of worship, and My Dua Collection lets you save supplications you have checked against reliable sources so they are close at hand.</p><div class=\"md-ad md-ad--isolated\" data-ad=\"3\"><iframe srcdoc=\"&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;html,body{margin:0}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;script async src=&quot;https://serve.kahfads.com/tag.js&quot; data-placement=&quot;pl_7dd2c7f38cc348f5&quot; data-language=&quot;en&quot;&gt;&lt;/script&gt;\n&lt;div id=&quot;ad-pl_7dd2c7f38cc348f5&quot;&gt;&lt;/div&gt;&lt;script&gt;(function(){var f=window.frameElement;if(!f)return;function fit(){var h=document.body.offsetHeight;f.style.height=h+&quot;px&quot;;f.parentNode.classList.toggle(&quot;md-ad--filled&quot;,!!h);f.parentNode.classList.toggle(&quot;md-ad--empty&quot;,!h)}new ResizeObserver(fit).observe(document.body);fit()})()&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;\" title=\"Advertisement\" loading=\"lazy\" scrolling=\"no\"></iframe></div><p>Muslims Day is built around one idea: every day, become a better Muslim than yesterday. Careful learning and steady action fit together well. You can explore Muslims Day from the app store.</p><h2 id=\"conclusion\">Conclusion</h2><p>Hadith are the reports that carry the Prophet&apos;s words, actions and approvals to us. Each has an isnad and a matn, and scholars grade them as sahih, hasan, daif or mawdu. The collections of Bukhari and Muslim sit at the top of the Sunni tradition, and the other four of the six books add much more.</p><p>If you take a single habit from this article, take this one: check before you share. For the related concept of the Prophet&apos;s way, read what the sunnah is, and for a full list of terms, see our <a href=\"https://muslimsday.com/blog/islamic-terms-glossary\">Islamic terms and meanings</a> guide.</p><div class=\"md-ad md-ad--isolated\" data-ad=\"3\"><iframe srcdoc=\"&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;base target=&quot;_blank&quot;&gt;&lt;style&gt;html,body{margin:0}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;script async src=&quot;https://serve.kahfads.com/tag.js&quot; data-placement=&quot;pl_7dd2c7f38cc348f5&quot; data-language=&quot;en&quot;&gt;&lt;/script&gt;\n&lt;div id=&quot;ad-pl_7dd2c7f38cc348f5&quot;&gt;&lt;/div&gt;&lt;script&gt;(function(){var f=window.frameElement;if(!f)return;function fit(){var h=document.body.offsetHeight;f.style.height=h+&quot;px&quot;;f.parentNode.classList.toggle(&quot;md-ad--filled&quot;,!!h);f.parentNode.classList.toggle(&quot;md-ad--empty&quot;,!h)}new ResizeObserver(fit).observe(document.body);fit()})()&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;\" title=\"Advertisement\" loading=\"lazy\" scrolling=\"no\"></iframe></div><h2 id=\"related-reading\">Related reading</h2><ul><li><a href=\"https://muslimsday.com/blog/what-is-shariah-meaning\">What Is Shariah? Meaning, Purpose and Common Misunderstandings</a></li><li><a href=\"https://muslimsday.com/blog/what-is-fiqh-islamic-jurisprudence\">What Is Fiqh? Islamic Jurisprudence in Plain Language</a></li></ul><h2 id=\"frequently-asked-questions\">Frequently Asked Questions</h2><section class=\"md-faq\"><div class=\"md-faq__item\"><h3 class=\"md-faq__question\">What is hadith in simple words?</h3><div class=\"md-faq__answer\"><p>A hadith is a report of what the Prophet Muhammad, peace be upon him, said, did or approved, passed down through a chain of narrators.</p></div></div><div class=\"md-faq__item\"><h3 class=\"md-faq__question\">What is the difference between sahih, hasan and daif hadith?</h3><div class=\"md-faq__answer\"><p>Sahih is sound and meets all conditions. Hasan is good, slightly lower in narrator precision. Daif is weak, because the chain or a narrator falls short of the conditions.</p></div></div><div class=\"md-faq__item\"><h3 class=\"md-faq__question\">What is hadith qudsi?</h3><div class=\"md-faq__answer\"><p>It is a report in which the Prophet relates words attributed to Allah, but the wording is not part of the Quran and is not recited as scripture.</p></div></div><div class=\"md-faq__item\"><h3 class=\"md-faq__question\">How do I check if a hadith is authentic?</h3><div class=\"md-faq__answer\"><p>Look for the collection and number, check the grading on a trusted site such as sunnah.com, and ask a qualified scholar when you are unsure.</p></div></div><div class=\"md-faq__item\"><h3 class=\"md-faq__question\">Which are the six books of hadith?</h3><div class=\"md-faq__answer\"><p>Sahih al-Bukhari, Sahih Muslim, Sunan Abu Dawud, Jami at-Tirmidhi, Sunan an-Nasai and Sunan Ibn Majah.</p></div></div><div class=\"md-faq__item\"><h3 class=\"md-faq__question\">What are isnad and matn?</h3><div class=\"md-faq__answer\"><p>The isnad is the chain of narrators. The matn is the text of the report.</p></div></div></section>",
+    "toc": [
+        {
+            "level": 2,
+            "text": "TL;DR",
+            "anchor": "tldr"
+        },
+        {
+            "level": 2,
+            "text": "What Is Hadith? Meaning in Arabic and in Islam",
+            "anchor": "what-is-hadith-meaning-in-arabic-and-in-islam"
+        },
+        {
+            "level": 2,
+            "text": "The Two Parts of a Hadith: Isnad and Matn",
+            "anchor": "the-two-parts-of-a-hadith-isnad-and-matn"
+        },
+        {
+            "level": 2,
+            "text": "Hadith Qudsi, Quran and Hadith: How They Differ",
+            "anchor": "hadith-qudsi-quran-and-hadith-how-they-differ"
+        },
+        {
+            "level": 2,
+            "text": "How Hadith Are Graded",
+            "anchor": "how-hadith-are-graded"
+        },
+        {
+            "level": 3,
+            "text": "The main grades",
+            "anchor": "the-main-grades"
+        },
+        {
+            "level": 3,
+            "text": "Mutawatir and ahad",
+            "anchor": "mutawatir-and-ahad"
+        },
+        {
+            "level": 2,
+            "text": "The Major Hadith Collections",
+            "anchor": "the-major-hadith-collections"
+        },
+        {
+            "level": 2,
+            "text": "How to Check a Hadith Before You Share It",
+            "anchor": "how-to-check-a-hadith-before-you-share-it"
+        },
+        {
+            "level": 2,
+            "text": "Common Misconceptions About Hadith",
+            "anchor": "common-misconceptions-about-hadith"
+        },
+        {
+            "level": 2,
+            "text": "Make Your Daily Islamic Journey Easier with Muslims Day",
+            "anchor": "make-your-daily-islamic-journey-easier-with-muslims-day"
+        },
+        {
+            "level": 2,
+            "text": "Conclusion",
+            "anchor": "conclusion"
+        },
+        {
+            "level": 2,
+            "text": "Related reading",
+            "anchor": "related-reading"
+        },
+        {
+            "level": 2,
+            "text": "Frequently Asked Questions",
+            "anchor": "frequently-asked-questions"
+        }
+    ],
+    "direction": "ltr",
+    "stylesheetUrl": "https://data.muslimsday.com/appdata/blog/assets/blog-content.4b17ab818f.css",
+    "author": {
+        "name": "Muslims Day Desk"
+    },
+    "tags": [
+        {
+            "slug": "hadith",
+            "name": "Hadith"
+        },
+        {
+            "slug": "islamic-terms",
+            "name": "Islamic terms"
+        }
+    ],
+    "translations": {},
+    "languageChooser": [
+        {
+            "language": "en",
+            "name": "English",
+            "nativeName": "English",
+            "url": "https://muslimsday.com/blog/what-is-hadith-types-and-grades",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/what-is-hadith-types-and-grades.json",
+            "current": true
+        }
+    ],
+    "reads": {
+        "record": "https://backend.muslimsday.com/api/blog/posts/331/en/reads",
+        "total": "https://backend.muslimsday.com/api/blog/posts/331/reads"
+    },
+    "ads": {
+        "left": {
+            "id": 4,
+            "code": "<script async src=\"https://serve.kahfads.com/tag.js\" data-placement=\"pl_a70dd802496d487e\" data-language=\"en\"></script>\n<div id=\"ad-pl_a70dd802496d487e\"></div>"
+        },
+        "right": {
+            "id": 5,
+            "code": "<script async src=\"https://serve.kahfads.com/tag.js\" data-placement=\"pl_9df5fec0a30049cf\" data-language=\"en\"></script>\n<div id=\"ad-pl_9df5fec0a30049cf\"></div>"
+        }
+    },
+    "seo": {
+        "title": "What Is Hadith? Types, Grades and Major Collections",
+        "description": "What is hadith? Learn its meaning, parts, the grades sahih, hasan and daif, the main collections and how to check a report before you share it.",
+        "canonical": "https://muslimsday.com/blog/what-is-hadith-types-and-grades",
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "openGraph": {
+            "type": "article",
+            "title": "What Is Hadith? Types, Grades and Major Collections",
+            "description": "What is hadith? Learn its meaning, parts, the grades sahih, hasan and daif, the main collections and how to check a report before you share it.",
+            "url": "https://muslimsday.com/blog/what-is-hadith-types-and-grades",
+            "siteName": "Muslims Day",
+            "locale": "en_US",
+            "image": "https://data.muslimsday.com/appdata/blog/media/2026/12/72101f6e-7102-47ce-be88-fd3de82b0cb1.jpg",
+            "publishedTime": "2027-01-02T03:00:00+00:00",
+            "modifiedTime": "2026-12-22T11:42:55+00:00",
+            "section": "Education"
+        },
+        "twitter": {
+            "card": "summary_large_image",
+            "title": "What Is Hadith? Types, Grades and Major Collections",
+            "description": "What is hadith? Learn its meaning, parts, the grades sahih, hasan and daif, the main collections and how to check a report before you share it.",
+            "image": "https://data.muslimsday.com/appdata/blog/media/2026/12/72101f6e-7102-47ce-be88-fd3de82b0cb1.jpg"
+        },
+        "hreflang": [
+            {
+                "lang": "en",
+                "url": "https://muslimsday.com/blog/what-is-hadith-types-and-grades"
+            },
+            {
+                "lang": "x-default",
+                "url": "https://muslimsday.com/blog/what-is-hadith-types-and-grades"
+            }
+        ],
+        "jsonLd": [
+            {
+                "@context": "https://schema.org",
+                "@type": "BlogPosting",
+                "headline": "What Is Hadith? A Clear Guide to Types, Grades and Collections",
+                "description": "What is hadith? Learn its meaning, parts, the grades sahih, hasan and daif, the main collections and how to check a report before you share it.",
+                "url": "https://muslimsday.com/blog/what-is-hadith-types-and-grades",
+                "mainEntityOfPage": {
+                    "@type": "WebPage",
+                    "@id": "https://muslimsday.com/blog/what-is-hadith-types-and-grades"
+                },
+                "inLanguage": "en",
+                "wordCount": 1417,
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "Muslims Day",
+                    "url": "https://muslimsday.com",
+                    "logo": {
+                        "@type": "ImageObject",
+                        "url": "https://muslimsday.com/favicon.svg"
+                    }
+                },
+                "datePublished": "2027-01-02T03:00:00+00:00",
+                "dateModified": "2026-12-22T11:42:55+00:00",
+                "image": "https://data.muslimsday.com/appdata/blog/media/2026/12/72101f6e-7102-47ce-be88-fd3de82b0cb1.jpg",
+                "author": {
+                    "@type": "Person",
+                    "name": "Muslims Day Desk"
+                },
+                "keywords": "what is hadith, types of hadith, sahih hasan daif, hadith meaning in islam, hadith collections"
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Muslims Day",
+                        "item": "https://muslimsday.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Blog",
+                        "item": "https://muslimsday.com/blog"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "Education",
+                        "item": "https://muslimsday.com/blog/category/education"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 4,
+                        "name": "What Is Hadith? A Clear Guide to Types, Grades and Collections",
+                        "item": "https://muslimsday.com/blog/what-is-hadith-types-and-grades"
+                    }
+                ]
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "What is hadith in simple words?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "A hadith is a report of what the Prophet Muhammad, peace be upon him, said, did or approved, passed down through a chain of narrators."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "What is the difference between sahih, hasan and daif hadith?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sahih is sound and meets all conditions. Hasan is good, slightly lower in narrator precision. Daif is weak, because the chain or a narrator falls short of the conditions."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "What is hadith qudsi?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "It is a report in which the Prophet relates words attributed to Allah, but the wording is not part of the Quran and is not recited as scripture."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How do I check if a hadith is authentic?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Look for the collection and number, check the grading on a trusted site such as sunnah.com, and ask a qualified scholar when you are unsure."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Which are the six books of hadith?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sahih al-Bukhari, Sahih Muslim, Sunan Abu Dawud, Jami at-Tirmidhi, Sunan an-Nasai and Sunan Ibn Majah."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "What are isnad and matn?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "The isnad is the chain of narrators. The matn is the text of the report."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}

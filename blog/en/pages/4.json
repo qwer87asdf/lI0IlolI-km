@@ -3,6 +3,36 @@
     "totalPages": 5,
     "items": [
         {
+            "id": 416,
+            "translationId": 416,
+            "language": "en",
+            "slug": "shab-e-miraj-shoes-throne-fabricated-saying",
+            "title": "Shab-e-Miraj: The Story of the Prophet's Shoes and the Throne Is Fabricated",
+            "excerpt": "Many wrong things are said about the night of Miraj . One popular story claims that the Prophet, peace be upon him, wanted to take off his shoes before entering…",
+            "featuredImage": {
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/5621540c-0a21-4832-b10d-47d0d483bdd6.webp",
+                "alt": "A closed mushaf on a wooden stand by an arched window at night.",
+                "width": 1672,
+                "height": 941
+            },
+            "categories": [
+                {
+                    "id": 105,
+                    "slug": "common-misconceptions",
+                    "name": "Common Misconceptions",
+                    "primary": true
+                }
+            ],
+            "isSticky": false,
+            "publishedAt": "2026-11-05T08:58:00+00:00",
+            "updatedAt": "2026-12-23T12:22:26+00:00",
+            "readingTimeMinutes": 4,
+            "contentHash": "f55ba2616e426300046492bdf957e3d61ad6f800054735483d1fb32291545110",
+            "url": "https://muslimsday.com/blog/shab-e-miraj-shoes-throne-fabricated-saying",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-shoes-throne-fabricated-saying.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/shab-e-miraj-shoes-throne-fabricated-saying.html"
+        },
+        {
             "id": 415,
             "translationId": 415,
             "language": "en",
@@ -571,36 +601,6 @@
             "url": "https://muslimsday.com/blog/uways-al-qarani-teeth-story-false",
             "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/uways-al-qarani-teeth-story-false.json",
             "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/uways-al-qarani-teeth-story-false.html"
-        },
-        {
-            "id": 399,
-            "translationId": 399,
-            "language": "en",
-            "slug": "ali-six-dirhams-charity-story-false",
-            "title": "Ali's Six Dirhams and the Camel Sold by Angels: A False Story",
-            "excerpt": "A story is well known by word of mouth about Ali, may Allah be pleased with him, giving six dirhams in charity, and about Jibril and Mikail, peace be upon them,…",
-            "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/12/c19eba12-d33d-40f4-85cc-833dcb012125.webp",
-                "alt": "A few silver coins held in cupped hands over a cloth",
-                "width": 1672,
-                "height": 941
-            },
-            "categories": [
-                {
-                    "id": 105,
-                    "slug": "common-misconceptions",
-                    "name": "Common Misconceptions",
-                    "primary": true
-                }
-            ],
-            "isSticky": false,
-            "publishedAt": "2026-10-08T15:36:00+00:00",
-            "updatedAt": "2026-12-23T05:16:42+00:00",
-            "readingTimeMinutes": 4,
-            "contentHash": "eaa2adde4347dd4724d10d60c8029aa9b241bb9f7305b8b8f56bdb6952a4bb0f",
-            "url": "https://muslimsday.com/blog/ali-six-dirhams-charity-story-false",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ali-six-dirhams-charity-story-false.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/ali-six-dirhams-charity-story-false.html"
         }
     ]
 }

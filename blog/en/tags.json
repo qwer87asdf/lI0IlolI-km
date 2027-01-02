@@ -24,6 +24,12 @@
         "count": 1
     },
     {
+        "id": 79,
+        "slug": "hadith",
+        "name": "Hadith",
+        "count": 1
+    },
+    {
         "id": 75,
         "slug": "ihsan",
         "name": "Ihsan",
@@ -33,7 +39,7 @@
         "id": 68,
         "slug": "islamic-terms",
         "name": "Islamic terms",
-        "count": 7
+        "count": 8
     },
     {
         "id": 4,
