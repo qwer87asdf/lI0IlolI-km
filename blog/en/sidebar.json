@@ -155,17 +155,17 @@
             "reads": 82
         },
         {
-            "id": 4,
-            "translationId": 4,
+            "id": 3,
+            "translationId": 3,
             "language": "en",
-            "slug": "sahabi-tree",
-            "title": "The Story of Bahira the Monk and the Sahabi Tree: What Really Happened",
-            "excerpt": "Know the real story of Sahabi tree in Jordan. The 1,500-Year-Old Tree That Sheltered Prophet Muhammad ﷺ",
+            "slug": "muslim-lifestyle-apps",
+            "title": "10 Must-Have Muslim Lifestyle Apps for New Muslims",
+            "excerpt": "Best muslim lifestyle apps suggestion for the new muslims who are in need ot daily guidance of islamic rules.",
             "featuredImage": {
-                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/6617dc81-b6b4-4a6e-a9bc-725862615ad4.jpg",
+                "url": "https://data.muslimsday.com/appdata/blog/media/2026/11/4618d301-1cc5-4688-81c6-5c7b14bc8a22.png",
                 "alt": "",
-                "width": 1075,
-                "height": 716
+                "width": 1536,
+                "height": 1024
             },
             "categories": [
                 {
@@ -178,7 +178,7 @@
                     "id": 3,
                     "slug": "masnun-dua",
                     "name": "Masnun Dua",
-                    "primary": false
+                    "primary": true
                 },
                 {
                     "id": 4,
@@ -187,21 +187,21 @@
                     "primary": false
                 },
                 {
-                    "id": 5,
-                    "slug": "story",
-                    "name": "Story",
-                    "primary": true
+                    "id": 71,
+                    "slug": "uncategorized",
+                    "name": "Uncategorized",
+                    "primary": false
                 }
             ],
             "isSticky": false,
-            "publishedAt": "2026-07-30T08:36:34+00:00",
-            "updatedAt": "2026-11-19T08:09:17+00:00",
-            "readingTimeMinutes": 9,
-            "contentHash": "14d9af2b3049cb1ffeb9663a2f166d60a8c025ef4257261d8289a52a76f49622",
-            "url": "https://muslimsday.com/blog/sahabi-tree",
-            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/sahabi-tree.json",
-            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/sahabi-tree.html",
-            "reads": 1031
+            "publishedAt": "2026-07-30T11:54:37+00:00",
+            "updatedAt": "2026-11-19T08:09:19+00:00",
+            "readingTimeMinutes": 10,
+            "contentHash": "afedfe6a80271b53cf36615daf4a7768ab09e63f60b32eeb8d95b6c1bb96cf6d",
+            "url": "https://muslimsday.com/blog/muslim-lifestyle-apps",
+            "jsonUrl": "https://data.muslimsday.com/appdata/blog/en/posts/muslim-lifestyle-apps.json",
+            "htmlUrl": "https://data.muslimsday.com/appdata/blog/en/posts/muslim-lifestyle-apps.html",
+            "reads": 1106
         }
     ]
 }
